@@ -60,7 +60,7 @@ public final class OfflineModule: Sendable {
             store: store, taskEmitter: taskEmitter, fileLocator: fileLocator, manager: downloadManager)
         localImport = LocalImportService(
             root: importRoot, catalog: RemoteBookCatalog(remote: remote),
-            registrar: BookFileRegistrar(service: service, store: store), store: store,
+            registrar: BookFileRegistrar(service: service, recorder: downloadManager), store: store,
             stateStore: JSONLocalImportStateStore(fileURL: importStateFile))
 
         let handler = TaskHandler(

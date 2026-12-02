@@ -144,6 +144,15 @@ public final class URLSessionDownloadManager: NSObject, PlatformDownloadManager,
     /// Background session identifier, if any.
     public var sessionIdentifier: String? { session.configuration.identifier }
 
+    /// Records a book that was imported from a local file. Writes the same `complete` row a finished download
+    /// leaves and emits the same event, so the download icons, the Library and Downloads tabs update at once.
+    public func recordImported(_ download: BookDownload) async throws {
+        try await persistLock.run { [store] in
+            try await store.write { try $0.downloads.save(download) }
+        }
+        broadcaster.emit(.bookDownloadCompleted(download))
+    }
+
     /// Forward `application(_:handleEventsForBackgroundURLSession:completionHandler:)` here.
     public func handleEventsForBackgroundURLSession(
         identifier: String, completionHandler: @escaping @Sendable () -> Void

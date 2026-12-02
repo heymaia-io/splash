@@ -36,27 +36,31 @@ public protocol LocalBookRegistrar: Sendable {
     func register(bookId: KomgaBookId, from file: URL, hashChecked: Bool) async throws -> String
 }
 
+/// Records an imported book as a completed download. The download manager implements it, so imports and
+/// downloads share one write path and one event stream.
+public protocol ImportedDownloadRecording: Sendable {
+    func recordImported(_ download: BookDownload) async throws
+}
+
+extension URLSessionDownloadManager: ImportedDownloadRecording {}
+
 public struct BookFileRegistrar: LocalBookRegistrar {
     private let service: BookDownloadService
-    private let store: any OfflineDataStore
+    private let recorder: any ImportedDownloadRecording
 
-    public init(service: BookDownloadService, store: any OfflineDataStore) {
+    public init(service: BookDownloadService, recorder: any ImportedDownloadRecording) {
         self.service = service
-        self.store = store
+        self.recorder = recorder
     }
 
     public func register(bookId: KomgaBookId, from file: URL, hashChecked: Bool) async throws -> String {
         let prepared = try await service.prepare(bookId)
         try await service.importLocal(prepared, from: file, hashChecked: hashChecked)
-        // The same row a download leaves behind, so the download icon, Transfers list and series marks see it.
         let size = prepared.book.sizeBytes
         let title = prepared.book.metadata.title
-        let seriesId = prepared.book.seriesId
-        try await store.write { repos in
-            try repos.downloads.save(BookDownload(
-                bookId: bookId, status: .complete, totalBytes: size, completedBytes: size,
-                bookTitle: title, seriesId: seriesId))
-        }
+        try await recorder.recordImported(BookDownload(
+            bookId: bookId, status: .complete, totalBytes: size, completedBytes: size,
+            bookTitle: title, seriesId: prepared.book.seriesId))
         return title
     }
 }
