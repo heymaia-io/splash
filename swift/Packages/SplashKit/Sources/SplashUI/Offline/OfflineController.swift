@@ -128,6 +128,11 @@ public final class OfflineController {
     /// so they always agree.
     public func transfers(_ filter: HiddenContentFilter) -> [BookDownload] { visible(sortedDownloads, filter) }
 
+    /// True when at least one book of the series is downloaded, so the library can mark the series card.
+    public func hasDownloadedBooks(of seriesId: KomgaSeriesId) -> Bool {
+        downloads.values.contains { $0.status == .complete && $0.seriesId == seriesId }
+    }
+
     public func transferSummary(_ filter: HiddenContentFilter) -> DownloadTransferSummary {
         DownloadTransferSummary(downloads: transfers(filter))
     }

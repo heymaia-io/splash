@@ -89,6 +89,8 @@ struct LockBadge: View {
 /// `SeriesItemCard.kt`
 struct SeriesCard: View {
     let series: KomgaSeries
+    /// [NUEVO] Set by callers that know the offline store (the library); other screens leave it false.
+    var isDownloaded = false
     @Environment(\.privacy) private var privacy
 
     private var isHidden: Bool {
@@ -105,6 +107,11 @@ struct SeriesCard: View {
         ) {
             HStack(spacing: 4) {
                 if isHidden { LockBadge() }
+                if isDownloaded {
+                    Image(systemName: "arrow.down.circle.fill")
+                        .foregroundStyle(.white, .green)
+                        .accessibilityLabel("Downloaded")
+                }
                 if series.booksUnreadCount > 0, !series.oneshot { CountBadge(count: series.booksUnreadCount) }
             }
         }

@@ -540,7 +540,8 @@ struct LibraryScreen: View {
                         if model.isSelecting { model.toggleSelection(item) }
                         else { navigate(item.oneshot ? .oneshot(item.id) : .series(item.id)) }
                     } label: {
-                        SeriesCard(series: item).overlay(alignment: .topTrailing) { selectionBadge(item) }
+                        SeriesCard(series: item, isDownloaded: offline?.hasDownloadedBooks(of: item.id) ?? false)
+                            .overlay(alignment: .topTrailing) { selectionBadge(item) }
                     }
                     .buttonStyle(.plain)
                     .contextMenu { if !model.isSelecting { seriesMenu(item) } }
