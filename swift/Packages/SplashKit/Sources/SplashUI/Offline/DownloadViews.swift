@@ -196,6 +196,10 @@ struct DownloadsView: View {
     @Environment(\.privacy) private var privacy
     @State private var series: [KomgaSeries] = []
     @State private var state: LoadState<Void> = .uninitialized
+    /// [NUEVO] The tab's two halves: the downloaded shelf, and every transfer with its own progress.
+    @State private var section: Section = .shelf
+
+    private enum Section: Hashable { case shelf, transfers }
 
     var body: some View {
         Group {
@@ -214,25 +218,10 @@ struct DownloadsView: View {
         } else {
             ScrollView {
                 VStack(alignment: .leading, spacing: 16) {
-                    activeTransfers(offline)
-                    switch state {
-                    case .error(let error):
-                        ErrorView(error: error) { Task { await load(offline) } }
-                    case .uninitialized,
-                         .loading where series.isEmpty:
-                        ProgressView().frame(maxWidth: .infinity, minHeight: 200)
-                    default:
-                        if series.isEmpty, offline.sortedDownloads.isEmpty {
-                            ContentUnavailableView("No downloads", systemImage: "arrow.down.circle",
-                                                   description: Text("Books you download appear here."))
-                        } else {
-                            CardGrid(items: series, cardWidth: cardWidth) { item in
-                                Button { navigate(item.oneshot ? .oneshot(item.id) : .series(item.id)) } label: {
-                                    SeriesCard(series: item)
-                                }
-                                .buttonStyle(.plain)
-                            }
-                        }
+                    header(offline)
+                    switch section {
+                    case .shelf: shelf(offline)
+                    case .transfers: transfers(offline)
                     }
                 }
                 .padding(.vertical)
@@ -254,19 +243,61 @@ struct DownloadsView: View {
         }
     }
 
-    @ViewBuilder private func activeTransfers(_ offline: OfflineController) -> some View {
-        // A transfer row carries the book title, so it hides exactly like a card does. The shelf itself is
-        // already filtered inside `downloadedSeries()`.
-        let visible = offline.visible(offline.sortedDownloads, privacy?.filter() ?? .disabled)
-        let active = visible.filter { $0.status == .queued || $0.status == .downloading || $0.status == .failed }
-        if !active.isEmpty {
-            VStack(alignment: .leading, spacing: 8) {
-                Text("In progress").font(.title3.bold()).padding(.horizontal)
-                ForEach(active) { download in
+    /// The global progress bar (only while something is in flight) above the section switch.
+    @ViewBuilder private func header(_ offline: OfflineController) -> some View {
+        let transfers = visibleTransfers(offline)
+        let summary = DownloadTransferSummary(downloads: transfers)
+        VStack(alignment: .leading, spacing: 12) {
+            if summary.isActive { TransferSummaryBar(summary: summary) }
+            Picker("Section", selection: $section) {
+                Text("Downloaded").tag(Section.shelf)
+                Text("Transfers (\(transfers.count))").tag(Section.transfers)
+            }
+            .pickerStyle(.segmented)
+        }
+        .padding(.horizontal)
+    }
+
+    @ViewBuilder private func shelf(_ offline: OfflineController) -> some View {
+        switch state {
+        case .error(let error):
+            ErrorView(error: error) { Task { await load(offline) } }
+        case .uninitialized,
+             .loading where series.isEmpty:
+            ProgressView().frame(maxWidth: .infinity, minHeight: 200)
+        default:
+            if series.isEmpty, visibleTransfers(offline).isEmpty {
+                ContentUnavailableView("No downloads", systemImage: "arrow.down.circle",
+                                       description: Text("Books you download appear here."))
+            } else {
+                CardGrid(items: series, cardWidth: cardWidth) { item in
+                    Button { navigate(item.oneshot ? .oneshot(item.id) : .series(item.id)) } label: {
+                        SeriesCard(series: item)
+                    }
+                    .buttonStyle(.plain)
+                }
+            }
+        }
+    }
+
+    /// Every transfer with its own progress: queued, running, failed and finished.
+    @ViewBuilder private func transfers(_ offline: OfflineController) -> some View {
+        let transfers = visibleTransfers(offline)
+        if transfers.isEmpty {
+            ContentUnavailableView("No transfers", systemImage: "arrow.down.circle",
+                                   description: Text("Downloads in progress, failed and finished appear here."))
+        } else {
+            LazyVStack(alignment: .leading, spacing: 12) {
+                ForEach(transfers) { download in
                     DownloadRow(download: download, offline: offline).padding(.horizontal)
                 }
             }
         }
+    }
+
+    /// Transfer rows carry the book's title, so they hide exactly like a card does (privacy filter).
+    private func visibleTransfers(_ offline: OfflineController) -> [BookDownload] {
+        offline.visible(offline.sortedDownloads, privacy?.filter() ?? .disabled)
     }
 
     private func load(_ offline: OfflineController) async {
@@ -277,5 +308,39 @@ struct DownloadsView: View {
         } catch {
             if !error.isCancellation { state = .error(error) }
         }
+    }
+}
+
+/// The one progress bar for every transfer in flight: bytes done over bytes known, with the book count.
+struct TransferSummaryBar: View {
+    let summary: DownloadTransferSummary
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 6) {
+            ProgressView(value: summary.fraction)
+            HStack {
+                Text(title)
+                Spacer()
+                Text(detail).monospacedDigit()
+            }
+            .font(.caption)
+            .foregroundStyle(.secondary)
+        }
+        .padding(.horizontal)
+    }
+
+    private var title: String {
+        summary.activeCount == 1 ? "Downloading 1 book" : "Downloading \(summary.activeCount) books"
+    }
+
+    private var detail: String {
+        var parts: [String] = []
+        if summary.totalBytes > 0 {
+            let done = ByteCountFormatter.string(fromByteCount: summary.completedBytes, countStyle: .file)
+            let total = ByteCountFormatter.string(fromByteCount: summary.totalBytes, countStyle: .file)
+            parts.append("\(done) of \(total)")
+        }
+        if summary.failedCount > 0 { parts.append("\(summary.failedCount) failed") }
+        return parts.joined(separator: " · ")
     }
 }
