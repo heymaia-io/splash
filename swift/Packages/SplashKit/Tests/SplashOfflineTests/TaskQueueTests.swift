@@ -47,13 +47,45 @@ final class FakeDownloadManager: PlatformDownloadManager {
 
 @Suite(.serialized, .timeLimit(.minutes(1)))
 struct TaskQueueTests {
+    /// `seriesBooks` stands for books that still need a download (the server-side `needsDownload` filter is
+    /// tested separately); `librarySeries` maps a library to its series.
     private func processor(
-        _ env: OfflineTestEnvironment, manager: FakeDownloadManager, seriesBooks: [KomgaSeriesId: [KomgaBookId]]
+        _ env: OfflineTestEnvironment, manager: FakeDownloadManager,
+        seriesBooks: [KomgaSeriesId: [KomgaBookId]], librarySeries: [KomgaLibraryId: [KomgaSeriesId]] = [:]
     ) -> TaskProcessor {
         let handler = TaskHandler(
             actions: env.actions, tasksRepository: env.tasks, downloadManager: manager,
-            seriesBookIds: { seriesBooks[$0] ?? [] })
+            seriesBookIdsToDownload: { seriesBooks[$0] ?? [] },
+            librarySeriesIds: { librarySeries[$0] ?? [] })
         return TaskProcessor(tasksRepository: env.tasks, handler: handler, taskEmitter: env.emitter, store: env.store)
+    }
+
+    @Test func downloadLibraryFansOutThroughSeriesToBooks() async throws {
+        let env = try await OfflineTestEnvironment.make()
+        defer { env.cleanup() }
+        let manager = FakeDownloadManager()
+        let processor = processor(
+            env, manager: manager,
+            seriesBooks: ["S1": ["B1", "B2"], "S2": ["B3"]],
+            librarySeries: ["L1": ["S1", "S2"]])
+        await processor.start()
+
+        try await env.emitter.downloadLibrary("L1")
+        await processor.waitUntilIdle()
+
+        #expect(Set(manager.launched) == ["B1", "B2", "B3"])
+        #expect(manager.launched.count == 3)
+        #expect(try await env.tasks.findAll().isEmpty)
+        await processor.stop()
+    }
+
+    @Test func multiSeriesSelectionQueuesEachSeriesOnce() async throws {
+        let env = try await OfflineTestEnvironment.make()
+        defer { env.cleanup() }
+        try await env.emitter.downloadSeries(["S1", "S2", "S1"])  // duplicate id: one task
+        #expect(
+            try await env.tasks.findAll().map(\.task)
+                == [.downloadSeries("S1"), .downloadSeries("S2")])
     }
 
     @Test func downloadSeriesFansOutToOneTaskPerBook() async throws {

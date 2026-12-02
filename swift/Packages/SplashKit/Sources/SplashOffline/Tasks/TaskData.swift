@@ -15,6 +15,8 @@ public enum TaskData: Hashable, Sendable {
     case deleteLibrary(KomgaLibraryId)
     case downloadBook(KomgaBookId)
     case downloadSeries(KomgaSeriesId)
+    /// [NUEVO] Whole-library download. Kotlin has no such task; it fans out to `downloadSeries` per series.
+    case downloadLibrary(KomgaLibraryId)
     case downloadBookCancel(KomgaBookId)
 
     /// `TaskData.uniqueName` — the TASK primary key, so re-submitting the same work is idempotent.
@@ -27,6 +29,7 @@ public enum TaskData: Hashable, Sendable {
         case .deleteLibrary(let id): "DeleteLibrary_\(id)"
         case .downloadBook(let id): "DownloadBook_\(id)"
         case .downloadSeries(let id): "DownloadSeries_\(id)"
+        case .downloadLibrary(let id): "DownloadLibrary_\(id)"
         case .downloadBookCancel(let id): "DownloadBookCancel_\(id)"
         }
     }
@@ -46,6 +49,7 @@ extension TaskData: Codable {
         case "DeleteLibrary": self = .deleteLibrary(try c.decode(KomgaLibraryId.self, forKey: .libraryId))
         case "DownloadBook": self = .downloadBook(try c.decode(KomgaBookId.self, forKey: .bookId))
         case "DownloadSeries": self = .downloadSeries(try c.decode(KomgaSeriesId.self, forKey: .seriesId))
+        case "DownloadLibrary": self = .downloadLibrary(try c.decode(KomgaLibraryId.self, forKey: .libraryId))
         case "DownloadBookCancel": self = .downloadBookCancel(try c.decode(KomgaBookId.self, forKey: .bookId))
         default:
             throw DecodingError.dataCorruptedError(forKey: .type, in: c, debugDescription: "Unsupported task \(type)")
@@ -66,6 +70,8 @@ extension TaskData: Codable {
         case .downloadBook(let id): try c.encode("DownloadBook", forKey: .type); try c.encode(id, forKey: .bookId)
         case .downloadSeries(let id):
             try c.encode("DownloadSeries", forKey: .type); try c.encode(id, forKey: .seriesId)
+        case .downloadLibrary(let id):
+            try c.encode("DownloadLibrary", forKey: .type); try c.encode(id, forKey: .libraryId)
         case .downloadBookCancel(let id):
             try c.encode("DownloadBookCancel", forKey: .type); try c.encode(id, forKey: .bookId)
         }

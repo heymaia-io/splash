@@ -6,19 +6,23 @@ public struct TaskHandler: Sendable {
     private let actions: OfflineActions
     private let tasksRepository: any OfflineTasksRepository
     private let downloadManager: any PlatformDownloadManager
-    /// `komgaBookClient.getBookList(anyOfBooks { seriesId == … }, unpaged)` — injected so the fan-out does not
-    /// depend on a concrete API (and is testable).
-    private let seriesBookIds: @Sendable (KomgaSeriesId) async throws -> [KomgaBookId]
+    /// Books of a series that still need a download (`SplashBook.needsDownload`). Injected so the fan-out does
+    /// not depend on a concrete API, and so tests can supply a fixed list.
+    private let seriesBookIdsToDownload: @Sendable (KomgaSeriesId) async throws -> [KomgaBookId]
+    /// [NUEVO] Series of a library, for the whole-library download.
+    private let librarySeriesIds: @Sendable (KomgaLibraryId) async throws -> [KomgaSeriesId]
 
     public init(
         actions: OfflineActions, tasksRepository: any OfflineTasksRepository,
         downloadManager: any PlatformDownloadManager,
-        seriesBookIds: @escaping @Sendable (KomgaSeriesId) async throws -> [KomgaBookId]
+        seriesBookIdsToDownload: @escaping @Sendable (KomgaSeriesId) async throws -> [KomgaBookId],
+        librarySeriesIds: @escaping @Sendable (KomgaLibraryId) async throws -> [KomgaSeriesId]
     ) {
         self.actions = actions
         self.tasksRepository = tasksRepository
         self.downloadManager = downloadManager
-        self.seriesBookIds = seriesBookIds
+        self.seriesBookIdsToDownload = seriesBookIdsToDownload
+        self.librarySeriesIds = librarySeriesIds
     }
 
     public func handle(_ entry: TaskEntry) async throws {
@@ -43,8 +47,12 @@ public struct TaskHandler: Sendable {
         case .downloadBook(let bookId):
             try await downloadManager.launchBookDownload(bookId)
         case .downloadSeries(let seriesId):
-            let bookIds = try await seriesBookIds(seriesId)
+            let bookIds = try await seriesBookIdsToDownload(seriesId)
             try await actions.environment.taskEmitter.downloadBooks(bookIds, priority: entry.priority)
+        case .downloadLibrary(let libraryId):
+            // Reuses the series path (and its skip-current filter) instead of listing every book here.
+            let seriesIds = try await librarySeriesIds(libraryId)
+            try await actions.environment.taskEmitter.downloadSeries(seriesIds, priority: entry.priority)
         case .downloadBookCancel(let bookId):
             // The emitter already dequeued a pending download; also cover one re-queued since then.
             _ = try await tasksRepository.deletePending(uniqueName: TaskData.downloadBook(bookId).uniqueName)

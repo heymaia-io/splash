@@ -333,6 +333,26 @@ public final class AppModule: AppSession {
         return cookie != nil || apiKey != nil
     }
 
+    /// [NUEVO] Auto-switch for an unreachable server (Komelia has no equivalent: it only offered the buttons).
+    /// Same persistent switch as the manual "Go offline" button. Locked premium never switches silently,
+    /// so no paywall appears at launch.
+    public func enterOfflineIfAvailable(serverURL: String) async -> Bool {
+        guard offlineController?.access.isUnlocked == true else { return false }
+        let users = await offlineUsers()
+        let target = ServerURL.normalize(serverURL)
+        let matching = users.filter { $0.serverURL.flatMap(ServerURL.normalize) == target }
+        // One user for this server, or the only offline user overall; anything ambiguous is left to the
+        // login screen's offline list.
+        let candidates = matching.isEmpty && users.count == 1 ? users : matching
+        guard let user = candidates.first, candidates.count == 1 else { return false }
+        do {
+            try await goOffline(as: user.id)
+            return true
+        } catch {
+            return false
+        }
+    }
+
     public func switchServer(to serverURL: String) async {
         guard let url = URL(string: serverURL), server.replace(with: url) else { return }
         liveEvents.stop()

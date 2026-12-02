@@ -23,6 +23,14 @@ public struct OfflineDownloads: Sendable {
 
     public func downloadBook(_ bookId: KomgaBookId) async throws { try await taskEmitter.downloadBook(bookId) }
     public func downloadSeries(_ seriesId: KomgaSeriesId) async throws { try await taskEmitter.downloadSeries(seriesId) }
+    /// [NUEVO] Multi-series selection: one queued task per series, books already current are skipped.
+    public func downloadSeries(_ seriesIds: [KomgaSeriesId]) async throws {
+        try await taskEmitter.downloadSeries(seriesIds)
+    }
+    /// [NUEVO] Whole-library download; the task fans out to its series.
+    public func downloadLibrary(_ libraryId: KomgaLibraryId) async throws {
+        try await taskEmitter.downloadLibrary(libraryId)
+    }
     public func cancel(_ bookId: KomgaBookId) async throws { try await taskEmitter.cancelBookDownload(bookId) }
     /// Re-queues a FAILED download.
     public func retry(_ bookId: KomgaBookId) async throws { try await taskEmitter.downloadBook(bookId) }

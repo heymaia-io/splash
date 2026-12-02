@@ -51,6 +51,16 @@ public struct OfflineTaskEmitter: Sendable {
         try await submit([TaskEntry(task: .downloadSeries(seriesId), priority: priority)])
     }
 
+    /// [NUEVO] Batch form: one save for a multi-series selection.
+    public func downloadSeries(_ seriesIds: [KomgaSeriesId], priority: Int = TaskEntry.defaultPriority) async throws {
+        try await submit(seriesIds.map { TaskEntry(task: .downloadSeries($0), priority: priority) })
+    }
+
+    /// [NUEVO] Whole-library download; the handler fans it out to one `downloadSeries` per series.
+    public func downloadLibrary(_ libraryId: KomgaLibraryId, priority: Int = TaskEntry.defaultPriority) async throws {
+        try await submit([TaskEntry(task: .downloadLibrary(libraryId), priority: priority)])
+    }
+
     /// [NUEVO] A download that has not been claimed yet is dequeued right away; the cancel task (which jumps the
     /// queue — Kotlin used the default priority) then stops a transfer that is already running.
     public func cancelBookDownload(_ bookId: KomgaBookId, priority: Int = TaskEntry.highestPriority) async throws {

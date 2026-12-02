@@ -74,10 +74,13 @@ import Testing
         #expect(json == ["type": "DownloadBook", "bookId": "B1"])
         for task in [
             TaskData.aggregateSeriesMetadata("S"), .deleteBook("B"), .deleteBookFiles("a/b.cbz"), .deleteSeries("S"),
-            .deleteLibrary("L"), .downloadBook("B"), .downloadSeries("S"), .downloadBookCancel("B"),
+            .deleteLibrary("L"), .downloadBook("B"), .downloadSeries("S"), .downloadLibrary("L"),
+            .downloadBookCancel("B"),
         ] {
             #expect(try JSONDecoder().decode(TaskData.self, from: JSONEncoder().encode(task)) == task)
         }
         #expect(TaskData.downloadSeries("S1").uniqueName == "DownloadSeries_S1")
+        // [NUEVO] Library task has its own key, so it never collides with a series or book task.
+        #expect(TaskData.downloadLibrary("L1").uniqueName == "DownloadLibrary_L1")
     }
 }

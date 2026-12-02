@@ -566,6 +566,14 @@ struct SeriesScreen: View {
             } else {
                 Button("Select all") { model.selectAllOnPage() }
                 Spacer()
+                // [NUEVO] Only books that are missing or outdated locally; current copies are not re-transferred.
+                let downloadable = model.selectedBooks.filter(\.needsDownload).map(\.id)
+                if let offline, !offline.isOfflineMode, !downloadable.isEmpty {
+                    Button("Download (\(downloadable.count))") {
+                        offline.download(books: downloadable)
+                        model.isSelecting = false
+                    }
+                }
                 let downloadedCount = model.selectedBooks.filter(\.downloaded).count
                 if offline != nil, downloadedCount > 0 {
                     Button("Remove downloads (\(downloadedCount))") { confirmBatchRemoveDownloads = true }

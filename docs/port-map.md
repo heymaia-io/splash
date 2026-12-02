@@ -76,3 +76,6 @@ Xcode wiring. Dependency direction is enforced by `Package.swift`.
 - List query params always joined with `,` (Kotlin mixed `", "` and `","`).
 - EPUB/Readium models ported for protocol completeness only (EPUB reader deferred to v1.1).
 - Deprecated GET listing endpoints (`getAllSeries`, `getAllBooksBySeries`) not ported — Komelia's facade doesn't expose them.
+- Library-wide download is a new `TaskData.downloadLibrary(libraryId)` task (wire type `DownloadLibrary`). Komelia has no such task; it fans out to one `downloadSeries` per series, so the series path and its skip rule are reused.
+- Bulk downloads (library, series, multi-select) queue only books where `SplashBook.needsDownload` is true (missing or outdated). Komelia re-queued every book.
+- Auto-switch to offline when the server is unreachable at launch (`LoginViewModel` + `AppModule.enterOfflineIfAvailable`). Komelia only offered the "Go offline" button. The switch is persistent and keeps the premium gate. Auto-login probes are capped at 6 s; the shared URLSession timeout is unchanged for downloads.

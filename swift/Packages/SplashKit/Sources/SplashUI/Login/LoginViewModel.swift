@@ -12,6 +12,9 @@ public protocol LoginSession: AnyObject {
     var authState: KomgaAuthenticationState { get }
     /// Remember-me cookie stored for `serverURL` (drives auto-login, like `secretsRepository.getCookie`).
     func hasStoredSession(serverURL: String) async -> Bool
+    /// [NUEVO] Server unreachable at launch: switch to downloaded content for `serverURL`. False when the
+    /// premium gate is locked, or no single offline user matches, so the normal login error is shown instead.
+    func enterOfflineIfAvailable(serverURL: String) async -> Bool
     /// Points the HTTP stack at a new server (reloads cookies / API key for it).
     func switchServer(to serverURL: String) async
     func storeApiKey(_ apiKey: String, serverURL: String) async throws
@@ -45,6 +48,9 @@ public final class LoginViewModel {
 
     private let session: any LoginSession
     private var loginTask: Task<Void, Never>?
+    /// [NUEVO] Long enough for a slow but reachable server, short enough that an unreachable one does not hold
+    /// the launch screen.
+    static let autoLoginTimeoutSeconds: Double = 6
 
     public init(session: any LoginSession) {
         self.session = session
@@ -134,9 +140,14 @@ public final class LoginViewModel {
 
     private func tryAutoLogin() async {
         do {
-            try await tryLogin()
+            try await tryLogin(bounded: true)
         } catch {
             guard !Task.isCancelled else { return }
+            // [NUEVO] Unreachable server with downloads: open them instead of waiting on the login error.
+            if error.isServerUnreachable, await session.enterOfflineIfAvailable(serverURL: url) {
+                state = .success
+                return
+            }
             state = .error(error.localizedDescription)
             // 401 on auto-login just means "show the form" (Kotlin: `if Unauthorized null`).
             autoLoginError = error.isKomgaUnauthorized ? nil : Self.message(for: error, url: url)
@@ -154,18 +165,32 @@ public final class LoginViewModel {
         }
     }
 
-    private func tryLogin(username: String? = nil, password: String? = nil) async throws {
+    /// `bounded` caps the probe at `autoLoginTimeoutSeconds`: an unreachable server otherwise holds the login
+    /// screen for the 60 s URLSession default. The shared session timeout stays unchanged for downloads.
+    private func tryLogin(username: String? = nil, password: String? = nil, bounded: Bool = false) async throws {
         let api = session.api
-        let me: KomgaUser
-        if let username, let password {
-            me = try await api.userApi.getMe(username: username, password: password, rememberMe: true)
-        } else {
-            me = try await api.userApi.getMe()
+        let probe: @Sendable () async throws -> (KomgaUser, [KomgaLibrary]) = {
+            let me: KomgaUser
+            if let username, let password {
+                me = try await api.userApi.getMe(username: username, password: password, rememberMe: true)
+            } else {
+                me = try await api.userApi.getMe()
+            }
+            return (me, try await api.libraryApi.getLibraries())
         }
-        let libraries = try await api.libraryApi.getLibraries()
+        let (me, libraries) = try await (bounded ? Self.capped(probe) : probe())
         session.authState.setStateValues(user: me, libraries: libraries)
         self.password = ""
         state = .success
+    }
+
+    private static func capped<T: Sendable>(_ operation: @escaping @Sendable () async throws -> T) async throws -> T {
+        do {
+            return try await withTimeout(seconds: autoLoginTimeoutSeconds, operation)
+        } catch is TimeoutError {
+            // Mapped to a URLError so `isServerUnreachable` recognises a timeout like any other dead connection.
+            throw URLError(.timedOut)
+        }
     }
 
     private func fail(user message: String) {

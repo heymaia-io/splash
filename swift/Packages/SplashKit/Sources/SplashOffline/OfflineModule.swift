@@ -55,10 +55,19 @@ public final class OfflineModule: Sendable {
 
         let handler = TaskHandler(
             actions: actions, tasksRepository: tasksRepository, downloadManager: downloadManager,
-            seriesBookIds: { seriesId in
+            seriesBookIdsToDownload: { seriesId in
                 let api = try await remote().api
+                // `needsDownload` is the single skip rule shared with the UI: current books are not re-transferred.
                 return try await api.bookApi.getBookList(
                     condition: .anyOfBooks(.seriesId(.isEqualTo(seriesId))),
+                    pageRequest: KomgaPageRequest(unpaged: true)
+                ).content.filter(\.needsDownload).map(\.id)
+            },
+            librarySeriesIds: { libraryId in
+                let api = try await remote().api
+                // Same library condition the library screen uses; unpaged so a library download sees every series.
+                return try await api.seriesApi.getSeriesList(
+                    search: KomgaSeriesSearch(condition: .libraryId(.isEqualTo(libraryId))),
                     pageRequest: KomgaPageRequest(unpaged: true)
                 ).content.map(\.id)
             })

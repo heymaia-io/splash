@@ -284,4 +284,8 @@ public struct SplashBook: Codable, Hashable, Sendable, Identifiable {
         return Int64(localFileLastModified.timeIntervalSince1970.rounded(.down))
             != Int64(book.fileLastModified.timeIntervalSince1970.rounded(.down))
     }
+
+    /// [NUEVO] Single rule for bulk downloads: missing or stale locally. Used by the task fan-out and the UI,
+    /// so re-running a library or series download only transfers what is missing or outdated.
+    public var needsDownload: Bool { !downloaded || isLocalFileOutdated }
 }

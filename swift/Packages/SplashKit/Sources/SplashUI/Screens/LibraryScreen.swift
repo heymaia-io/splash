@@ -74,6 +74,20 @@ public final class LibraryViewModel {
     public private(set) var availableTags: [String] = []
     public private(set) var actionError: String?
 
+    /// [NUEVO] Multi-select of series for a batch download. Ids are kept across pages, so a download covers
+    /// every selected series, not only the page on screen. Leaving selection mode clears them.
+    public var isSelecting = false {
+        didSet { if !isSelecting { selectedSeriesIds = [] } }
+    }
+    public private(set) var selectedSeriesIds: Set<KomgaSeriesId> = []
+
+    public func toggleSelection(_ item: KomgaSeries) {
+        if selectedSeriesIds.contains(item.id) { selectedSeriesIds.remove(item.id) } else { selectedSeriesIds.insert(item.id) }
+    }
+
+    /// Current page only, like `SeriesViewModel.selectAllOnPage`; the label says "Select page" to match.
+    public func selectPage() { selectedSeriesIds.formUnion(series.map(\.id)) }
+
     public private(set) var collections: [KomgaCollection] = []
     public private(set) var readLists: [KomgaReadList] = []
 
@@ -330,6 +344,9 @@ struct LibraryScreen: View {
     @Environment(\.offlineController) private var offline
     @State private var renamingSeries: KomgaSeries?
     @State private var deletingSeries: KomgaSeries?
+    /// [NUEVO] Confirmations for the library and multi-series downloads.
+    @State private var confirmLibraryDownload = false
+    @State private var confirmSeriesDownload = false
 
     var body: some View {
         ScrollView {
@@ -370,15 +387,45 @@ struct LibraryScreen: View {
         // inside a library queries every library instead of silently filtering the current one.
         .toolbar {
             tagFilterMenu
+            if canDownload {
+                Button(model.isSelecting ? "Done" : "Select") { model.isSelecting.toggle() }
+            }
             Menu {
                 SortChainMenu(chain: $model.sort)
                 // Only meaningful with a library actually selected; "All Libraries" has nothing to hide.
                 if let libraryId = model.libraryId {
                     HideMenuButton(target: .library(libraryId))
                 }
+                // [NUEVO] Whole-library download. Not offered for "All Libraries", which is not one library.
+                if canDownload, model.libraryId != nil {
+                    Button { confirmLibraryDownload = true } label: {
+                        Label("Download library", systemImage: "arrow.down.circle")
+                    }
+                }
             } label: {
                 Label("Sort", systemImage: "arrow.up.arrow.down")
             }
+        }
+        .toolbar { if model.isSelecting { selectionBar } }
+        .confirmationDialog(
+            "Download library?", isPresented: $confirmLibraryDownload, titleVisibility: .visible
+        ) {
+            Button("Download") {
+                if let libraryId = model.libraryId { offline?.download(library: libraryId) }
+            }
+        } message: {
+            Text("Download all series in \(model.library?.name ?? "this library")? Books already on this device are skipped.")
+        }
+        .confirmationDialog(
+            "Download \(model.selectedSeriesIds.count) series?", isPresented: $confirmSeriesDownload,
+            titleVisibility: .visible
+        ) {
+            Button("Download") {
+                offline?.download(series: Array(model.selectedSeriesIds))
+                model.isSelecting = false
+            }
+        } message: {
+            Text("All books of the selected series are downloaded. Books already on this device are skipped.")
         }
         .seriesAdminDialogs(
             renaming: $renamingSeries, deleting: $deletingSeries,
@@ -479,11 +526,14 @@ struct LibraryScreen: View {
                 // The bar sits above and below the grid so a page can be changed from either edge.
                 if !model.isShuffled { pageBar }
                 CardGrid(items: model.series, cardWidth: model.cardWidth) { item in
-                    Button { navigate(item.oneshot ? .oneshot(item.id) : .series(item.id)) } label: {
-                        SeriesCard(series: item)
+                    Button {
+                        if model.isSelecting { model.toggleSelection(item) }
+                        else { navigate(item.oneshot ? .oneshot(item.id) : .series(item.id)) }
+                    } label: {
+                        SeriesCard(series: item).overlay(alignment: .topTrailing) { selectionBadge(item) }
                     }
                     .buttonStyle(.plain)
-                    .contextMenu { seriesMenu(item) }
+                    .contextMenu { if !model.isSelecting { seriesMenu(item) } }
                 }
                 if model.isShuffled {
                     Button { Task { await model.shuffle() } } label: {
@@ -506,6 +556,35 @@ struct LibraryScreen: View {
             Button(role: .destructive) { deletingSeries = series } label: {
                 Label("Delete series", systemImage: "trash")
             }
+        }
+    }
+
+    /// [NUEVO] Downloads need the premium-gated offline store and only make sense online.
+    private var canDownload: Bool { offline?.isOfflineMode == false }
+
+    @ViewBuilder private func selectionBadge(_ series: KomgaSeries) -> some View {
+        if model.isSelecting {
+            let selected = model.selectedSeriesIds.contains(series.id)
+            Image(systemName: selected ? "checkmark.circle.fill" : "circle")
+                .font(.title2)
+                .foregroundStyle(.white, selected ? Color.accentColor : .black.opacity(0.4))
+                .padding(6)
+        }
+    }
+
+    #if os(iOS)
+    private static let selectionBarPlacement = ToolbarItemPlacement.bottomBar
+    #else
+    private static let selectionBarPlacement = ToolbarItemPlacement.automatic
+    #endif
+
+    /// [NUEVO] Bottom bar of multi-select: pick series, then download all their books.
+    @ToolbarContentBuilder private var selectionBar: some ToolbarContent {
+        ToolbarItemGroup(placement: Self.selectionBarPlacement) {
+            Button("Select page") { model.selectPage() }
+            Spacer()
+            Button("Download (\(model.selectedSeriesIds.count))") { confirmSeriesDownload = true }
+                .disabled(model.selectedSeriesIds.isEmpty)
         }
     }
 

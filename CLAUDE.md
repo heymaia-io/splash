@@ -1,81 +1,115 @@
 # CLAUDE.md
 
-This file is auto-derived from a [graphify](https://github.com/safishamsi/graphify) knowledge graph of this
-repository (`graphify-out/graph.json`, `graphify-out/GRAPH_REPORT.md`), not from a manual code read. Regenerate
-with `/graphify --update` after significant changes, and re-run this doc's generation if the module map below
-goes stale.
-
 ## What this is
 
-**Komelia** — a self-hosted manga/comic (and ebook) reader client, built as a Kotlin Multiplatform app targeting
-Android, Desktop (JVM), and Web (Wasm/JS), talking to a [Komga](https://github.com/gotson/komga) media server
-backend. It also ships a browser extension (`komelia-komf-extension`) that integrates with **Komf** (a
-Komga metadata-fetching companion tool), and bundles two forked web-based ebook readers
-(`komga-webui`, `ttu-ebook-reader`) for EPUB support.
+**Splash** is a native iOS client for [Komga](https://github.com/gotson/komga), the self-hosted comic, manga and
+ebook server. It is a Swift/SwiftUI port of [Komelia](https://github.com/Snd-R/Komelia), the Kotlin Multiplatform
+Komga client, rebuilt around Apple frameworks and extended with full offline reading.
 
-Root project lives under `kotlin/` (Gradle multi-module + a native CMake superbuild for image decoding,
-ONNX inference, and WebView embedding).
+Splash is an unofficial, independent client and is not affiliated with or endorsed by the Komga project.
 
-## Module map (Gradle `include()`s, cross-referenced with graph communities)
+**All work happens in `swift/`.** The `kotlin/` folder is an upstream Komelia clone kept as a read-only reference
+(it has its own `.git` and is gitignored by this repo). Do not edit anything under `kotlin/`, and do not port
+Android- or desktop-specific behaviour from it unless it is explicitly requested.
 
-| Module | Role |
+## Features
+
+- **Library browsing**: home, libraries, series, one-shots, collections, read lists and search.
+- **Readers**: paged (spreads, right-to-left, scale types, page transitions) and continuous/webtoon for images,
+  Readium for EPUB, and PDFKit-backed vector rendering for PDF.
+- **Offline mode**: books are downloaded through a background `URLSession`, verified with XXH3, stored locally and
+  served by an offline implementation of the same Komga API protocols, so every screen works unchanged without a
+  server. Read progress and metadata edits are queued and synced back when online.
+- **Live updates**: the server's SSE stream drives incremental refreshes of open screens and thumbnail invalidation.
+- **Adaptive UI**: single column on iPhone, split view on iPad, with keyboard shortcuts.
+- **No telemetry**: the app collects no user data. The privacy policy inherited from upstream Komelia is in its
+  repository (`PRIVACY_POLICY.MD`), not in this one.
+
+## Repository layout
+
+| Path | Contents |
 |---|---|
-| `komelia-app:androidApp` / `desktopApp` / `webApp` / `shared` | Per-platform app entry points + shared app-level DI (`AppRepositories`, `CoreModule`, `AndroidAppModule`/`DesktopAppModule`/`WasmAppModule`) |
-| `komelia-domain:core` | Core domain: settings repositories, image processing (`KomeliaImage`, upscaling, color correction), Coil integration |
-| `komelia-domain:offline` | Offline mode: local mirrors of Komga entities (`OfflineBook`, `OfflineSeries`), sync actions (`OfflineAction`/`OfflineActions` framework), metadata patch capabilities |
-| `komelia-domain:komga-api` | Komga REST client (`RemoteReferentialApi`, `RemoteLibraryApi`, `KomgaSeriesId`/`KomgaBookId` etc.) |
-| `komelia-ui` | Compose Multiplatform UI: reader screens (paged/continuous), book/series screens, settings dialogs, bulk actions, filters, Komf settings tabs |
-| `komelia-infra:database:{transaction,shared,sqlite,wasm}` | Persistence layer — Exposed/SQLite on JVM/Android, no-op/IndexedDB-backed repos on Wasm |
-| `komelia-infra:image-decoder:{shared,vips,wasm-image-worker}` | Native image decoding via libvips (JNI) and a Wasm worker actor (`CanvasImageActor`) |
-| `komelia-infra:jni` | Shared JNI native bindings |
-| `komelia-infra:onnxruntime:{api,jvm}` | ONNX Runtime execution providers (CPU/CUDA/ROCm/DirectML/TensorRT/WebGPU) for ML-based upscaling/panel detection |
-| `komelia-infra:webview` | Native WebView embedding (WebView2 on Windows, WebKit2GTK on Linux) used to host the epub readers |
-| `komelia-komf-extension:{app,content,background,popup,shared}` | Browser extension integrating with Komf for metadata jobs |
-| `komelia-epub-reader/komga-webui`, `komelia-epub-reader/ttu-ebook-reader` | Vendored/forked web EPUB readers (Vue + Svelte), hosted in-app via the native WebView module |
-| `third_party/*` | Vendored deps: ChipTextField, compose-sonner, secret-service (composite build) |
+| `swift/Splash.xcodeproj`, `swift/Splash/` | iOS app target (iOS 18+) and its resources; entry point `swift/Splash/App/SplashApp.swift` |
+| `swift/Packages/SplashKit` | Main local SPM package, one target per upstream Gradle module |
+| `swift/Packages/SplashEpubKit` | Readium-based EPUB reader; separate package because Readium is iOS-only |
+| `swift/Config` | `Info.plist`, StoreKit configuration |
+| `docs/port-map.md` | 1:1 mapping from Komelia's Kotlin symbols to their Swift counterparts, plus deliberate deviations |
+| `docs/wire-format.md` | The Komga wire contract (107 operations) the client is built against |
+| `fixtures/komga` | Dockerized Komga instance with deterministic seed data, used by the contract tests |
+| `tools/wire_contract_check.py` | Checks the client's requests against `fixtures/komga/openapi.json` |
+| `graphify-out/` | Knowledge graph of the repository (see below) |
+| `TRADEMARKS.md` | What the code license does and does not grant over the name and icon |
 
-Native build: root `kotlin/CMakeLists.txt` runs an `ExternalProject_Add` superbuild chain —
-`ep_vips → ep_komelia_vips`, `ep_onnxruntime → ep_komelia_onnxruntime` (depends on vips), `ep_glib → ep_komelia_webview`
-(skipped on Android). Each native module also has its own standalone CMakeLists for JNI shared libs, with
-per-vendor GPU device-enumeration libs (CUDA/ROCm/Vulkan/DXGI) gated by CMake options.
+### `SplashKit` targets, in dependency order
 
-## Core domain model (god nodes — most cross-referenced entities)
+```
+KomgaAPI        models, identifiers, search conditions, API protocols (no networking)
+KomgaRemote     HTTP clients, cookie/API-key auth, SSE session
+SplashCore      settings, auth/secrets, image and color types
+SplashOffline   offline domain model, download and sync engines, action queue
+SplashDB        GRDB persistence implementing the Core/Offline repository protocols
+SplashImage     ImageIO/Core Graphics decoding pipeline
+SplashUI        SwiftUI screens and view models (depends only on protocols)
+SplashAppShared composition root (AppModule)
+```
 
-From the graph's centrality analysis, these are the entities everything else hangs off of — touch them carefully:
+`Package.swift` enforces the dependency direction: UI and domain code never see a concrete API or database type,
+only the protocols in `KomgaAPI`, `SplashCore` and `SplashOffline`. Keep it that way when adding code.
 
-1. `KomeliaBook` (124 edges) — central book model, referenced across reader, offline, bulk-actions, and screen communities
-2. `KomgaSeries` (101 edges) — central series model, same cross-cutting pattern
-3. `Op` (84 edges)
-4. `KomeliaImage` (69 edges) — image processing pipeline core type
-5. `ViewModelFactory` (59 edges)
-6. `ImageReaderSettingsRepository` (58 edges)
-7. `StateHolder` (55 edges)
-8. `DialogTab` (51 edges)
-9. `DropdownChoiceMenu()` (50 edges)
-10. `ReaderSettingsRepositoryWrapper` (49 edges)
+## Requirements
 
-`KomeliaBook` and `KomgaSeries` have the highest betweenness centrality in the whole graph (0.186 and 0.100) —
-they are the bridge nodes between almost every feature area (reader, offline, bulk actions, home/library
-screens, Komf integration). Treat changes to their shape as cross-cutting.
+- Xcode 16 or later (Swift 6 toolchain)
+- iOS 18+ device or simulator
+- macOS 15+ to run the package tests on the host
+- Docker, for the fixture server used by the contract tests
 
-## Known structural notes (from graph diagnostics)
+## Building
 
-- **Import cycle**: `komelia-epub-reader/komga-webui/src/App.vue → EpubReader.vue → main.ts → App.vue` (3-file cycle in the vendored webui).
-- **Low-cohesion clusters** flagged by community detection as candidates for splitting if touched again:
-  `Book Filter Conditions` (cohesion 0.05), `Image Upscaling Settings` (0.03), `Epub Reader (Vue)` (0.03).
-- **740 weakly-connected/isolated nodes**, mostly native build config symbols (`PKG_CONFIG_DIR`, `PKG_CONFIG_LIBDIR`, etc.) —
-  expected for build-system tokens, not a code smell.
-- Two vendored web readers (`komga-webui`, `ttu-ebook-reader`) are forks of upstream `gotson/komga` and
-  `ttu-ttu/ebook-reader` respectively — check upstream before making non-trivial changes there.
+Open `swift/Splash.xcodeproj` in Xcode and run the `Splash` scheme, or build from the command line:
 
-## Privacy
+```sh
+xcodebuild -project swift/Splash.xcodeproj -scheme Splash \
+  -destination 'platform=iOS Simulator,name=iPhone 16' build
+```
 
-`PRIVACY_POLICY.MD` states the app collects no user data at all — there is intentionally no telemetry/analytics
-opt-out mechanism beyond uninstalling.
+**Signing:** the Apple Developer team ID must never be committed to `project.pbxproj`. Pass it at build time
+(for example `DEVELOPMENT_TEAM=<id>` on the `xcodebuild` command line) and keep it out of the repo.
+
+## Testing
+
+`SplashKit` builds for macOS, so its tests run on the host without a simulator:
+
+```sh
+cd swift/Packages/SplashKit
+swift test
+```
+
+The contract tests in `KomgaRemoteTests` need the fixture server:
+
+```sh
+cd fixtures/komga
+./setup.sh          # generate CBZs, start the container, seed data, dump openapi.json
+docker compose down # stop; data persists in ./data (gitignored)
+```
+
+The fixture server listens on `http://localhost:25601` with the credentials documented in `fixtures/komga/README.md`.
+
+## Attribution and licensing
+
+Splash is licensed under the Apache License 2.0 (see `LICENSE`). The **name "Splash" and the app icon are not covered
+by that license**. Forks must use a different name and icon (see `TRADEMARKS.md`).
+
+It is a derivative work of [Komelia](https://github.com/Snd-R/Komelia) (Apache 2.0) and of
+[komga-client](https://github.com/Snd-R/komga-client) (MIT), both by Snd-R. `NOTICE` records the attributions and the
+bundled third-party licenses, which are also shown in the app under Settings › Third-party licenses. Keep `NOTICE`
+up to date when adding dependencies.
 
 ## Working with the graph
 
-- `graphify query "<question>"` — ask the graph directly instead of grepping (BFS/DFS traversal over `graph.json`)
-- `graphify path "A" "B"` — shortest path between two concepts/entities
-- `graphify explain "SomeSymbol"` — plain-language explanation of a node
-- `/graphify --update` — re-run after code changes to keep the graph (and this map) current
+`graphify-out/` is the knowledge graph of this repository. Its contents may predate the Swift port, so check
+`GRAPH_REPORT.md` before relying on it, and regenerate it after significant changes:
+
+- `/graphify --update`: re-run to refresh the graph (and this file's architecture notes if they go stale)
+- `graphify query "<question>"`: ask the graph directly instead of grepping
+- `graphify path "A" "B"`: shortest path between two concepts or entities
+- `graphify explain "SomeSymbol"`: plain-language explanation of a node

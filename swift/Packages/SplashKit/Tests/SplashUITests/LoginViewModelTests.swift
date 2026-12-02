@@ -27,7 +27,14 @@ final class TestSession: LoginSession {
     }
 
     var hasSession: Bool
+    /// [NUEVO] Offline fallback stub: `offlineAvailable` mirrors the premium gate plus downloaded content.
+    var offlineAvailable = false
+    var offlineRequests: [String] = []
     func hasStoredSession(serverURL: String) async -> Bool { hasSession }
+    func enterOfflineIfAvailable(serverURL: String) async -> Bool {
+        offlineRequests.append(serverURL)
+        return offlineAvailable
+    }
     func switchServer(to serverURL: String) async { switchedTo.append(serverURL) }
     func storeApiKey(_ apiKey: String, serverURL: String) async throws {
         try await apiKeys.setApiKey(apiKey, serverURL: serverURL)

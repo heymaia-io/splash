@@ -107,6 +107,16 @@ struct ModelDecodingTests {
         komelia.localFileLastModified = book.fileLastModified.addingTimeInterval(5)
         #expect(komelia.isLocalFileOutdated)
     }
+
+    /// [NUEVO] The one skip rule for bulk downloads: missing or stale books are queued, current ones are not.
+    @Test func needsDownloadIsMissingOrOutdated() throws {
+        let book = try Fixture.decode(KomgaBook.self, "book")
+        #expect(SplashBook(book: book).needsDownload)
+        #expect(!SplashBook(book: book, downloaded: true, localFileLastModified: book.fileLastModified).needsDownload)
+        let stale = SplashBook(
+            book: book, downloaded: true, localFileLastModified: book.fileLastModified.addingTimeInterval(-60))
+        #expect(stale.needsDownload)
+    }
 }
 
 @Suite("Server info (/actuator/info)")

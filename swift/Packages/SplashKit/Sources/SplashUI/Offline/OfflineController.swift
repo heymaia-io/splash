@@ -128,6 +128,16 @@ public final class OfflineController {
 
     public func download(book id: KomgaBookId) { gated { try await $0.downloadBook(id) } }
     public func download(series id: KomgaSeriesId) { gated { try await $0.downloadSeries(id) } }
+    /// [NUEVO] Multi-series selection from the library screen.
+    public func download(series ids: [KomgaSeriesId]) { gated { try await $0.downloadSeries(ids) } }
+    /// [NUEVO] Whole library, from the library toolbar.
+    public func download(library id: KomgaLibraryId) { gated { try await $0.downloadLibrary(id) } }
+    /// [NUEVO] Multi-book selection inside a series.
+    public func download(books ids: [KomgaBookId]) {
+        gated { service in
+            for id in ids { try await service.downloadBook(id) }
+        }
+    }
     public func retry(_ id: KomgaBookId) { gated { try await $0.retry(id) } }
 
     public func cancel(_ id: KomgaBookId) { run { try await $0.cancel(id) } }
