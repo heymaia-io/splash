@@ -69,13 +69,14 @@ public struct BookDownloadService: Sendable {
     }
 
     /// Checks the downloaded bytes against the book's size and (when present) Komga's XXH3-128 `fileHash`.
-    public func verify(file: URL, book: KomgaBook) throws {
+    /// `checkHash: false` is for a file whose hash the caller has just computed, so it is not read twice.
+    public func verify(file: URL, book: KomgaBook, checkHash: Bool = true) throws {
         let attributes = try FileManager.default.attributesOfItem(atPath: file.path(percentEncoded: false))
         let size = (attributes[.size] as? NSNumber)?.int64Value ?? -1
         if book.sizeBytes > 0, size != book.sizeBytes {
             throw OfflineError.integrityCheckFailed("expected \(book.sizeBytes) bytes, got \(size)")
         }
-        guard verifyHash, !book.fileHash.isEmpty else { return }
+        guard checkHash, verifyHash, !book.fileHash.isEmpty else { return }
         let hash = try FileHasher.xxh3_128Hex(of: file)
         if hash.caseInsensitiveCompare(book.fileHash) != .orderedSame {
             throw OfflineError.integrityCheckFailed("file hash \(hash) does not match \(book.fileHash)")
@@ -89,20 +90,40 @@ public struct BookDownloadService: Sendable {
         let destination = fileLocator.fileURL(for: prepared.storedPath)
         try Self.moveReplacing(stagedFile, to: destination)
         do {
-            let context = try await remote()
-            let source = RemoteImportSource(api: context.api)
-            let server = try await actions.mediaServerSave.execute(serverUrl: prepared.serverURL.absoluteString)
-            try await actions.libraryImport.execute(prepared.library, serverId: server.id)
-            try await actions.seriesImport.execute(prepared.series, source: source)
-            let user = try await actions.userImport.execute(prepared.user, serverId: server.id)
-            try await actions.bookImport.execute(
-                book: prepared.book, fileDownloadPath: prepared.storedPath, userId: user.id,
-                localFileModifiedDate: prepared.book.fileLastModified, source: source)
+            try await registerImport(prepared)
         } catch {
             let alreadyImported = try? await actions.environment.store.read { try $0.books.exists(prepared.book.id) }
             if alreadyImported != true { try? FileManager.default.removeItem(at: destination) }
             throw error
         }
+    }
+
+    /// [NUEVO] Registers a file the user placed on the device (the Import folder) as a downloaded book, without
+    /// transferring it. Unlike `finish`, a failed registration moves the file back to `sourceFile` rather than
+    /// deleting it: the Import folder holds the user's only copy.
+    public func importLocal(_ prepared: PreparedDownload, from sourceFile: URL, hashChecked: Bool) async throws {
+        try verify(file: sourceFile, book: prepared.book, checkHash: !hashChecked)
+        let destination = fileLocator.fileURL(for: prepared.storedPath)
+        try Self.moveReplacing(sourceFile, to: destination)
+        do {
+            try await registerImport(prepared)
+        } catch {
+            try? Self.moveReplacing(destination, to: sourceFile)
+            throw error
+        }
+    }
+
+    /// The import sequence of the Kotlin `downloadBook` flow: server → library → series → user → book.
+    private func registerImport(_ prepared: PreparedDownload) async throws {
+        let context = try await remote()
+        let source = RemoteImportSource(api: context.api)
+        let server = try await actions.mediaServerSave.execute(serverUrl: prepared.serverURL.absoluteString)
+        try await actions.libraryImport.execute(prepared.library, serverId: server.id)
+        try await actions.seriesImport.execute(prepared.series, source: source)
+        let user = try await actions.userImport.execute(prepared.user, serverId: server.id)
+        try await actions.bookImport.execute(
+            book: prepared.book, fileDownloadPath: prepared.storedPath, userId: user.id,
+            localFileModifiedDate: prepared.book.fileLastModified, source: source)
     }
 
     static func moveReplacing(_ source: URL, to destination: URL) throws {

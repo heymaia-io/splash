@@ -18,11 +18,15 @@ public final class OfflineModule: Sendable {
     public let taskProcessor: TaskProcessor
     public let syncManager: SyncManager
     public let fileLocator: OfflineFileLocator
+    /// [NUEVO] Registers comics the user copied into the Import folder (see `SplashOffline/Import`).
+    public let localImport: LocalImportService
 
     /// - Parameters:
     ///   - remote: current online API + server URL; throw when not logged in.
     ///   - bookFileRequest: authenticated `GET /api/v1/books/{id}/file` (`RemoteBookApi.bookFileRequest`).
     ///   - downloadRoot: the download folder; re-evaluated on every use (defaults to `settings.downloadDirectory`).
+    ///   - importRoot / importStateFile: the Import folder and its saved report. The defaults are a throwaway
+    ///     temp location for tests and previews; the app passes folders in its container.
     public init(
         store: any OfflineDataStore,
         tasksRepository: any OfflineTasksRepository,
@@ -32,7 +36,9 @@ public final class OfflineModule: Sendable {
         bookFileRequest: @escaping URLSessionDownloadManager.RequestProvider,
         downloadConfiguration: DownloadManagerConfiguration = DownloadManagerConfiguration(),
         downloadRoot: (@Sendable () -> URL)? = nil,
-        verifyDownloadHash: Bool = true
+        verifyDownloadHash: Bool = true,
+        importRoot: URL = FileManager.default.temporaryDirectory.appending(path: "splash-import", directoryHint: .isDirectory),
+        importStateFile: URL = FileManager.default.temporaryDirectory.appending(path: "splash-import-state.json")
     ) {
         self.store = store
         self.settings = settings
@@ -52,6 +58,10 @@ public final class OfflineModule: Sendable {
             service: service, store: store, requestProvider: bookFileRequest, configuration: downloadConfiguration)
         downloads = OfflineDownloads(
             store: store, taskEmitter: taskEmitter, fileLocator: fileLocator, manager: downloadManager)
+        localImport = LocalImportService(
+            root: importRoot, catalog: RemoteBookCatalog(remote: remote),
+            registrar: BookFileRegistrar(service: service, store: store), store: store,
+            stateStore: JSONLocalImportStateStore(fileURL: importStateFile))
 
         let handler = TaskHandler(
             actions: actions, tasksRepository: tasksRepository, downloadManager: downloadManager,

@@ -21,17 +21,22 @@ public final class AppModule: AppSession {
         public var thumbnailCache: ThumbnailLoader.Configuration
         public var downloadRoot: URL
         public var downloadConfiguration: DownloadManagerConfiguration
+        /// [NUEVO] Files shared through the Files app / Finder, imported by `LocalImportService`.
+        public var importRoot: URL
+        public var importStateFile: URL
 
         public init(
             database: SplashDatabase, secrets: any SecretsRepository,
             thumbnailCache: ThumbnailLoader.Configuration = .default, downloadRoot: URL,
-            downloadConfiguration: DownloadManagerConfiguration
+            downloadConfiguration: DownloadManagerConfiguration, importRoot: URL, importStateFile: URL
         ) {
             self.database = database
             self.secrets = secrets
             self.thumbnailCache = thumbnailCache
             self.downloadRoot = downloadRoot
             self.downloadConfiguration = downloadConfiguration
+            self.importRoot = importRoot
+            self.importStateFile = importStateFile
         }
     }
 
@@ -48,6 +53,7 @@ public final class AppModule: AppSession {
     public let offlineSettings: OfflineSettingsStateRepository
     public let remoteApi: RemoteKomgaApi
     public private(set) var offlineController: OfflineController?
+    public private(set) var localImportController: LocalImportController?
     public private(set) var entitlements: PremiumEntitlementStore?
     public let privacyState: PrivacyStateRepository
     /// Built after `init` because it needs the access policy, exactly like `offlineController`.
@@ -120,7 +126,8 @@ public final class AppModule: AppSession {
                 return api.remoteBookApi.bookFileRequest(id)
             },
             downloadConfiguration: storage.downloadConfiguration,
-            downloadRoot: { downloadRoot })
+            downloadRoot: { downloadRoot },
+            importRoot: storage.importRoot, importStateFile: storage.importStateFile)
         offline = offlineModule
         let remote = RemoteKomgaApi(http: http, offlineBooks: offline.bookStates, offlineEvents: offline.events)
         remoteApi = remote
@@ -164,6 +171,8 @@ public final class AppModule: AppSession {
             wifiOnly: UserDefaults.standard.bool(forKey: wifiOnlyKey),
             onWifiOnlyChange: { UserDefaults.standard.set($0, forKey: wifiOnlyKey) })
         module.offlineController = controller
+        module.localImportController = LocalImportController(
+            importer: module.offline.localImport, modeSwitch: module, access: module.accessPolicy)
         // Same access policy as downloads: one purchase gates both.
         module.privacy = PrivacyController(
             state: privacyState, settings: settings, access: module.accessPolicy)
@@ -190,13 +199,20 @@ public final class AppModule: AppSession {
         values.isExcludedFromBackup = true  // re-downloadable content must not bloat iCloud backups
         try? downloads.setResourceValues(values)
 
+        // Shared with the Files app and Finder (`UIFileSharingEnabled`), so the user can copy comics in over USB.
+        let documents = try FileManager.default.url(
+            for: .documentDirectory, in: .userDomainMask, appropriateFor: nil, create: true)
+        let importRoot = documents.appending(path: "Import", directoryHint: .isDirectory)
+        try FileManager.default.createDirectory(at: importRoot, withIntermediateDirectories: true)
+
         let database = try SplashDatabase(directory: directory)
         let wifiOnlyKey = wifiOnlyKey
         let storage = Storage(
             database: database, secrets: KeychainSecretsRepository(), downloadRoot: downloads,
             downloadConfiguration: .background(
                 identifier: downloadSessionIdentifier,
-                allowsCellularAccess: { !UserDefaults.standard.bool(forKey: wifiOnlyKey) }))
+                allowsCellularAccess: { !UserDefaults.standard.bool(forKey: wifiOnlyKey) }),
+            importRoot: importRoot, importStateFile: directory.appending(path: "import-state.json"))
         return try await make(storage: storage, accessPolicy: accessPolicy)
     }
 
@@ -268,6 +284,7 @@ public final class AppModule: AppSession {
             service: offline.downloads, modeSwitch: self, access: policy, wifiOnly: old.wifiOnly,
             onWifiOnlyChange: { UserDefaults.standard.set($0, forKey: Self.wifiOnlyKey) })
         offlineController = controller
+        localImportController = LocalImportController(importer: offline.localImport, modeSwitch: self, access: policy)
         controller.start()
         // Privacy is gated by the same policy, so it must be rebuilt too — otherwise it keeps asking the
         // policy that was swapped out. Rebuilding drops `isUnlocked`, which fails safe (re-locks).

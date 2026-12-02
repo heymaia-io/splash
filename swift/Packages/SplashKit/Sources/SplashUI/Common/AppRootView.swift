@@ -1,5 +1,6 @@
 import SplashCore
 import KomgaAPI
+import SplashOffline
 import SwiftUI
 
 /// What the root of the UI needs from the composition root.
@@ -10,6 +11,8 @@ public protocol AppSession: LoginSession {
     /// Live server events (SSE) — active only while authenticated and in the foreground.
     func setLiveEventsActive(_ active: Bool)
     var offlineController: OfflineController? { get }
+    /// Import of comics copied into the Import folder; nil when the app has none (tests and previews).
+    var localImportController: LocalImportController? { get }
     var isOfflineMode: Bool { get }
     /// Bumped when the active API changes (online ↔ offline); screens are rebuilt.
     var contentGeneration: Int { get }
@@ -94,6 +97,8 @@ public struct AppRootView: View {
         }
         .environment(\.thumbnailLoader, session.viewModelFactory.thumbnails)
         .environment(\.offlineController, session.offlineController)
+        .environment(\.localImportController, session.localImportController)
+        .environment(\.openReader) { request in open(request) }
         .environment(\.privacy, session.privacy)
         .preferredColorScheme(session.settings.value.appTheme.colorScheme)
         .background(session.settings.value.appTheme == .darker ? Color.black.ignoresSafeArea() : nil)
@@ -196,6 +201,10 @@ public struct AppRootView: View {
         // reached by `initialBook` at launch, which is restored from the last session and can name a book
         // hidden since. Silently doing nothing is deliberate: an error would confirm the book exists.
         guard !(session.privacy?.filter() ?? .disabled).isHidden(book: book) else { return }
+        if let file = request.localFile {
+            openLocalFile(request, file: file)
+            return
+        }
         guard book.media.mediaProfile == .epub, !book.media.epubDivinaCompatible else {
             Task { readerApi = await session.readingApi(for: book); readingBook = request }
             return
@@ -206,6 +215,19 @@ public struct AppRootView: View {
                 book: book, source: source, api: session.viewModelFactory.apiProvider(),
                 settings: session.epubSettings)
         }
+    }
+
+    /// A file from the import report. It is not a download, so it never goes through the server or the offline
+    /// store, and its progress is not saved.
+    private func openLocalFile(_ request: ReadRequest, file: LocalComicFile) {
+        if request.book.media.mediaProfile == .epub {
+            epubModel = EpubReaderModel(
+                book: request.book, source: .local(file: file.url), api: session.viewModelFactory.apiProvider(),
+                settings: session.epubSettings, markReadProgress: false)
+            return
+        }
+        readerApi = LocalFileKomgaApi(file: file, base: session.offlineApi)
+        readingBook = request
     }
 
     @ViewBuilder private func epubReader(_ model: EpubReaderModel) -> some View {
@@ -222,7 +244,8 @@ public struct AppRootView: View {
     /// Image reader pushed over the main navigator (Kotlin: `navigator.parent.push(ImageReaderScreen)`).
     private func reader(_ request: ReadRequest, navigator: MainNavigator) -> some View {
         ReaderView(model: session.viewModelFactory.readerViewModel(
-            bookId: request.book.id, api: readerApi, initialPage: request.page)) { exit in
+            bookId: request.book.id, api: readerApi, markReadProgress: request.localFile == nil,
+            initialPage: request.page)) { exit in
             readingBook = nil
             readerApi = nil
             // Finishing the last book returns to its series (`navigator replace MainScreen(SeriesScreen)`).

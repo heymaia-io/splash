@@ -41,6 +41,11 @@ public struct SettingsView: View {
                 NavigationLink { ImageReaderSettingsView(settings: session.viewModelFactory.imageReaderSettings) } label: {
                     Label("Image reader", systemImage: "book")
                 }
+                if let importer = session.localImportController {
+                    NavigationLink { LocalImportView(controller: importer) } label: {
+                        Label("Import", systemImage: "square.and.arrow.down")
+                    }
+                }
                 NavigationLink { DownloadsSettingsView() } label: {
                     Label("Downloads", systemImage: "arrow.down.circle")
                 }

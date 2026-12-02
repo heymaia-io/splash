@@ -44,6 +44,11 @@ public actor ZipEntryExtractor: DivinaExtractor, EpubExtractor {
         return await buffer.data
     }
 
+    /// Every entry name in the archive, in archive order. Lists the pages of a comic outside the library.
+    public func entryNames(file: URL) async throws -> [String] {
+        try await archive(for: file).entries().map(\.path)
+    }
+
     /// Drops cached handles (e.g. before deleting a file).
     public func evict(file: URL) {
         entries.removeAll { $0.url == file.standardizedFileURL }

@@ -109,10 +109,10 @@ public final class ViewModelFactory {
     /// offline store while the rest of the app stays online.
     public func readerViewModel(
         bookId: KomgaBookId, siblings: BookSiblingsContext = .series, api: (any KomgaApi)? = nil,
-        initialPage: Int? = nil
+        markReadProgress: Bool = true, initialPage: Int? = nil
     ) -> ReaderViewModel {
         ReaderViewModel(bookId: bookId, api: api ?? self.api, settings: imageReaderSettings, siblings: siblings,
-                        initialPage: initialPage)
+                        markReadProgress: markReadProgress, initialPage: initialPage)
     }
 
     func facetViewModel(_ facet: BrowseFacet) -> FacetBrowseViewModel {
