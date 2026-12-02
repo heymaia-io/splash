@@ -44,6 +44,12 @@ public final class MainScreenViewModel {
     }
 
     /// Persisted fire-and-forget: a failed write costs the user their tab selection, not their data.
+    /// Opens the Transfers screen from any tab, such as the global download bar.
+    public func showTransfers() {
+        navigator.replaceAll(.downloads)
+        navigator.push(.transfers)
+    }
+
     public func rememberLibrary(_ id: KomgaLibraryId?) {
         guard let settings else { return }
         Task { try? await settings.set(\.lastLibraryId, id?.rawValue) }

@@ -49,7 +49,7 @@ public enum MainTab: String, CaseIterable, Identifiable, Sendable {
         switch destination {
         case .home: .home
         case .library: .library
-        case .downloads: .downloads
+        case .downloads, .transfers: .downloads
         case .settings: .settings
         default: nil
         }

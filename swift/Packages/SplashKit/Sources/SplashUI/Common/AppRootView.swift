@@ -48,6 +48,18 @@ public struct AppRootView: View {
         _loginModel = State(initialValue: LoginViewModel(session: session))
     }
 
+    /// [NUEVO] Global progress for downloads in flight, above every screen. Tapping opens Transfers.
+    @ViewBuilder private func transferBanner(_ offline: OfflineController, model: MainScreenViewModel) -> some View {
+        let summary = offline.transferSummary(session.privacy?.filter() ?? .disabled)
+        if summary.isActive {
+            Button { model.showTransfers() } label: { TransferSummaryBar(summary: summary) }
+                .buttonStyle(.plain)
+                .padding(.vertical, 6)
+                .frame(maxWidth: .infinity)
+                .background(.regularMaterial)
+        }
+    }
+
     public var body: some View {
         Group {
             switch session.authState.state {
@@ -59,6 +71,9 @@ public struct AppRootView: View {
                     VStack(spacing: 0) {
                         if session.isOfflineMode, let offline = session.offlineController {
                             OfflineBanner(offline: offline)
+                        }
+                        if let offline = session.offlineController {
+                            transferBanner(offline, model: mainModel)
                         }
                         if let privacy = session.privacy, privacy.isUnlocked {
                             PrivacyBanner(privacy: privacy)

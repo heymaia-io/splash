@@ -186,48 +186,31 @@ struct OfflineBanner: View {
     }
 }
 
-/// The Downloads *tab*: the shelf of what is on the device. Configuration (offline mode, Wi-Fi, storage,
-/// the transfer list) lives in Settings → Downloads, so this screen stays a library view rather than a
-/// settings form.
+/// The Downloads tab is the library itself, pinned to the offline store. `LibraryScreen` is the same screen as
+/// online, so search, sort, filter, tags and the letter bar work unchanged; only downloads and server admin
+/// actions are left out (`LibraryViewModel.readsOfflineStore`).
 struct DownloadsView: View {
-    let cardWidth: CGFloat
+    @State var model: LibraryViewModel
     let navigate: (Destination) -> Void
     @Environment(\.offlineController) private var offline
-    @Environment(\.privacy) private var privacy
-    @State private var series: [KomgaSeries] = []
-    @State private var state: LoadState<Void> = .uninitialized
-    /// [NUEVO] The tab's two halves: the downloaded shelf, and every transfer with its own progress.
-    @State private var section: Section = .shelf
-
-    private enum Section: Hashable { case shelf, transfers }
 
     var body: some View {
-        Group {
-            if let offline {
-                content(offline)
-            } else {
-                ContentUnavailableView("Offline mode unavailable", systemImage: "icloud.slash")
-            }
-        }
-        .navigationTitle("Downloads")
-    }
-
-    @ViewBuilder private func content(_ offline: OfflineController) -> some View {
-        if !offline.access.isUnlocked {
+        if let offline, !offline.access.isUnlocked {
             locked(offline)
         } else {
-            ScrollView {
-                VStack(alignment: .leading, spacing: 16) {
-                    header(offline)
-                    switch section {
-                    case .shelf: shelf(offline)
-                    case .transfers: transfers(offline)
+            LibraryScreen(model: model, navigate: navigate, selectLibrary: { _ in })
+                // Keeps the shelf in step with downloads that start, finish or get removed. The library
+                // switch happens inside the model, so this callback is never used on this screen.
+                .task(id: offline?.downloads.count ?? 0) { await model.reload() }
+                .toolbar {
+                    if offline != nil {
+                        ToolbarItem(placement: .primaryAction) {
+                            Button { navigate(.transfers) } label: {
+                                Label("Transfers", systemImage: "arrow.down.circle")
+                            }
+                        }
                     }
                 }
-                .padding(.vertical)
-            }
-            .refreshable { await load(offline) }
-            .task(id: offline.downloads.count) { await load(offline) }
         }
     }
 
@@ -242,71 +225,39 @@ struct DownloadsView: View {
                 .buttonStyle(.borderedProminent)
         }
     }
+}
 
-    /// The global progress bar (only while something is in flight) above the section switch.
-    @ViewBuilder private func header(_ offline: OfflineController) -> some View {
-        let transfers = visibleTransfers(offline)
-        let summary = DownloadTransferSummary(downloads: transfers)
-        VStack(alignment: .leading, spacing: 12) {
-            if summary.isActive { TransferSummaryBar(summary: summary) }
-            Picker("Section", selection: $section) {
-                Text("Downloaded").tag(Section.shelf)
-                Text("Transfers (\(transfers.count))").tag(Section.transfers)
-            }
-            .pickerStyle(.segmented)
-        }
-        .padding(.horizontal)
-    }
+/// Every transfer with its own progress, reached from the Downloads toolbar and the global bar.
+struct TransfersView: View {
+    @Environment(\.offlineController) private var offline
+    @Environment(\.privacy) private var privacy
 
-    @ViewBuilder private func shelf(_ offline: OfflineController) -> some View {
-        switch state {
-        case .error(let error):
-            ErrorView(error: error) { Task { await load(offline) } }
-        case .uninitialized,
-             .loading where series.isEmpty:
-            ProgressView().frame(maxWidth: .infinity, minHeight: 200)
-        default:
-            if series.isEmpty, visibleTransfers(offline).isEmpty {
-                ContentUnavailableView("No downloads", systemImage: "arrow.down.circle",
-                                       description: Text("Books you download appear here."))
+    var body: some View {
+        Group {
+            if let offline {
+                content(offline)
             } else {
-                CardGrid(items: series, cardWidth: cardWidth) { item in
-                    Button { navigate(item.oneshot ? .oneshot(item.id) : .series(item.id)) } label: {
-                        SeriesCard(series: item)
-                    }
-                    .buttonStyle(.plain)
-                }
+                ContentUnavailableView("Offline mode unavailable", systemImage: "icloud.slash")
             }
         }
+        .navigationTitle("Transfers")
     }
 
-    /// Every transfer with its own progress: queued, running, failed and finished.
-    @ViewBuilder private func transfers(_ offline: OfflineController) -> some View {
-        let transfers = visibleTransfers(offline)
+    @ViewBuilder private func content(_ offline: OfflineController) -> some View {
+        // Transfer rows carry the book's title, so they hide exactly like a card does.
+        let transfers = offline.transfers(privacy?.filter() ?? .disabled)
         if transfers.isEmpty {
             ContentUnavailableView("No transfers", systemImage: "arrow.down.circle",
                                    description: Text("Downloads in progress, failed and finished appear here."))
         } else {
-            LazyVStack(alignment: .leading, spacing: 12) {
-                ForEach(transfers) { download in
-                    DownloadRow(download: download, offline: offline).padding(.horizontal)
+            ScrollView {
+                LazyVStack(alignment: .leading, spacing: 12) {
+                    ForEach(transfers) { download in
+                        DownloadRow(download: download, offline: offline).padding(.horizontal)
+                    }
                 }
+                .padding(.vertical)
             }
-        }
-    }
-
-    /// Transfer rows carry the book's title, so they hide exactly like a card does (privacy filter).
-    private func visibleTransfers(_ offline: OfflineController) -> [BookDownload] {
-        offline.visible(offline.sortedDownloads, privacy?.filter() ?? .disabled)
-    }
-
-    private func load(_ offline: OfflineController) async {
-        state = .loading
-        do {
-            series = try await offline.downloadedSeries()
-            state = .success(())
-        } catch {
-            if !error.isCancellation { state = .error(error) }
         }
     }
 }

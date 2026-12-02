@@ -52,7 +52,10 @@ public enum SeriesSortOption: String, SortOption {
 public final class LibraryViewModel {
     public enum Tab: Hashable { case series, collections, readLists }
 
-    public let libraryId: KomgaLibraryId?
+    public private(set) var libraryId: KomgaLibraryId?
+    /// [NUEVO] True for the Downloads tab: the list reads the offline store, so server admin actions and
+    /// downloads are not offered there.
+    public let readsOfflineStore: Bool
     public var currentTab: Tab = .series
     public private(set) var collectionsCount = 0
     public private(set) var readListsCount = 0
@@ -109,11 +112,12 @@ public final class LibraryViewModel {
     }
 
     init(api: any KomgaApi, libraryId: KomgaLibraryId?, authState: KomgaAuthenticationState,
-         settings: CommonSettingsRepository, events: KomgaEventSource,
+         settings: CommonSettingsRepository, events: KomgaEventSource, readsOfflineStore: Bool = false,
          hiddenFilter: @escaping @MainActor () -> HiddenContentFilter = { .disabled },
          hiddenChanges: @escaping @MainActor () -> AsyncStream<PrivacyState> = { noHiddenChanges }) {
         self.api = api
         self.libraryId = libraryId
+        self.readsOfflineStore = readsOfflineStore
         self.authState = authState
         self.settings = settings
         sort = Self.rememberedSort(settings)
@@ -178,7 +182,13 @@ public final class LibraryViewModel {
     private var seriesActions: SeriesAdminActions { SeriesAdminActions(api: api, events: events) }
 
     public func canManageSeries(isOfflineMode: Bool) -> Bool {
-        SeriesAdminActions.canManage(authState: authState, isOfflineMode: isOfflineMode)
+        SeriesAdminActions.canManage(authState: authState, isOfflineMode: isOfflineMode || readsOfflineStore)
+    }
+
+    /// [NUEVO] The Downloads scope switches library in place; the Library root replaces itself instead.
+    public func switchLibrary(to id: KomgaLibraryId?) async {
+        libraryId = id
+        await reload()
     }
 
     public func renameSeries(_ series: KomgaSeries, to title: String) async {
@@ -382,7 +392,7 @@ struct LibraryScreen: View {
             }
             .padding(.vertical)
         }
-        .navigationTitle("Library")
+        .navigationTitle(model.readsOfflineStore ? "Downloads" : "Library")
         // No library-scoped search field here: the shell's search bar is global by design, so searching from
         // inside a library queries every library instead of silently filtering the current one.
         .toolbar {
@@ -494,7 +504,7 @@ struct LibraryScreen: View {
     }
 
     @ViewBuilder private func libraryOption(title: String, id: KomgaLibraryId?) -> some View {
-        Button { selectLibrary(id) } label: {
+        Button { choose(id) } label: {
             if model.libraryId == id {
                 Label(title, systemImage: "checkmark")
             } else {
@@ -560,7 +570,12 @@ struct LibraryScreen: View {
     }
 
     /// [NUEVO] Downloads need the premium-gated offline store and only make sense online.
-    private var canDownload: Bool { offline?.isOfflineMode == false }
+    private var canDownload: Bool { offline?.isOfflineMode == false && !model.readsOfflineStore }
+
+    /// Downloads scope keeps the library switch on its own screen; the Library root replaces itself as before.
+    private func choose(_ id: KomgaLibraryId?) {
+        if model.readsOfflineStore { Task { await model.switchLibrary(to: id) } } else { selectLibrary(id) }
+    }
 
     @ViewBuilder private func selectionBadge(_ series: KomgaSeries) -> some View {
         if model.isSelecting {

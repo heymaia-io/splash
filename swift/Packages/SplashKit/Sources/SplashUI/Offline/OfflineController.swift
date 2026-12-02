@@ -124,6 +124,14 @@ public final class OfflineController {
 
     public func state(of bookId: KomgaBookId) -> BookDownload? { downloads[bookId] }
 
+    /// Transfers the privacy filter lets through. The Transfers screen and the global bar both read this,
+    /// so they always agree.
+    public func transfers(_ filter: HiddenContentFilter) -> [BookDownload] { visible(sortedDownloads, filter) }
+
+    public func transferSummary(_ filter: HiddenContentFilter) -> DownloadTransferSummary {
+        DownloadTransferSummary(downloads: transfers(filter))
+    }
+
     // MARK: Actions (gated)
 
     public func download(book id: KomgaBookId) { gated { try await $0.downloadBook(id) } }

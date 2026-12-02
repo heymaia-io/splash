@@ -16,6 +16,8 @@ public enum Destination: Hashable, Sendable {
     case facet(BrowseFacet)
     /// Tab roots that are not Komga content (`MainTab.downloads` / `.settings`).
     case downloads
+    /// [NUEVO] Every transfer with its own progress; opened from the Downloads tab or the global bar.
+    case transfers
     case settings
 }
 

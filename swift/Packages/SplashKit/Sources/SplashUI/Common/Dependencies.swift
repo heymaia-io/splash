@@ -64,10 +64,13 @@ public final class ViewModelFactory {
             hiddenFilter: hiddenFilter, hiddenChanges: hiddenChanges)
     }
 
-    func libraryViewModel(libraryId: KomgaLibraryId?) -> LibraryViewModel {
+    /// `api` pins the list to a store (the Downloads tab passes the offline one), as `seriesViewModel` does.
+    func libraryViewModel(
+        libraryId: KomgaLibraryId?, api: (any KomgaApi)? = nil, readsOfflineStore: Bool = false
+    ) -> LibraryViewModel {
         LibraryViewModel(
-            api: api, libraryId: libraryId, authState: authState, settings: settings, events: events,
-            hiddenFilter: hiddenFilter, hiddenChanges: hiddenChanges)
+            api: api ?? self.api, libraryId: libraryId, authState: authState, settings: settings, events: events,
+            readsOfflineStore: readsOfflineStore, hiddenFilter: hiddenFilter, hiddenChanges: hiddenChanges)
     }
 
     /// `api` pins a screen to a specific store (the Downloads tab passes the offline one). Server-side

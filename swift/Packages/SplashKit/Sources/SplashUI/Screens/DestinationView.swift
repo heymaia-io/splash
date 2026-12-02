@@ -53,7 +53,11 @@ struct DestinationView: View {
         case .facet(let facet):
             FacetBrowseScreen(model: factory.facetViewModel(facet), navigate: navigate)
         case .downloads:
-            DownloadsView(cardWidth: cardWidth, navigate: navigate)
+            DownloadsView(
+                model: factory.libraryViewModel(libraryId: nil, api: offlineApi, readsOfflineStore: true),
+                navigate: navigate)
+        case .transfers:
+            TransfersView()
         case .settings:
             // Resolved by `AppRootView`, which holds the composition root this view does not see.
             EmptyView()
