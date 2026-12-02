@@ -15,6 +15,11 @@ Splash is an unofficial, independent client and is not affiliated with or endors
 - **Offline mode** — books are downloaded through a background `URLSession`, verified with XXH3, stored
   locally and served by an offline implementation of the same Komga API protocols, so every screen works
   unchanged without a server. Read progress and metadata edits are queued and synced back when online.
+- **Downloads** — library, series and book downloads with multi-select of series, a global transfer bar while
+  transfers run, a Transfers screen, and a Downloads tab that is the library pinned to the offline store.
+- **Local import** — comics copied over USB into the app's Import folder (Files app or Finder) are matched to
+  books on your server by XXH3 hash. Matches are moved into your downloads. Unmatched files stay in Import and are
+  listed under Settings › Import, where they can be read without being treated as downloads.
 - **Live updates** — the server's SSE stream drives incremental refreshes of open screens and thumbnail
   invalidation.
 - **Adaptive UI** — single column on iPhone, split view on iPad, with keyboard shortcuts.

@@ -1,1073 +1,1036 @@
-# Graph Report - .  (2026-09-17)
+# Graph Report - splash  (2026-12-02)
 
 ## Corpus Check
-- 38 files · ~120,990 words
+- 111 files · ~151,782 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 4488 nodes · 11648 edges · 233 communities (190 shown, 43 thin omitted)
-- Extraction: 92% EXTRACTED · 8% INFERRED · 0% AMBIGUOUS · INFERRED: 982 edges (avg confidence: 0.81)
+- 5520 nodes · 13778 edges · 265 communities (179 shown, 86 thin omitted)
+- Extraction: 91% EXTRACTED · 9% INFERRED · 0% AMBIGUOUS · INFERRED: 1255 edges (avg confidence: 0.83)
 - Token cost: 0 input · 0 output
 
 ## Community Hubs (Navigation)
-- Komga API Surface
-- Reader Image Pipeline
-- Offline Data Store
-- Offline Komga APIs
-- Premium Entitlement & Paywall
-- Thumbnail Loading
-- Offline Series & Books
-- Keychain & Secrets
-- Module Imports
-- Readium JSON
-- UIKit Reader Views
-- Paged Requests
-- User & Activity Models
-- Settings Models
-- Navigation Shell
-- Offline Controller & Downloads
-- Content Cards
-- Offline Book Models
-- Book Wire Models
-- Server Events
-- Library Screen & Filtering
-- XXH3 File Hashing
-- Series Wire Models
-- Reader View Model
-- Remote Book API
-- Date & Duration Coding
-- Home Shelves & Filtering
-- Sync Manager Tests
-- Series Screen
-- Settings Screens
-- Continuous Reader
-- Search & Query Enums
-- Offline Search SQL
-- Collections & Read Lists API
-- Paged Reader
-- App Entry Point
-- Search Conditions
-- Offline Book DTOs
-- Offline Sync Actions
-- Book & Oneshot Screens
-- Thumbnail Loader Tests
-- Offline Series Records
-- App Module
-- View Model Factory
-- Sorting
-- Offline Repositories
-- Collection Screens
-- GRDBRead Progress Repository
-- Offline Records
-- Reader View
-- Remote Misc Apis
-- Settings State
-- GRDBSeries Dto Repository
-- Cards
-- Privacy Controller Tests
-- Privacy Controller
-- URLSession Download Manager
-- Search Screen
-- Login View Model
-- Hidden Content Filter Tests
-- GRDBSettings Stores
-- Library
-- Test Imports
-- Search Condition
-- Offline Downloads
-- Main Navigator
-- Komga Cookie Store
-- Search Condition
-- Search Operator
-- Task Data
-- Komga HTTPClient
-- Search Operator
-- Offline Book Api
-- Book Content Extractors
-- User
-- Task Queue Tests
-- Test Support
-- Hidden Content Filter
-- port map
-- Offline Komga Api
-- Book Download
-- Identifiers
-- Offline Domain Adapters
-- Offline Repository Protocols
-- Settings View
-- Splash App
-- wire format
-- Settings Store Tests
-- GRDBBook Repositories
-- App Root View
-- GRDBServer Repositories
-- GRDBServer Repositories
-- Offline Task Queue
-- Book Download Service
-- Sync Manager
-- Main Screen View Model
-- Library Server User Actions
-- Private Content Settings
-- Offline Komga Api Tests
-- Premium Access Policy
-- Load State & Reloading
-- Offline Settings
-- Privacy State Storage
-- GRDBBook Repositories
-- Page Image Loader
-- Migration Tests
-- Remote Misc Apis
-- Offline Migrations
-- Fixture Server Offline Tests
-- Offline Repository Tests
-- GRDBSeries Repositories
-- Model Decoding Tests
-- Home Screen Filter
-- Hidden Downloads Tests
-- Support
-- Readium Epub Reader
-- PRIVACY FEATURE PROMPT
-- Readium
-- Server
-- Settings Models
-- GRDBServer Repositories
-- Offline Task Emitter
-- Task Processor
-- Hide Menu Action
-- Library Screen
-- Readium Epub Reader
-- Offline Domain Adapters
-- Pdf Page Extractor
-- Epub Reader Model
-- Test Support
-- Reader Tests
-- Reader Image Tests
-- Readium Epub Reader
-- README
-- App Module
-- PRIVACY FEATURE PROMPT
-- Paywall View
-- Page
-- Multipart Form
-- Book Actions
-- Download Path Builder
-- Login View
-- Privacy Test Doubles
-- Readium Epub Reader
-- Window Size Class
-- README
-- Device Authentication
-- PRIVACY FEATURE PROMPT
-- Readium Epub Reader
-- Offline Komga Api
-- Search Operator
-- Server Sent Event Parser
-- Offline Read Progress
-- TRADEMARKS
-- Readium Epub Reader
-- Remote SSESession
-- Book Download
-- Offline Fallback View
-- Offline Record Tests
-- Login View Model Tests
-- CLAUDE
-- Server
-- Readium Epub Reader
-- App Module
-- PRIVACY FEATURE PROMPT
-- Download Views
-- Komga Authentication State
-- Async Broadcaster
-- README
-- App Module
-- Search Operator
-- Hidden Download Rows
-- Book Actions
-- GRDBSettings Stores
-- Task Processor
-- Licenses View
-- setup
-- PRIVACY FEATURE PROMPT
-- Komga HTTPClient
-- Komga HTTPClient
-- Home Screen Filter
-- port map
-- generate library
-- Server
-- Komga Authentication State
-- Login View Model
-- Unit Tests
-- Task Queue Tests
-- wire contract check
-- port map
-- PRIVACY FEATURE PROMPT
-- Server
-- Support
-- Package
-- Offline Module
-- Login View Model
-- Test Clock
-- Content
-- EpubReaderSettingsRepository
-- KomgaSeries
-- Mutex
-- OfflineEntitlementStore
-- DatabaseMigrator
-- Set
-- DatabaseWriter
-- PersistenceContainer
-- KomgaSeries
-- Duration
-- KomgaSeries
-- LoadState
-- Int64
-- KomgaSeries
-- AsyncStream
-- Bool
-- String
-- T
-- LocalizedStringKey
-- OfflineEntitlementStore
-- LoadState
-- KomgaSeries
-- LoadState
-- KomgaSeries
-- LoadState
-- KomgaSeries
-- LoadState
-- KomgaSeries
-- LoadState
-- KomgaSeries
-- LoadState
-- KomgaUser
-- WritableKeyPath
-- Database
-- Set
+- swift/Packages/SplashKit (134)
+- swift/Packages/SplashKit (99)
+- swift/Packages/SplashKit (89)
+- swift/Packages/SplashKit (86)
+- swift/Packages/SplashKit (77)
+- swift/Packages/SplashKit (76)
+- swift/Packages/SplashKit (75)
+- swift/Packages/SplashKit (74)
+- swift/Packages/SplashKit (73)
+- swift/Packages/SplashKit (67)
+- swift/Packages/SplashKit (66)
+- swift/Packages/SplashKit (65)
+- swift/Packages/SplashKit (63)
+- swift/Packages/SplashKit (63)
+- swift/Packages/SplashKit (62)
+- swift/Packages/SplashKit (59)
+- swift/Packages/SplashKit (58)
+- swift/Packages/SplashKit (57)
+- swift/Packages/SplashKit (57)
+- swift/Packages/SplashKit (55)
+- swift/Packages/SplashKit (54)
+- swift/Packages/SplashKit (53)
+- swift/Packages/SplashKit (45)
+- swift/Packages/SplashKit (44)
+- swift/Packages/SplashKit (44)
+- swift/Packages/SplashKit (44)
+- swift/Packages/SplashKit (43)
+- swift/Packages/SplashKit (43)
+- swift/Packages/SplashKit (41)
+- swift/Packages/SplashKit (41)
+- swift/Packages/SplashKit (41)
+- swift/Packages/SplashKit (40)
+- swift/Packages/SplashKit (40)
+- swift/Packages/SplashKit (39)
+- swift/Packages/SplashKit (37)
+- swift/Packages/SplashKit (37)
+- swift/Packages/SplashKit (37)
+- swift/Packages/SplashKit (37)
+- swift/Packages/SplashKit (37)
+- swift/Packages/SplashKit (36)
+- swift/Packages/SplashKit (36)
+- swift/Packages/SplashKit (36)
+- swift/Packages/SplashKit (35)
+- swift/Packages/SplashKit (35)
+- swift/Packages/SplashKit (34)
+- swift/Packages/SplashKit (34)
+- swift/Packages/SplashKit (34)
+- swift/Packages/SplashKit (33)
+- swift/Packages/SplashKit (33)
+- swift/Packages/SplashKit (33)
+- swift/Packages/SplashKit (33)
+- swift/Packages/SplashKit (32)
+- swift/Packages/SplashKit (32)
+- swift/Packages/SplashKit (32)
+- swift/Packages/SplashKit (32)
+- swift/Packages/SplashKit (31)
+- swift/Packages/SplashKit (31)
+- swift/Packages/SplashKit (31)
+- swift/Packages/SplashKit (30)
+- swift/Packages/SplashKit (30)
+- swift/Packages/SplashKit (30)
+- docs/wire-format.md (30)
+- swift/Packages/SplashKit (30)
+- swift/Packages/SplashKit (30)
+- swift/Packages/SplashKit (30)
+- swift/Packages/SplashKit (29)
+- swift/Packages/SplashKit (29)
+- swift/Packages/SplashKit (29)
+- swift/Packages/SplashKit (27)
+- swift/Packages/SplashKit (27)
+- swift/Packages/SplashKit (27)
+- swift/Packages/SplashKit (26)
+- swift/Packages/SplashKit (26)
+- swift/Packages/SplashKit (26)
+- swift/Packages/SplashKit (25)
+- swift/Packages/SplashKit (25)
+- swift/Packages/SplashKit (25)
+- swift/Packages/SplashKit (25)
+- swift/Packages/SplashKit (24)
+- swift/Packages/SplashKit (24)
+- swift/Packages/SplashKit (24)
+- swift/Packages/SplashKit (24)
+- swift/Packages/SplashEpubKit (23)
+- swift/Packages/SplashKit (23)
+- swift/Packages/SplashKit (23)
+- swift/Packages/SplashKit (22)
+- swift/Packages/SplashKit (22)
+- swift/Packages/SplashKit (22)
+- swift/Packages/SplashKit (22)
+- swift/Packages/SplashKit (22)
+- swift/Packages/SplashKit (22)
+- swift/Packages/SplashKit (22)
+- swift/Packages/SplashKit (21)
+- swift/Packages/SplashKit (21)
+- swift/Packages/SplashKit (21)
+- swift/Packages/SplashKit (21)
+- swift/Packages/SplashKit (21)
+- swift/Packages/SplashKit (21)
+- swift/Packages/SplashKit (20)
+- swift/Packages/SplashKit (20)
+- swift/Packages/SplashKit (20)
+- swift/Packages/SplashKit (20)
+- swift/Packages/SplashKit (19)
+- swift/Packages/SplashKit (19)
+- swift/Packages/SplashKit (19)
+- swift/Packages/SplashKit (19)
+- swift/Splash/App (18)
+- swift/Packages/SplashKit (18)
+- swift/Packages/SplashKit (18)
+- swift/Packages/SplashKit (18)
+- swift/Packages/SplashKit (18)
+- swift/Packages/SplashKit (17)
+- swift/Packages/SplashKit (17)
+- swift/Packages/SplashKit (17)
+- swift/Packages/SplashKit (17)
+- swift/Packages/SplashKit (17)
+- swift/Packages/SplashKit (17)
+- swift/Packages/SplashKit (16)
+- swift/Packages/SplashKit (16)
+- swift/Packages/SplashKit (16)
+- swift/Packages/SplashKit (16)
+- swift/Packages/SplashKit (16)
+- swift/Packages/SplashKit (16)
+- swift/Packages/SplashKit (16)
+- swift/Packages/SplashKit (16)
+- swift/Packages/SplashKit (16)
+- swift/Packages/SplashKit (16)
+- swift/Packages/SplashKit (15)
+- docs/port-map.md (15)
+- swift/Packages/SplashKit (15)
+- swift/Packages/SplashKit (15)
+- swift/Packages/SplashKit (15)
+- swift/Packages/SplashKit (15)
+- swift/Packages/SplashKit (15)
+- swift/Packages/SplashKit (15)
+- swift/Packages/SplashKit (15)
+- swift/Packages/SplashKit (15)
+- swift/Packages/SplashKit (15)
+- swift/Packages/SplashKit (15)
+- swift/Packages/SplashKit (15)
+- swift/Packages/SplashKit (14)
+- docs/port-map.md (14)
+- swift/Packages/SplashKit (14)
+- swift/Packages/SplashKit (14)
+- swift/Packages/SplashKit (14)
+- swift/Packages/SplashKit (14)
+- swift/Packages/SplashKit (14)
+- swift/Packages/SplashKit (14)
+- swift/Packages/SplashKit (14)
+- swift/Packages/SplashKit (14)
+- swift/Packages/SplashKit (13)
+- swift/Packages/SplashKit (13)
+- swift/Packages/SplashKit (13)
+- swift/Packages/SplashKit (13)
+- swift/Packages/SplashKit (13)
+- swift/Packages/SplashKit (13)
+- swift/Packages/SplashKit (13)
+- swift/Packages/SplashKit (13)
+- swift/Packages/SplashKit (13)
+- swift/Packages/SplashKit (13)
+- swift/Packages/SplashKit (13)
+- swift/Packages/SplashEpubKit (12)
+- swift/Packages/SplashKit (12)
+- swift/Packages/SplashEpubKit (12)
+- swift/Packages/SplashKit (12)
+- swift/Packages/SplashKit (12)
+- swift/Packages/SplashKit (12)
+- swift/Packages/SplashKit (12)
+- swift/Packages/SplashKit (12)
+- swift/Packages/SplashKit (12)
+- swift/Packages/SplashKit (12)
+- swift/Packages/SplashKit (12)
+- swift/Packages/SplashKit (12)
+- swift/Packages/SplashKit (12)
+- swift/Packages/SplashKit (12)
+- tools/release.sh (12)
+- swift/Packages/SplashEpubKit (11)
+- docs/app-review-notes.md (11)
+- swift/Packages/SplashKit (11)
+- docs/app-review-notes.md (11)
+- misc (11)
+- swift/Packages/SplashEpubKit (11)
+- swift/Packages/SplashKit (11)
+- swift/Packages/SplashKit (11)
+- swift/Packages/SplashKit (11)
+- swift/Packages/SplashKit (11)
+- swift/Packages/SplashKit (11)
+- swift/Packages/SplashKit (10)
+- swift/Packages/SplashKit (10)
+- tools/wire_contract_check.py (9)
+- swift/Packages/SplashEpubKit (9)
+- swift/Packages/SplashKit (9)
+- swift/Packages/SplashKit (8)
+- docs/app-review-notes.md (8)
+- swift/Packages/SplashKit (8)
+- swift/Packages/SplashKit (8)
+- swift/Packages/SplashKit (8)
+- swift/Packages/SplashKit (8)
+- swift/Packages/SplashKit (8)
+- swift/Packages/SplashKit (8)
+- docs/port-map.md (7)
+- tools/generate_app_icons.py (7)
+- swift/Branding/AppIcon-source.jpeg (7)
+- swift/Packages/SplashKit (7)
+- swift/Packages/SplashKit (7)
+- swift/Packages/SplashKit (7)
+- swift/Splash/Resources (7)
+- fixtures/komga/setup.sh (6)
+- swift/Packages/SplashKit (6)
+- swift/Packages/SplashKit (6)
+- swift/Packages/SplashKit (6)
+- swift/Splash/Resources (6)
+- tools/install-local.sh (6)
+- fixtures/komga/generate_library.py (5)
+- swift/Packages/SplashKit (5)
+- swift/Packages/SplashKit (5)
+- swift/Packages/SplashKit (5)
+- swift/Packages/SplashKit (5)
+- swift/Packages/SplashKit (5)
+- swift/Packages/SplashKit (5)
+- swift/Packages/SplashKit (5)
+- swift/Packages/SplashKit (5)
+- swift/Packages/SplashKit (5)
+- misc (4)
+- swift/Packages/SplashKit (4)
+- swift/Packages/SplashKit (4)
+- swift/Packages/SplashKit (4)
+- swift/Splash/Resources (4)
+- swift/Splash/Resources (4)
+- misc (4)
+- swift/Packages/SplashKit (3)
+- swift/Packages/SplashKit (3)
+- swift/Packages/SplashKit (3)
+- swift/Packages/SplashKit (3)
 
 ## God Nodes (most connected - your core abstractions)
-1. `KomgaBookId` - 253 edges
-2. `KomgaAPI` - 173 edges
-3. `KomgaLibraryId` - 123 edges
-4. `KomgaSeriesId` - 118 edges
+1. `KomgaAPI` - 221 edges
+2. `KomgaBookId` - 211 edges
+3. `KomgaLibraryId` - 116 edges
+4. `KomgaSeriesId` - 108 edges
 5. `KomgaUserId` - 83 edges
-6. `OfflineDataStore` - 77 edges
-7. `KomgaPageRequest` - 75 edges
-8. `KomgaEvent` - 73 edges
-9. `Page` - 71 edges
-10. `OfflineActions` - 60 edges
+6. `SplashBook` - 81 edges
+7. `KomgaAPIError` - 76 edges
+8. `KomgaPageRequest` - 73 edges
+9. `SeriesViewModel` - 73 edges
+10. `Page` - 71 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `PrivacyBanner` --semantically_similar_to--> `OfflineBanner`  [INFERRED] [semantically similar]
-  PRIVACY_FEATURE_PROMPT.md → swift/Packages/SplashKit/Sources/SplashUI/Offline/DownloadViews.swift
-- `GRDBPrivacyStore` --semantically_similar_to--> `GRDBHomeScreenFilterStore`  [INFERRED] [semantically similar]
-  PRIVACY_FEATURE_PROMPT.md → swift/Packages/SplashKit/Sources/SplashDB/Settings/GRDBSettingsStores.swift
-- `PrivacySettingsView` --conceptually_related_to--> `SettingsView`  [INFERRED]
-  PRIVACY_FEATURE_PROMPT.md → swift/Packages/SplashKit/Sources/SplashUI/Settings/SettingsView.swift
-- `Long-press gesture beside the "All Libraries" chip` --conceptually_related_to--> `LibraryScreen`  [INFERRED]
-  PRIVACY_FEATURE_PROMPT.md → swift/Packages/SplashKit/Sources/SplashUI/Screens/LibraryScreen.swift
-- `Chokepoint: SeriesScreen.loadBooks (bookConditions exact, paging stays right)` --conceptually_related_to--> `SeriesViewModel`  [INFERRED]
-  PRIVACY_FEATURE_PROMPT.md → swift/Packages/SplashKit/Sources/SplashUI/Screens/SeriesScreen.swift
+- `Verified: file download ignores Range` --semantically_similar_to--> `Book file download ignores Range`  [INFERRED] [semantically similar]
+  fixtures/komga/README.md → docs/wire-format.md
+- `Premium entitlement gating offline reading and privacy` --shares_data_with--> `Single non-consumable IAP unlocks offline and privacy`  [INFERRED]
+  PRIVACY_FEATURE_PROMPT.md → docs/app-review-notes.md
+- `Premium entitlement gating offline reading and privacy` --conceptually_related_to--> `StoreKit 2 entitlement, paywall and restore (F16)`  [INFERRED]
+  PRIVACY_FEATURE_PROMPT.md → docs/port-map.md
+- `.bookDtos` --calls--> `GRDBBookDtoRepository`  [INFERRED]
+  swift/Packages/SplashKit/Sources/SplashDB/Offline/Repositories/GRDBOfflineDataStore.swift → swift/Packages/SplashKit/Sources/SplashDB/Offline/Dto/GRDBBookDtoRepository.swift
+- `.seriesDtos` --calls--> `GRDBSeriesDtoRepository`  [INFERRED]
+  swift/Packages/SplashKit/Sources/SplashDB/Offline/Repositories/GRDBOfflineDataStore.swift → swift/Packages/SplashKit/Sources/SplashDB/Offline/Dto/GRDBSeriesDtoRepository.swift
 
 ## Import Cycles
 - None detected.
 
 ## Hyperedges (group relationships)
-- **SplashKit target stack in dependency order** — readme_komgaapi, readme_komgaremote, readme_splashcore, readme_splashoffline, readme_splashdb, readme_splashimage, readme_splashui, readme_splashappshared, readme_dependency_direction [EXTRACTED 1.00]
-- **Offline reading flow: download, verify, serve, sync** — readme_offline_mode, docs_port_map_phase_f10, docs_port_map_phase_f11, docs_port_map_phase_f12, docs_wire_format_no_range_support, readme_splashoffline, readme_splashdb [INFERRED 0.85]
+- **App icon composition: emblem, splash, burst and halftone form one pop-art mark** — swift_packages_splashkit_sources_splashui_resources_media_xcassets_applogo_imageset_applogo_shield_s_emblem, swift_packages_splashkit_sources_splashui_resources_media_xcassets_applogo_imageset_applogo_water_splash, swift_packages_splashkit_sources_splashui_resources_media_xcassets_applogo_imageset_applogo_comic_burst, swift_packages_splashkit_sources_splashui_resources_media_xcassets_applogo_imageset_applogo_halftone_texture [EXTRACTED 1.00]
+- **ATS exemption justification** — docs_app_review_notes_ats_exemption, docs_app_review_notes_deployment_shapes, docs_app_review_notes_no_hardcoded_endpoints [EXTRACTED 1.00]
 - **Komga API protocol surface (107 operations)** — docs_wire_format_remotebookapi, docs_wire_format_remoteseriesapi, docs_wire_format_remotelibraryapi, docs_wire_format_remotecollectionsapi, docs_wire_format_remotereadlistapi, docs_wire_format_remotereferentialapi, docs_wire_format_remoteuserapi, docs_wire_format_remotesettingsapi, docs_wire_format_remotetaskapi, docs_wire_format_remoteactuatorapi, docs_wire_format_remoteannouncementsapi, docs_wire_format_remotefilesystemapi, docs_wire_format_remotessesession [EXTRACTED 1.00]
-- **Single-source-of-truth filter flow (controller → provider → filter → chokepoints)** — privacy_feature_prompt_privacycontroller, privacy_feature_prompt_hiddencontentfilter, swift_packages_splashkit_sources_splashui_common_dependencies_viewmodelfactory, privacy_feature_prompt_filter_chokepoints, privacy_feature_prompt_single_source_of_truth [INFERRED 0.85]
-- **Reveal / unlock authentication flow** — privacy_feature_prompt_privacyrevealgesture, privacy_feature_prompt_deviceauthenticating, privacy_feature_prompt_localdeviceauthenticator, privacy_feature_prompt_privacycontroller, privacy_feature_prompt_paywallcontext, privacy_feature_prompt_silent_failure_no_oracle [INFERRED 0.85]
-- **Discarded approaches, each with the bug it reintroduces** — privacy_feature_prompt_antipattern_private_tab, privacy_feature_prompt_antipattern_hiddencontentmode, privacy_feature_prompt_antipattern_client_side_filter_evaluator, privacy_feature_prompt_antipattern_duplicate_filter_rule, privacy_feature_prompt_antipattern_serverurl_stamp, privacy_feature_prompt_antipattern_app_level_pin, privacy_feature_prompt_antipattern_overfetch_splicing [EXTRACTED 1.00]
+- **Launch logo composition** — swift_splash_resources_assets_xcassets_launchlogo_imageset_launchlogo_2x_s_shield_emblem, swift_splash_resources_assets_xcassets_launchlogo_imageset_launchlogo_2x_starburst_background, swift_splash_resources_assets_xcassets_launchlogo_imageset_launchlogo_2x_water_splash_accent [EXTRACTED 1.00]
+- **Local import pipeline** — claude_local_import_service, claude_book_matcher, claude_book_file_registrar, claude_record_imported_rationale, claude_local_file_komga_api [EXTRACTED 1.00]
+- **Hidden-content filter pipeline** — privacy_feature_prompt_single_filter_source, privacy_feature_prompt_privacy_controller, privacy_feature_prompt_hidden_content_filter, privacy_feature_prompt_filter_chokepoints [EXTRACTED 1.00]
+- **App icon composition elements** — swift_splash_resources_assets_xcassets_appicon_appiconset_appicon_shield_emblem, swift_splash_resources_assets_xcassets_appicon_appiconset_appicon_s_monogram, swift_splash_resources_assets_xcassets_appicon_appiconset_appicon_water_splash, swift_splash_resources_assets_xcassets_appicon_appiconset_appicon_comic_burst [INFERRED 0.75]
+- **App icon composition: shield, S letter, splash and comic burst** — swift_branding_appicon_source_shield, swift_branding_appicon_source_s_letter, swift_branding_appicon_source_water_splash, swift_branding_appicon_source_comic_burst [INFERRED 0.75]
 
-## Communities (233 total, 43 thin omitted)
+## Communities (265 total, 86 thin omitted)
 
-### Community 0 - "Komga API Surface"
+### Community 0 - "swift/Packages/SplashKit (134)"
 Cohesion: 0.04
-Nodes (52): Filtering lives in view models, not in an API decorator, KomgaActuatorApi, KomgaBookApi, KomgaCollectionsApi, KomgaFileSystemApi, KomgaLibraryApi, KomgaReadListApi, KomgaReferentialApi (+44 more)
+Nodes (13): Foundation, GRDB, KomgaAPI, KomgaRemote, ReadiumZIPFoundation, SplashDB, SplashOffline, SplashUI (+5 more)
 
-### Community 1 - "Reader Image Pipeline"
+### Community 1 - "swift/Packages/SplashKit (99)"
+Cohesion: 0.04
+Nodes (47): KomgaActuatorApi, KomgaAnnouncementsApi, KomgaBookApi, KomgaCollectionsApi, KomgaFileSystemApi, KomgaLibraryApi, KomgaReadListApi, KomgaReferentialApi (+39 more)
+
+### Community 2 - "swift/Packages/SplashKit (89)"
+Cohesion: 0.03
+Nodes (74): Direction, asc, desc, Order, AppTheme, dark, darker, light (+66 more)
+
+### Community 3 - "swift/Packages/SplashKit (86)"
+Cohesion: 0.06
+Nodes (16): KomgaCollection, KomgaCollectionCreateRequest, KomgaCollectionQuery, KomgaCollectionThumbnail, KomgaCollectionUpdateRequest, KomgaReadList, KomgaReadListCreateRequest, KomgaReadListQuery (+8 more)
+
+### Community 4 - "swift/Packages/SplashKit (77)"
 Cohesion: 0.05
-Nodes (41): PageRenderer, PDFPageRenderer, RasterPageRenderer, Bool, CGFloat, CGImage, CGImageSource, CGPDFDocument (+33 more)
+Nodes (38): AppRootView, .body, AppSession, ReadRequest, .id, BookDownloadButton, DownloadRow, .progressText (+30 more)
 
-### Community 2 - "Offline Data Store"
-Cohesion: 0.06
-Nodes (24): KomgaAPIError, decoding, httpStatus, invalidResponse, .isNotFound, .isUnauthorized, .statusCode, unsupported (+16 more)
+### Community 5 - "swift/Packages/SplashKit (76)"
+Cohesion: 0.04
+Nodes (20): KomgaAPIError, decoding, .errorDescription, .errorResponse, httpStatus, invalidResponse, .isNotFound, .isUnauthorized (+12 more)
 
-### Community 3 - "Offline Komga APIs"
-Cohesion: 0.07
-Nodes (19): KomgaCollection, KomgaCollectionCreateRequest, KomgaCollectionUpdateRequest, KomgaReadList, KomgaReadListCreateRequest, KomgaReadListQuery, KomgaReadListThumbnail, KomgaReadListUpdateRequest (+11 more)
-
-### Community 4 - "Premium Entitlement & Paywall"
+### Community 6 - "swift/Packages/SplashKit (75)"
 Cohesion: 0.05
-Nodes (39): Equatable, LocalizedError, Product, DataState, authenticationRequired, loaded, Benefit, PaywallContext (+31 more)
+Nodes (14): PageRenderer, PDFPageRenderer, RasterPageRenderer, PageBitmap, .pixelSize, ReaderImage, .contentSize, .isVector (+6 more)
 
-### Community 5 - "Thumbnail Loading"
+### Community 7 - "swift/Packages/SplashKit (74)"
 Cohesion: 0.06
-Nodes (41): ContentMode, NSString, .offlineApi, CGImageBox, Configuration, .`default`, DecodedImage, .pixelSize (+33 more)
+Nodes (5): KomgaBookId, CountingBookApi, .calls, RecordingBookApi, .progressWrites
 
-### Community 6 - "Offline Series & Books"
-Cohesion: 0.06
-Nodes (15): KomgaSeriesId, RemoteSeriesApi, Data, KomgaHTTPClient, KomgaSeriesThumbnail, String, GRDBBookRepository, OfflineSeriesApi (+7 more)
-
-### Community 7 - "Keychain & Secrets"
-Cohesion: 0.08
-Nodes (25): Security, ApiKeyStore, .apiKey, ServerURL, String, InMemorySecretsRepository, KeychainClient, KeychainError (+17 more)
-
-### Community 8 - "Module Imports"
-Cohesion: 0.07
-Nodes (5): Foundation, GRDB, KomgaAPI, SplashOffline, Synchronization
-
-### Community 9 - "Readium JSON"
-Cohesion: 0.06
-Nodes (45): JSONValue, array, bool, null, number, object, string, R2Device (+37 more)
-
-### Community 10 - "UIKit Reader Views"
-Cohesion: 0.09
-Nodes (24): CGPoint, NSCoder, .pages, Configuration, ContinuousStripView, Coordinator, PagedSpreadView, SpreadScrollView (+16 more)
-
-### Community 11 - "Paged Requests"
-Cohesion: 0.08
-Nodes (23): KomgaBookSearch, KomgaPageRequest, .queryItems, Page, Pageable, Sort, Bool, Decoder (+15 more)
-
-### Community 12 - "User & Activity Models"
-Cohesion: 0.07
-Nodes (40): Encodable, KeyedEncodingContainer, PatchValue, .isUnset, none, some, unset, Bool (+32 more)
-
-### Community 13 - "Settings Models"
+### Community 8 - "swift/Packages/SplashKit (73)"
 Cohesion: 0.05
-Nodes (49): CaseIterable, AppTheme, dark, darker, light, BooksLayout, grid, list (+41 more)
+Nodes (23): .hiddenFilter, .rememberedLibrary, DownloadsView, .body, LibraryScreen, .body, .canDownload, .libraryPicker (+15 more)
 
-### Community 14 - "Navigation Shell"
+### Community 9 - "swift/Packages/SplashKit (67)"
 Cohesion: 0.06
-Nodes (38): GlobalSearchField, MainShellView, .body, .isSearchable, .rootScreen, .tabBinding, MainTab, home (+30 more)
+Nodes (19): SeriesHeader, .body, SeriesScreen, .body, .canDeleteHere, .nextBook, .pageBar, .selectionBar (+11 more)
 
-### Community 15 - "Offline Controller & Downloads"
+### Community 10 - "swift/Packages/SplashKit (66)"
 Cohesion: 0.08
-Nodes (31): AnyObject, DownloadEvent, Int64, OfflineDownloads, Chokepoint: DownloadViews activeTransfers + settings download list, PrivacyBanner, downloads, .body (+23 more)
+Nodes (25): BookDeleteAction, BookDeleteManyAction, BookMarkRemoteDeletedAction, DeletionOutcome, OfflineActionEnvironment, .isOffline, LibraryDeleteAction, LibraryKomgaImportAction (+17 more)
 
-### Community 16 - "Content Cards"
+### Community 11 - "swift/Packages/SplashKit (65)"
+Cohesion: 0.07
+Nodes (17): Security, ApiKeyStore, .apiKey, ServerURL, InMemorySecretsRepository, KeychainClient, KeychainError, status (+9 more)
+
+### Community 12 - "swift/Packages/SplashKit (63)"
 Cohesion: 0.06
-Nodes (42): Footer, Overlay, BookCard, .body, .isHidden, .progressBar, CollectionCard, .body (+34 more)
+Nodes (24): .offlineApi, CGImageBox, Configuration, .`default`, DecodedImage, .pixelSize, MemoryKey, ThumbnailLoader (+16 more)
 
-### Community 17 - "Offline Book Models"
-Cohesion: 0.08
-Nodes (29): GRDBThumbnailBookRepository, .bookThumbnails, CodingKeys, type, EpubTocEntry, KomgaBook, KomgaBookPage, KomgaBookThumbnail (+21 more)
-
-### Community 18 - "Book Wire Models"
-Cohesion: 0.11
-Nodes (31): Identifiable, KomgaBook, KomgaBookMetadata, KomgaBookMetadataUpdateRequest, KomgaBookPage, KomgaBookReadProgressUpdateRequest, KomgaBookThumbnail, KomgaMediaStatus (+23 more)
-
-### Community 19 - "Server Events"
+### Community 13 - "swift/Packages/SplashKit (63)"
 Cohesion: 0.06
-Nodes (34): KomgaEvent, bookAdded, bookChanged, bookDeleted, bookImported, collectionAdded, collectionChanged, collectionDeleted (+26 more)
+Nodes (20): GRDBBookRepository, GRDBMediaRepository, GRDBThumbnailBookRepository, .books, .bookThumbnails, .media, KomgaBook, KomgaBookPage (+12 more)
 
-### Community 20 - "Library Screen & Filtering"
-Cohesion: 0.09
-Nodes (31): .hiddenFilter, LibraryScreen, .body, .libraryPicker, .seriesTab, LibraryViewModel, .cardWidth, .libraries (+23 more)
-
-### Community 21 - "XXH3 File Hashing"
-Cohesion: 0.15
-Nodes (16): FileHasher, Hash128, Data, Int, String, UInt8, URL, XXH3 (+8 more)
-
-### Community 22 - "Series Wire Models"
-Cohesion: 0.11
-Nodes (28): links, KomgaAlternativeTitle, KomgaAuthor, KomgaReadingDirection, leftToRight, rightToLeft, vertical, webtoon (+20 more)
-
-### Community 23 - "Reader View Model"
-Cohesion: 0.09
-Nodes (22): KomgaApi, ReaderType, continuous, paged, panels, RemoteImportSource, KomgaBookPage, BookSiblingsContext (+14 more)
-
-### Community 24 - "Remote Book API"
+### Community 14 - "swift/Packages/SplashKit (62)"
 Cohesion: 0.08
-Nodes (11): RemoteBookApi, Bool, Data, Int, KomgaBook, KomgaBookPage, KomgaBookThumbnail, KomgaHTTPClient (+3 more)
+Nodes (27): CopyMode, copy, hardlink, move, KomgaBook, KomgaBookMetadata, KomgaBookMetadataUpdateRequest, KomgaBookPage (+19 more)
 
-### Community 25 - "Date & Duration Coding"
+### Community 15 - "swift/Packages/SplashKit (59)"
+Cohesion: 0.06
+Nodes (48): BookImportedPayload, BookPayload, CollectionPayload, KomgaEvent, bookAdded, bookChanged, bookDeleted, bookImported (+40 more)
+
+### Community 16 - "swift/Packages/SplashKit (58)"
+Cohesion: 0.07
+Nodes (5): KomgaSeriesId, KomgaSeriesSearch, RemoteSeriesApi, OfflineSeriesApi, .userId
+
+### Community 17 - "swift/Packages/SplashKit (57)"
+Cohesion: 0.07
+Nodes (11): ApiHolder, .current, AppModule, .api, Storage, LiveEventsController, RemoteBox, .api (+3 more)
+
+### Community 18 - "swift/Packages/SplashKit (57)"
+Cohesion: 0.05
+Nodes (16): KomgaDuration, .isoString, KomgaInstant, KomgaJSON, KomgaLocalDate, .description, LenientEnum, OfflineAnnouncementsApi (+8 more)
+
+### Community 19 - "swift/Packages/SplashKit (55)"
+Cohesion: 0.07
+Nodes (29): JSONValue, array, bool, null, number, object, string, R2Device (+21 more)
+
+### Community 20 - "swift/Packages/SplashKit (54)"
 Cohesion: 0.09
-Nodes (20): KomgaDuration, .isoString, KomgaInstant, KomgaJSON, KomgaLocalDate, .description, LenientEnum, Date (+12 more)
+Nodes (8): ContinuousStripView, Coordinator, StepRequest, PagedSpreadView, SpreadScrollView, Configuration, RenderKey, StripScrollView
 
-### Community 26 - "Home Shelves & Filtering"
-Cohesion: 0.08
-Nodes (31): HomeScreenFilter, Anti-pattern: client-side evaluator of HomeScreenFilter conditions, Chokepoint: HomeViewModel.fetch (5 branches), HomeScreen, .body, .content, .filterChips, .visibleSections (+23 more)
+### Community 21 - "swift/Packages/SplashKit (53)"
+Cohesion: 0.07
+Nodes (17): CoreGraphics, CryptoKit, ImageIO, Observation, SplashAppShared, SplashCore, SplashEpubKit, SplashImage (+9 more)
 
-### Community 27 - "Sync Manager Tests"
+### Community 22 - "swift/Packages/SplashKit (45)"
 Cohesion: 0.11
-Nodes (11): KomgaBookId, RecordingBookApi, .progressWrites, Bool, Data, Int, KomgaBookPage, KomgaBookThumbnail (+3 more)
+Nodes (5): URLSessionDownloadManager, Job, .sessionIdentifier, State, TaskInfo
 
-### Community 28 - "Series Screen"
-Cohesion: 0.11
-Nodes (23): SeriesScreen, .body, .nextBook, SeriesViewModel, .cardWidth, CGFloat, CommonSettingsRepository, Destination (+15 more)
-
-### Community 29 - "Settings Screens"
+### Community 23 - "swift/Packages/SplashKit (44)"
 Cohesion: 0.09
-Nodes (33): ColorScheme, KomgaAuthenticationActivity, KomgaServerInfo, KomgaSettings, KomgaSettingsUpdateRequest, KomgaUser, Chokepoint: SettingsView (ServerSettingsView, AccountSettingsView.libraryAccess, MediaAnalysisView), AboutView (+25 more)
+Nodes (7): KomgaUserId, GRDBReadProgressRepository, OfflineReadProgress, .komgaReadProgress, ReadProgress, OfflineBookDtoRepository, OfflineEvents
 
-### Community 30 - "Continuous Reader"
+### Community 24 - "swift/Packages/SplashKit (44)"
 Cohesion: 0.10
-Nodes (20): Range, images, ContinuousReaderModel, .isVertical, Bool, CGFloat, CGRect, CGSize (+12 more)
+Nodes (5): KomgaPageRequest, .queryItems, Page, Pageable, Sort
 
-### Community 31 - "Search & Query Enums"
+### Community 25 - "swift/Packages/SplashKit (44)"
+Cohesion: 0.08
+Nodes (21): BookCard, .isHidden, .progressBar, CardGrid, .body, SeriesCard, .isHidden, CommonSettingsRepository (+13 more)
+
+### Community 26 - "swift/Packages/SplashKit (43)"
+Cohesion: 0.10
+Nodes (21): CachedFileHash, JSONLocalImportStateStore, LocalImportEntry, .id, LocalImportOutcome, alreadyDownloaded, duplicate, failed (+13 more)
+
+### Community 27 - "swift/Packages/SplashKit (43)"
+Cohesion: 0.08
+Nodes (25): GRDBLogJournalRepository, GRDBOfflineRepositories, .bookDtos, .logJournal, .mediaServers, .readProgress, .referential, .seriesDtos (+17 more)
+
+### Community 28 - "swift/Packages/SplashKit (41)"
 Cohesion: 0.13
-Nodes (36): Codable, Hashable, Sendable, CopyMode, copy, hardlink, move, KomgaReadStatus (+28 more)
+Nodes (4): KomgaLibraryId, RemoteLibraryApi, GRDBReferentialRepository, GRDBSeriesDtoRepository
 
-### Community 32 - "Offline Search SQL"
-Cohesion: 0.14
-Nodes (16): EqualityOp, isEqualTo, isNotEqualTo, BookSearchHelper, SeriesSearchHelper, SQL, SearchSQL, Bool (+8 more)
-
-### Community 33 - "Collections & Read Lists API"
-Cohesion: 0.12
-Nodes (11): KomgaCollectionThumbnail, Int, Int64, KomgaCollectionId, RemoteCollectionsApi, Bool, Data, KomgaHTTPClient (+3 more)
-
-### Community 34 - "Paged Reader"
-Cohesion: 0.13
-Nodes (18): Index, Collection, LoadedPage, .id, PagedReaderModel, .currentPageNumber, .pageCount, Bool (+10 more)
-
-### Community 35 - "App Entry Point"
-Cohesion: 0.12
-Nodes (7): Observation, SplashAppShared, SplashCore, SplashEpubKit, SplashImage, SwiftUI, UIKit
-
-### Community 36 - "Search Conditions"
+### Community 30 - "swift/Packages/SplashKit (41)"
 Cohesion: 0.07
-Nodes (30): SearchValue, AuthorMatch, PosterMatch, PosterType, generated, sidecar, userUploaded, SeriesCondition (+22 more)
+Nodes (17): BrowseFacet, .bookCondition, genre, .seriesCondition, tag, .value, FacetBrowseScreen, .body (+9 more)
 
-### Community 37 - "Offline Book DTOs"
-Cohesion: 0.14
-Nodes (15): KomgaUserId, GRDBBookDtoRepository, Bool, Database, SplashBook, SQL, String, GRDBSeriesDtoRepository (+7 more)
+### Community 31 - "swift/Packages/SplashKit (40)"
+Cohesion: 0.13
+Nodes (25): AllowExclude, allowOnly, exclude, Author, DataViolation, KomgaAgeRestriction, .summary, KomgaAnnouncement (+17 more)
 
-### Community 38 - "Offline Sync Actions"
-Cohesion: 0.15
-Nodes (25): BookDeleteAction, BookMarkRemoteDeletedAction, OfflineActionEnvironment, .isOffline, Bool, LibraryDeleteAction, LibraryKomgaImportAction, MediaServerDeleteAction (+17 more)
-
-### Community 39 - "Book & Oneshot Screens"
-Cohesion: 0.12
-Nodes (26): BookDetails, .body, .progressLabel, .readButtonTitle, BookScreen, .body, BookViewModel, .library (+18 more)
-
-### Community 40 - "Thumbnail Loader Tests"
+### Community 32 - "swift/Packages/SplashKit (40)"
 Cohesion: 0.09
-Nodes (9): CountingBookApi, .calls, Bool, Data, Int, KomgaBookPage, KomgaBookThumbnail, SplashBook (+1 more)
+Nodes (8): images, ContinuousReaderModel, .isVertical, .pages, ReaderSettingsSheet, .body, .imageSettings, .readingMode
 
-### Community 41 - "Offline Series Records"
-Cohesion: 0.10
-Nodes (17): .series, .seriesThumbnails, GRDBSeriesRepository, GRDBThumbnailSeriesRepository, KomgaSeries, KomgaSeriesThumbnail, OfflineSeries, OfflineThumbnailSeries (+9 more)
-
-### Community 42 - "App Module"
-Cohesion: 0.11
-Nodes (19): ApiKeyStore, EpubReaderSettingsRepository, EpubSource, KomgaCookieStore, OfflineModule, OfflineSettingsStateRepository, RemoteKomgaApi, AppModule (+11 more)
-
-### Community 43 - "View Model Factory"
-Cohesion: 0.09
-Nodes (23): BookSiblingsContext, Anti-pattern: a second copy of the "should I filter?" rule, One source of truth for "should I filter?", ReaderViewModel, AsyncStream, CommonSettingsRepository, HiddenContentFilter, HomeScreenFilterRepository (+15 more)
-
-### Community 44 - "Sorting"
-Cohesion: 0.11
-Nodes (9): Direction, asc, desc, KomgaBooksSort, KomgaSeriesSort, KomgaSort, KomgaUserSort, Order (+1 more)
-
-### Community 45 - "Offline Repositories"
-Cohesion: 0.10
-Nodes (22): GRDBOfflineRepositories, .bookDtos, .books, .mediaServers, .referential, .seriesDtos, Database, OfflineReferentialRepository (+14 more)
-
-### Community 46 - "Collection Screens"
-Cohesion: 0.12
-Nodes (27): Card, CardGrid, .body, CGFloat, CollectionScreen, .body, CollectionViewModel, .cardWidth (+19 more)
-
-### Community 47 - "GRDBRead Progress Repository"
-Cohesion: 0.10
-Nodes (12): .readProgress, GRDBReadProgressRepository, Database, Date, SQL, Int, OfflineReadProgress, .komgaReadProgress (+4 more)
-
-### Community 48 - "Offline Records"
-Cohesion: 0.21
-Nodes (22): DatabaseColumnDecodingStrategy, DatabaseColumnEncodingStrategy, OfflineBookMetadataRecord, OfflineBookRecord, OfflineMediaPageRecord, OfflineMediaRecord, OfflineReadProgressRecord, OfflineRecord (+14 more)
-
-### Community 49 - "Reader View"
-Cohesion: 0.12
-Nodes (19): PreferenceKey, ContinuousStripViewStep, ReaderView, .body, .closeButton, .content, .currentPage, .flashOverlay (+11 more)
-
-### Community 50 - "Remote Misc Apis"
-Cohesion: 0.10
-Nodes (11): KomgaAnnouncementsApi, KomgaSettingsApi, OfflineBookStateProvider, RemoteReadListApi, SplashBook, RemoteActuatorApi, RemoteAnnouncementsApi, RemoteFileSystemApi (+3 more)
-
-### Community 51 - "Settings State"
-Cohesion: 0.12
-Nodes (17): escaping, AsyncSerialLock, InMemorySettingsStore, SettingsState, .value, async, AsyncStream, KeyPath (+9 more)
-
-### Community 52 - "GRDBSeries Dto Repository"
+### Community 33 - "swift/Packages/SplashKit (39)"
 Cohesion: 0.18
-Nodes (6): KomgaLibraryId, RemoteLibraryApi, KomgaLibrary, GRDBReferentialRepository, Int, String
+Nodes (3): FileHasher, Hash128, XXH3
 
-### Community 53 - "Cards"
-Cohesion: 0.10
-Nodes (20): ClosedRange, Row, ErrorView, .body, Item, gap, page, PaginationBar (+12 more)
-
-### Community 54 - "Privacy Controller Tests"
-Cohesion: 0.18
-Nodes (8): Decoder, ScenePhase, PrivacyState, TimeInterval, Box, PrivacyControllerTests, Date, T
-
-### Community 55 - "Privacy Controller"
-Cohesion: 0.10
-Nodes (21): Element, DeviceAuthenticating, EnvironmentValues, PrivacyController, .hasHiddenContent, .hidden, .lockPolicy, .lockTimeout (+13 more)
-
-### Community 56 - "URLSession Download Manager"
-Cohesion: 0.13
-Nodes (11): OperationQueue, RequestProvider, Bool, Int64, String, URLSession, TaskInfo, URLSessionDownloadManager (+3 more)
-
-### Community 57 - "Search Screen"
+### Community 34 - "swift/Packages/SplashKit (37)"
 Cohesion: 0.09
-Nodes (26): Chokepoint: SearchScreen (conditions + visible on both queries), LoadState, error, .isLoading, .isUninitialized, loading, success, uninitialized (+18 more)
+Nodes (12): HomeScreen, .body, .content, .filterChips, .visibleSections, HomeViewModel, Section, books (+4 more)
 
-### Community 58 - "Login View Model"
-Cohesion: 0.16
-Nodes (10): LoginSession, LoginViewModel, MainActor, Never, Task, Void, LoginViewModelTests, Duration (+2 more)
-
-### Community 59 - "Hidden Content Filter Tests"
-Cohesion: 0.14
-Nodes (8): HiddenContentFilterTests, HiddenContentFilter, KomgaBookId, KomgaLibrary, KomgaLibraryId, KomgaSeriesId, SplashBook, String
-
-### Community 60 - "GRDBSettings Stores"
-Cohesion: 0.12
-Nodes (12): DatabaseWriter, Filter, PersistenceContainer, SettingsStore, State, GRDBEpubReaderSettingsStore, GRDBHomeScreenFilterStore, GRDBImageReaderSettingsStore (+4 more)
-
-### Community 61 - "Library"
+### Community 35 - "swift/Packages/SplashKit (37)"
 Cohesion: 0.13
-Nodes (20): DirectoryListing, DirectoryPath, DirectoryRequest, KomgaLibrary, KomgaLibraryCreateRequest, KomgaLibraryUpdateRequest, ScanInterval, daily (+12 more)
+Nodes (20): KomgaAlternativeTitle, KomgaAuthor, KomgaReadingDirection, leftToRight, rightToLeft, vertical, webtoon, KomgaSeries (+12 more)
 
-### Community 62 - "Test Imports"
-Cohesion: 0.12
-Nodes (5): KomgaRemote, SplashDB, SplashUI, LicensesTests, Testing
-
-### Community 63 - "Search Condition"
+### Community 36 - "swift/Packages/SplashKit (37)"
 Cohesion: 0.08
-Nodes (20): BookCondition, allOf, anyOf, author, deleted, libraryId, mediaProfile, mediaStatus (+12 more)
+Nodes (10): SavedSort, SortChain, .komgaSort, .saved, .secondaryChoices, SortChainMenu, .body, BooksSortOptionTests (+2 more)
 
-### Community 64 - "Offline Downloads"
+### Community 38 - "swift/Packages/SplashKit (37)"
 Cohesion: 0.11
-Nodes (10): BookDeleteFilesAction, Bool, String, URL, OfflineDownloads, Int64, URL, OfflineFileLocator (+2 more)
+Nodes (11): BookDetails, .progressLabel, .readButtonTitle, BookScreen, .body, BookViewModel, .canDelete, .library (+3 more)
 
-### Community 65 - "Main Navigator"
+### Community 39 - "swift/Packages/SplashKit (36)"
+Cohesion: 0.15
+Nodes (3): BookSearchHelper, SeriesSearchHelper, SearchSQL
+
+### Community 40 - "swift/Packages/SplashKit (36)"
 Cohesion: 0.11
-Nodes (20): Destination, book, collection, downloads, home, library, oneshot, readList (+12 more)
+Nodes (8): .body, .body, EnvironmentValues, OfflineController, .isOfflineMode, .needsLibraryResolution, .sortedDownloads, .wifiOnly
 
-### Community 66 - "Komga Cookie Store"
+### Community 41 - "swift/Packages/SplashKit (36)"
+Cohesion: 0.11
+Nodes (4): RecordingBookApi, Call, deleteBook, .calls
+
+### Community 42 - "swift/Packages/SplashKit (35)"
+Cohesion: 0.13
+Nodes (7): KomgaApi, RemoteImportSource, Result, SyncManager, .settings, .store, SyncManagerTests
+
+### Community 43 - "swift/Packages/SplashKit (35)"
+Cohesion: 0.08
+Nodes (8): OfflineBookApi, .userId, OfflineError, .description, fileUnavailable, integrityCheckFailed, invalidArgument, invalidState
+
+### Community 44 - "swift/Packages/SplashKit (34)"
 Cohesion: 0.17
-Nodes (10): HTTPCookie, KomgaCookiePersistence, KomgaCookieStore, .hasRememberMe, Bool, HTTPURLResponse, String, URL (+2 more)
+Nodes (15): OfflineBookMetadataRecord, OfflineBookRecord, OfflineMediaPageRecord, OfflineMediaRecord, OfflineReadProgressRecord, OfflineRecord, .databaseColumnDecodingStrategy, .databaseColumnEncodingStrategy (+7 more)
 
-### Community 67 - "Search Condition"
+### Community 45 - "swift/Packages/SplashKit (34)"
+Cohesion: 0.06
+Nodes (18): TaskData, aggregateSeriesMetadata, CodingKeys, bookId, file, libraryId, seriesId, type (+10 more)
+
+### Community 46 - "swift/Packages/SplashKit (34)"
+Cohesion: 0.13
+Nodes (11): DeleteTarget, ServerFileDeleter, BatchResult, .errorSummary, NotDeleted, .errorDescription, SeenIds, .ids (+3 more)
+
+### Community 47 - "swift/Packages/SplashKit (33)"
+Cohesion: 0.09
+Nodes (4): ViewModelFactory, .api, .hiddenChanges, .body
+
+### Community 48 - "swift/Packages/SplashKit (33)"
+Cohesion: 0.09
+Nodes (23): BooleanOp, isFalse, isTrue, EqualityNullableOp, isEqualTo, isNotEqualTo, isNotNull, isNull (+15 more)
+
+### Community 49 - "swift/Packages/SplashKit (33)"
+Cohesion: 0.11
+Nodes (11): .series, .seriesThumbnails, GRDBSeriesRepository, GRDBThumbnailSeriesRepository, KomgaSeries, KomgaSeriesThumbnail, OfflineSeries, OfflineThumbnailSeries (+3 more)
+
+### Community 50 - "swift/Packages/SplashKit (33)"
+Cohesion: 0.10
+Nodes (4): PlatformDownloadManager, OfflineTasksRepository, TaskHandler, TaskProcessor
+
+### Community 52 - "swift/Packages/SplashKit (32)"
+Cohesion: 0.08
+Nodes (23): AuthorMatch, BookCondition, allOf, anyOf, author, deleted, libraryId, mediaProfile (+15 more)
+
+### Community 53 - "swift/Packages/SplashKit (32)"
+Cohesion: 0.15
+Nodes (3): KomgaCollectionId, RemoteCollectionsApi, RemoteReferentialApi
+
+### Community 54 - "swift/Packages/SplashKit (32)"
+Cohesion: 0.10
+Nodes (11): KomgaSeries, .releaseYear, SeriesAdminDialogs, View, BookDeleteDialog, .confirm, SeriesTarget, .id (+3 more)
+
+### Community 55 - "swift/Packages/SplashKit (31)"
+Cohesion: 0.12
+Nodes (9): BookSiblingsContext, readList, series, PageMetadata, .id, .isLandscape, ReaderBooksState, ReaderViewModel (+1 more)
+
+### Community 56 - "swift/Packages/SplashKit (31)"
+Cohesion: 0.11
+Nodes (11): .body, ContinuousStripViewStep, ReaderView, .body, .closeButton, .content, .currentPage, .flashOverlay (+3 more)
+
+### Community 57 - "swift/Packages/SplashKit (31)"
+Cohesion: 0.10
+Nodes (14): LocalComicFile, LocalComicFormat, cb7, cbr, cbz, epub, .isViewable, pdf (+6 more)
+
+### Community 58 - "swift/Packages/SplashKit (30)"
+Cohesion: 0.17
+Nodes (6): BookContentExtractors, DataBuffer, DivinaExtractor, EpubExtractor, ZipEntryExtractor, CachedArchive
+
+### Community 59 - "swift/Packages/SplashKit (30)"
+Cohesion: 0.12
+Nodes (8): HTTPMethod, delete, get, patch, post, put, KomgaHTTPClient, .currentBaseURL
+
+### Community 60 - "swift/Packages/SplashKit (30)"
+Cohesion: 0.14
+Nodes (8): KeyedDecodingContainer, decodeOperatorName(), OperatorKeys, dateTime, duration, `operator`, value, unknownOperator()
+
+### Community 61 - "docs/wire-format.md (30)"
+Cohesion: 0.08
+Nodes (19): Komga wire format contract table, RemoteActuatorApi, RemoteAnnouncementsApi, RemoteBookApi, RemoteCollectionsApi, RemoteFileSystemApi, RemoteLibraryApi, RemoteReadListApi (+11 more)
+
+### Community 62 - "swift/Packages/SplashKit (30)"
+Cohesion: 0.10
+Nodes (10): importFailureMessage(), EnvironmentValues, .localImportController, .openReader, LocalImportControllerKey, OpenReaderKey, LocalImportController, .isBlockedByOfflineMode (+2 more)
+
+### Community 63 - "swift/Packages/SplashKit (30)"
+Cohesion: 0.12
+Nodes (7): LoadedPage, .id, PagedReaderModel, .currentPageNumber, .pageCount, MacPageImage, .body
+
+### Community 64 - "swift/Packages/SplashKit (30)"
+Cohesion: 0.17
+Nodes (11): BookMatcher, LocalComicDecision, alreadyDownloaded, duplicate, failed, matched, unmatched, UnmatchedReason (+3 more)
+
+### Community 65 - "swift/Packages/SplashKit (29)"
+Cohesion: 0.12
+Nodes (5): AsyncSerialLock, InMemorySettingsStore, SettingsState, .value, ValueBroadcaster
+
+### Community 66 - "swift/Packages/SplashKit (29)"
+Cohesion: 0.07
+Nodes (20): SeriesCondition, ageRating, allOf, anyOf, author, collectionId, complete, deleted (+12 more)
+
+### Community 68 - "swift/Packages/SplashKit (27)"
+Cohesion: 0.11
+Nodes (16): .body, ChipRow, .body, CollectionCard, .body, CountBadge, .body, ErrorView (+8 more)
+
+### Community 69 - "swift/Packages/SplashKit (27)"
+Cohesion: 0.14
+Nodes (18): DirectoryListing, DirectoryPath, DirectoryRequest, KomgaLibrary, KomgaLibraryCreateRequest, KomgaLibraryUpdateRequest, ScanInterval, daily (+10 more)
+
+### Community 70 - "swift/Packages/SplashKit (27)"
+Cohesion: 0.16
+Nodes (8): BookTarget, .id, .libraryId, .title, BookDeleteTests, Harness, .api, GoneIds
+
+### Community 72 - "swift/Packages/SplashKit (26)"
 Cohesion: 0.08
 Nodes (26): Key, ageRating, allOf, anyOf, author, collectionId, complete, deleted (+18 more)
 
-### Community 68 - "Search Operator"
-Cohesion: 0.10
-Nodes (19): EqualityNullableOp, isEqualTo, isNotEqualTo, isNotNull, isNull, NumericNullableOp, greaterThan, isEqualTo (+11 more)
+### Community 73 - "swift/Packages/SplashKit (26)"
+Cohesion: 0.13
+Nodes (4): MainNavigator, .lastItem, JSONDecoderHelper, MainNavigationTests
 
-### Community 69 - "Task Data"
+### Community 74 - "swift/Packages/SplashKit (25)"
+Cohesion: 0.10
+Nodes (9): PrivacyBanner, .body, EnvironmentValues, PrivacyController, .canHide, .hasHiddenContent, .hidden, .lockPolicy (+1 more)
+
+### Community 75 - "swift/Packages/SplashKit (25)"
+Cohesion: 0.14
+Nodes (5): FakeDownloadManager, .cancelled, .launched, State, TaskQueueTests
+
+### Community 76 - "swift/Packages/SplashKit (25)"
+Cohesion: 0.16
+Nodes (6): OfflineMediaServerRecord, GRDBMediaServerRepository, KomgaUser, OfflineMediaServer, OfflineMediaServerId, OfflineUser
+
+### Community 77 - "swift/Packages/SplashKit (25)"
 Cohesion: 0.08
-Nodes (23): CodingKeys, bookId, file, libraryId, seriesId, type, Status, new (+15 more)
+Nodes (15): Destination, book, collection, downloads, facet, home, library, oneshot (+7 more)
 
-### Community 70 - "Komga HTTPClient"
-Cohesion: 0.18
-Nodes (13): Body, String, KomgaHTTPClient, .currentBaseURL, Data, HTTPURLResponse, JSONEncoder, T (+5 more)
+### Community 78 - "swift/Packages/SplashKit (24)"
+Cohesion: 0.16
+Nodes (7): PaginationBar, .body, Item, gap, page, .window, PaginationBarTests
 
-### Community 71 - "Search Operator"
-Cohesion: 0.17
-Nodes (14): DecodingError, KeyedDecodingContainer, Decoder, BooleanOp, isFalse, isTrue, decodeOperatorName(), OperatorKeys (+6 more)
+### Community 79 - "swift/Packages/SplashKit (24)"
+Cohesion: 0.14
+Nodes (10): CodingKeys, byServer, lockPolicy, lockTimeout, PrivacyLockPolicy, afterTimeout, onLeaving, untilAppQuits (+2 more)
 
-### Community 72 - "Offline Book Api"
-Cohesion: 0.12
-Nodes (7): OfflineBookApi, .userId, Bool, Data, Int, KomgaBookThumbnail, String
+### Community 81 - "swift/Packages/SplashKit (24)"
+Cohesion: 0.16
+Nodes (6): BookFileRegistrar, ImportBookCatalog, ImportedDownloadRecording, LocalBookRegistrar, LocalImporting, LocalImportService
 
-### Community 73 - "Book Content Extractors"
-Cohesion: 0.19
-Nodes (13): Archive, ReadiumZIPFoundation, BookContentExtractors, CachedArchive, DataBuffer, DivinaExtractor, EpubExtractor, Data (+5 more)
+### Community 82 - "swift/Packages/SplashEpubKit (23)"
+Cohesion: 0.11
+Nodes (8): EpubOpenError, .errorDescription, invalidURL, open, retrieve, KomgaAuthDelegate, ManifestRelativizer, PublicationLoader
 
-### Community 74 - "User"
+### Community 83 - "swift/Packages/SplashKit (23)"
+Cohesion: 0.20
+Nodes (4): KomgaCookiePersistence, KomgaCookieStore, .hasRememberMe, .serverURL
+
+### Community 84 - "swift/Packages/SplashKit (23)"
+Cohesion: 0.20
+Nodes (3): DatabaseOfflineBookStateProvider, OfflineReferentialApi, OfflineDataStore
+
+### Community 85 - "swift/Packages/SplashKit (22)"
+Cohesion: 0.13
+Nodes (6): HiddenContent, .isEmpty, HiddenContentFilter, .bookConditions, .isNoop, .seriesConditions
+
+### Community 86 - "swift/Packages/SplashKit (22)"
 Cohesion: 0.09
-Nodes (22): CodingKeys, ageRestriction, author, configurationSource, contentHtml, databaseSource, dateModified, description (+14 more)
+Nodes (10): StubKomgaApi, .actuatorApi, .announcementsApi, .collectionsApi, .fileSystemApi, .readListApi, .referentialApi, .settingsApi (+2 more)
 
-### Community 75 - "Task Queue Tests"
-Cohesion: 0.20
-Nodes (10): KomgaEventBroadcaster, OfflineKomgaApi, FakeDownloadManager, .cancelled, .launched, Bool, TaskQueueTests, OfflineTestEnvironment (+2 more)
-
-### Community 76 - "Test Support"
-Cohesion: 0.14
-Nodes (12): SyncManagerTests, Fixtures, StubImportSource, Date, Int, KomgaBook, KomgaBookPage, KomgaLibrary (+4 more)
-
-### Community 77 - "Hidden Content Filter"
-Cohesion: 0.13
-Nodes (16): BookCondition, SeriesCondition, HiddenContent, .isEmpty, Bool, KomgaBookId, KomgaLibraryId, KomgaSeriesId (+8 more)
-
-### Community 78 - "port map"
-Cohesion: 0.11
-Nodes (22): ApiKeyStore, Search condition helpers, KomgaHTTPClient, KomgaSort, OfflineBookStateProvider, PatchValue, F10 — offline API, F12 — sync (+14 more)
-
-### Community 79 - "Offline Komga Api"
-Cohesion: 0.11
-Nodes (12): .errorResponse, OfflineSettingsApi, Encodable, Sendable, String, T, WireValues, ServerInfoDecodingTests (+4 more)
-
-### Community 80 - "Book Download"
-Cohesion: 0.13
-Nodes (15): GRDBBookDownloadRepository, .downloads, Row, BookDownload, .fractionCompleted, .id, Status, complete (+7 more)
-
-### Community 81 - "Identifiers"
-Cohesion: 0.11
-Nodes (8): ExpressibleByStringLiteral, RawRepresentable, KomgaAnnouncementId, KomgaIdentifier, .description, .value, String, OfflineAnnouncementsApi
-
-### Community 82 - "Offline Domain Adapters"
-Cohesion: 0.13
-Nodes (12): SettingsState, OfflineSettingsStateRepository, .dataSyncDate, .downloadDirectory, .isOfflineModeEnabled, .readProgressSyncDate, .serverId, .userId (+4 more)
-
-### Community 83 - "Offline Repository Protocols"
+### Community 87 - "swift/Packages/SplashKit (22)"
 Cohesion: 0.10
-Nodes (8): R2Progression, KomgaBookPage, OfflineError, .description, fileUnavailable, integrityCheckFailed, invalidArgument, invalidState
+Nodes (18): SortOption, .canBeSecondary, .canHaveSecondary, .field, SeriesSortOption, .canBeSecondary, .canHaveSecondary, dateAddedAsc (+10 more)
 
-### Community 84 - "Settings View"
-Cohesion: 0.15
-Nodes (17): .value, .body, AppearanceSettingsView, .body, ImageReaderSettingsView, .body, SeriesCardPreview, .body (+9 more)
+### Community 88 - "swift/Packages/SplashKit (22)"
+Cohesion: 0.12
+Nodes (5): OfflineMigrations, .migrator, SplashDatabase, OfflineRecordTests, TemporaryDatabase
 
-### Community 85 - "Splash App"
-Cohesion: 0.14
-Nodes (16): App, NSObject, Scene, AppBootstrap, AppDelegate, BootstrapView, .body, SplashApp (+8 more)
-
-### Community 86 - "wire format"
-Cohesion: 0.19
-Nodes (20): KomgaCookieStore, Komga wire format contract table, Cookie session login, EPUB read-progress restriction, Genres returned lowercased, RemoteActuatorApi, RemoteAnnouncementsApi, RemoteBookApi (+12 more)
-
-### Community 87 - "Settings Store Tests"
-Cohesion: 0.24
-Nodes (6): AppSettings, AppSettingsRow, GRDBAppSettingsStore, AppSettings, SettingsStateTests, SettingsStoreTests
-
-### Community 88 - "GRDBBook Repositories"
-Cohesion: 0.16
-Nodes (10): BookMetadataChildren, GRDBBookMetadataRepository, String, .bookMetadata, GroupedRows, Database, SQL, String (+2 more)
-
-### Community 89 - "App Root View"
-Cohesion: 0.21
-Nodes (12): EpubReaderModel, LoginSession, LoginViewModel, MainNavigator, Deep-link guard in AppRootView.open(_:), AppRootView, .body, AppSession (+4 more)
-
-### Community 90 - "GRDBServer Repositories"
-Cohesion: 0.16
-Nodes (9): roles, .libraries, .users, GRDBUserRepository, KomgaUser, OfflineUser, Bool, KomgaUser (+1 more)
-
-### Community 91 - "GRDBServer Repositories"
-Cohesion: 0.22
-Nodes (6): OfflineMediaServerRecord, GRDBMediaServerRepository, KomgaLibrary, OfflineMediaServer, OfflineMediaServerId, String
-
-### Community 92 - "Offline Task Queue"
-Cohesion: 0.20
-Nodes (10): OfflineTaskRecord, Status, new, running, OfflineTaskQueue, Bool, DatabaseWriter, Int (+2 more)
-
-### Community 93 - "Book Download Service"
-Cohesion: 0.18
-Nodes (12): BookDownloadService, .fileLocator, OfflineRemoteContext, PreparedDownload, Bool, KomgaBook, KomgaLibrary, KomgaSeries (+4 more)
-
-### Community 94 - "Sync Manager"
-Cohesion: 0.27
-Nodes (9): Result, Bool, KomgaUser, Never, Task, TimeInterval, SyncManager, .settings (+1 more)
-
-### Community 95 - "Main Screen View Model"
-Cohesion: 0.18
-Nodes (8): MainScreenViewModel, .libraries, AsyncStream, KomgaLibrary, Never, Task, Void, MainNavigationTests
-
-### Community 96 - "Library Server User Actions"
-Cohesion: 0.18
-Nodes (6): DeletionOutcome, String, KomgaLibrary, String, SeriesDeleteManyAction, OfflineRepositories
-
-### Community 97 - "Private Content Settings"
-Cohesion: 0.16
-Nodes (14): PrivacyLockPolicy, afterTimeout, onLeaving, untilAppQuits, Kind, book, library, series (+6 more)
-
-### Community 98 - "Offline Komga Api Tests"
-Cohesion: 0.20
-Nodes (4): OfflineKomgaApiTests, GeneratedMedia, CGSize, Data
-
-### Community 99 - "Premium Access Policy"
-Cohesion: 0.18
-Nodes (10): DownloadManagerConfiguration, SecretsRepository, Storage, PremiumEntitlementStore, SplashDatabase, ThumbnailLoader, AlwaysUnlockedPolicy, .isUnlocked (+2 more)
-
-### Community 100 - "Load State & Reloading"
-Cohesion: 0.20
-Nodes (11): Duration, listen(), listenHidden(), ReloadScheduler, .isEnabled, KomgaEventSource, MainActor, Never (+3 more)
-
-### Community 101 - "Offline Settings"
-Cohesion: 0.18
-Nodes (11): FetchableRecord, PersistableRecord, SettingsStore, GRDBOfflineSettingsStore, OfflineSettings, OfflineSettingsRow, Bool, DatabaseWriter (+3 more)
-
-### Community 102 - "Privacy State Storage"
-Cohesion: 0.18
-Nodes (8): CodingKeys, byServer, lockPolicy, lockTimeout, String, Void, PrivacyStoreTests, SplashDatabase
-
-### Community 103 - "GRDBBook Repositories"
-Cohesion: 0.13
-Nodes (9): GRDBLogJournalRepository, GRDBMediaRepository, Database, .logJournal, .media, OfflineJSON, Encodable, String (+1 more)
-
-### Community 104 - "Page Image Loader"
-Cohesion: 0.26
-Nodes (8): PageId, .description, PageImageLoader, Data, Int, String, Task, .id
-
-### Community 105 - "Migration Tests"
-Cohesion: 0.14
-Nodes (10): Database, DatabaseMigrator, Decode failure silently erases the hidden set, GRDBPrivacyStore, Known limit: hidden-id list is plaintext in splash.sqlite (obscurity, not a vault), AppMigrations, .migrator, String (+2 more)
-
-### Community 106 - "Remote Misc Apis"
-Cohesion: 0.18
-Nodes (3): RemoteUserApi, Bool, KomgaUser
-
-### Community 107 - "Offline Migrations"
-Cohesion: 0.16
-Nodes (11): OfflineMigrations, .migrator, DatabaseMigrator, Set, String, SplashDatabase, Configuration, DatabaseWriter (+3 more)
-
-### Community 108 - "Fixture Server Offline Tests"
-Cohesion: 0.23
-Nodes (8): DownloadManagerConfiguration, Duration, Int, URLSessionConfiguration, OfflineModule, FixtureServerOfflineTests, OfflineFixtureServer, Bool
-
-### Community 109 - "Offline Repository Tests"
-Cohesion: 0.20
-Nodes (6): GRDBOfflineDataStore, DatabaseWriter, Sendable, T, OfflineRepositoryTests, String
-
-### Community 110 - "GRDBSeries Repositories"
-Cohesion: 0.18
-Nodes (9): .bookMetadataAggregations, .seriesMetadata, GRDBBookMetadataAggregationRepository, GRDBSeriesMetadataRepository, SeriesMetadataChildren, Database, String, OfflineBookMetadataAggregationRepository (+1 more)
-
-### Community 111 - "Model Decoding Tests"
-Cohesion: 0.21
-Nodes (5): Fixture, Data, String, ModelDecodingTests, String
-
-### Community 112 - "Home Screen Filter"
-Cohesion: 0.13
-Nodes (15): HomeScreenFilter, booksCustom, booksOnDeck, .id, .isBookFilter, .label, .order, .pageRequest (+7 more)
-
-### Community 113 - "Hidden Downloads Tests"
-Cohesion: 0.24
-Nodes (7): HiddenDownloadsTests, BookDownload, HiddenContentFilter, KomgaBookId, KomgaLibraryId, KomgaSeriesId, String
-
-### Community 114 - "Support"
-Cohesion: 0.23
-Nodes (12): ContinuousClock, Error, .isKomgaNotFound, .isKomgaUnauthorized, .isServerUnreachable, Job, State, CheckedContinuation (+4 more)
-
-### Community 115 - "Readium Epub Reader"
-Cohesion: 0.20
-Nodes (11): Navigator, NavigatorError, Locator, .epubLocation, EpubLocation, locationChanged(), Double, Int (+3 more)
-
-### Community 116 - "PRIVACY FEATURE PROMPT"
-Cohesion: 0.14
-Nodes (14): Authenticate before checking the purchase, On lock, reset navigator to Home and clear the search query, Long-press gesture beside the "All Libraries" chip, Version-row help page for App Review guideline 2.3.1, "Hide and delete download" action, HideMenuButton, isUnlocked is memory-only so process death re-locks, Known limit: downloaded files of hidden books stay readable on disk (+6 more)
-
-### Community 117 - "Readium"
-Cohesion: 0.14
-Nodes (14): CodingKeys, context, href, koboSpan, landmarks, locations, metadata, pageList (+6 more)
-
-### Community 118 - "Server"
-Cohesion: 0.20
-Nodes (12): BuildKeys, name, version, CommitKeys, id, time, KomgaServerInfo, Date (+4 more)
-
-### Community 119 - "Settings Models"
-Cohesion: 0.22
-Nodes (10): LayoutScaleType, fitHeight, fitWidth, original, screen, SpreadLayout, Bool, CGFloat (+2 more)
-
-### Community 120 - "GRDBServer Repositories"
-Cohesion: 0.27
-Nodes (7): OfflineLibraryRecord, GRDBLibraryRepository, OfflineLibrary, .id, .name, .seriesCover, KomgaLibrary
-
-### Community 121 - "Offline Task Emitter"
-Cohesion: 0.44
-Nodes (4): OfflineTaskEmitter, Int, String, TaskEntry
-
-### Community 122 - "Task Processor"
-Cohesion: 0.26
-Nodes (6): CheckedContinuation, Int, Never, Task, Void, TaskProcessor
-
-### Community 123 - "Hide Menu Action"
-Cohesion: 0.18
-Nodes (12): HideMenuButton, .body, Bool, KomgaBookId, KomgaLibraryId, KomgaSeriesId, SplashBook, Void (+4 more)
-
-### Community 124 - "Library Screen"
-Cohesion: 0.14
-Nodes (14): SeriesSortOption, dateAddedAsc, dateAddedDesc, .id, .komgaSort, .label, releaseDateAsc, releaseDateDesc (+6 more)
-
-### Community 125 - "Readium Epub Reader"
+### Community 91 - "swift/Packages/SplashKit (22)"
 Cohesion: 0.17
-Nodes (10): DefaultHTTPClient, DefaultHTTPClientDelegate, HTTPRequest, HTTPRequestConvertible, HTTPResult, Publication, KomgaAuthDelegate, PublicationLoader (+2 more)
+Nodes (3): StubSeriesApi, .deletes, .updates
 
-### Community 126 - "Offline Domain Adapters"
+### Community 92 - "swift/Packages/SplashKit (21)"
+Cohesion: 0.15
+Nodes (5): SplashBook, .id, .isLocalFileOutdated, .needsDownload, EpubReaderModelTests
+
+### Community 93 - "swift/Packages/SplashKit (21)"
+Cohesion: 0.13
+Nodes (7): OfflineSettingsStateRepository, .dataSyncDate, .downloadDirectory, .isOfflineModeEnabled, .readProgressSyncDate, .serverId, .userId
+
+### Community 94 - "swift/Packages/SplashKit (21)"
+Cohesion: 0.19
+Nodes (5): KomgaBooksSort, KomgaSeriesSort, KomgaSort, .defaults, .komgaSort
+
+### Community 95 - "swift/Packages/SplashKit (21)"
+Cohesion: 0.10
+Nodes (21): CodingKeys, ageRestriction, author, configurationSource, contentHtml, databaseSource, dateModified, description (+13 more)
+
+### Community 96 - "swift/Packages/SplashKit (21)"
+Cohesion: 0.17
+Nodes (6): EntryType, debug, error, info, OfflineLogEntry, OfflineRepositoryTests
+
+### Community 97 - "swift/Packages/SplashKit (21)"
+Cohesion: 0.13
+Nodes (6): PaywallView, .body, .context, .priceBlock, PremiumEntitlementStore, .canPurchase
+
+### Community 98 - "swift/Packages/SplashKit (20)"
+Cohesion: 0.13
+Nodes (11): GRDBBookDownloadRepository, .downloads, BookDownload, .fractionCompleted, .id, DownloadEvent, bookDownloadCancelled, bookDownloadCompleted (+3 more)
+
+### Community 99 - "swift/Packages/SplashKit (20)"
+Cohesion: 0.19
+Nodes (4): BookDownloadService, .fileLocator, PreparedDownload, OfflineRemoteContext
+
+### Community 102 - "swift/Packages/SplashKit (19)"
+Cohesion: 0.15
+Nodes (3): LocalComicPageOrder, LocalComicPageReader, LocalComicPageOrderTests
+
+### Community 103 - "swift/Packages/SplashKit (19)"
+Cohesion: 0.18
+Nodes (6): roles, OfflineUserRecord, BookMetadataChildren, .libraries, GRDBUserRepository, GroupedRows
+
+### Community 104 - "swift/Packages/SplashKit (19)"
+Cohesion: 0.16
+Nodes (5): DownloadsSettingsView, .body, .body, OfflineModeSwitching, OfflineUserChoice
+
+### Community 105 - "swift/Packages/SplashKit (19)"
 Cohesion: 0.27
-Nodes (4): GRDBOfflineTasksRepository, DatabaseWriter, Int, String
+Nodes (5): AppSettings, AppSettingsRow, GRDBAppSettingsStore, SettingsStateTests, SettingsStoreTests
 
-### Community 127 - "Pdf Page Extractor"
-Cohesion: 0.28
-Nodes (7): CachedDocument, PdfPageExtractor, CGPDFDocument, CGPDFPage, Data, Int, URL
+### Community 106 - "swift/Splash/App (18)"
+Cohesion: 0.16
+Nodes (6): AppBootstrap, AppDelegate, BootstrapView, .body, SplashApp, .body
 
-### Community 128 - "Epub Reader Model"
-Cohesion: 0.22
-Nodes (12): EnvironmentValues, EpubReaderModel, EpubReaderPresenting, EpubSource, local, Bool, EpubReaderSettingsRepository, LoadState (+4 more)
-
-### Community 129 - "Test Support"
-Cohesion: 0.22
-Nodes (9): EventRecorder, .values, AsyncStream, Bool, Duration, Element, Never, Task (+1 more)
-
-### Community 130 - "Reader Tests"
-Cohesion: 0.27
-Nodes (5): ReaderIntegrationTests, ReaderLogicTests, Int, Set, String
-
-### Community 131 - "Reader Image Tests"
-Cohesion: 0.24
-Nodes (4): CoreGraphics, CryptoKit, ImageIO, UniformTypeIdentifiers
-
-### Community 132 - "Readium Epub Reader"
-Cohesion: 0.26
-Nodes (9): DirectionalNavigationAdapter, EPUBNavigatorDelegate, EPUBNavigatorViewController, Coordinator, EPUBNavigatorRepresentable, NavigatorController, Context, UIViewController (+1 more)
-
-### Community 133 - "README"
-Cohesion: 0.23
-Nodes (12): AppModule, KomgaApi (protocol), F1 — KomgaAPI + RemoteAPI, F3 — persistence (GRDB), One SPM package, one target per Gradle module, Protocol-only dependency direction, KomgaAPI, SplashAppShared (+4 more)
-
-### Community 134 - "App Module"
-Cohesion: 0.23
-Nodes (7): KomgaEventBroadcaster, KomgaSSESession, LiveEventsController, KomgaEvent, Never, Task, Void
-
-### Community 135 - "PRIVACY FEATURE PROMPT"
-Cohesion: 0.23
-Nodes (12): Anti-pattern: HiddenContentMode / .onlyHidden inverse filter, Anti-pattern: over-fetching or page-splicing to fix the pagination count, Anti-pattern: a "Private" tab or parallel screen, Entirely client-side; nothing sent to Komga, Server conditions are an optimisation; visible(_:) is the guard, HiddenContentFilter, Hiding inheritance (library → series → book), libraryAllowList returns nil when nothing is excluded (+4 more)
-
-### Community 136 - "Paywall View"
+### Community 107 - "swift/Packages/SplashKit (18)"
 Cohesion: 0.20
-Nodes (10): PaywallContext, BenefitRow, .body, PaywallView, .body, .context, .priceBlock, LocalizedStringResource (+2 more)
+Nodes (5): GRDBOfflineTasksRepository, TaskEntry, Status, new, running
 
-### Community 137 - "Page"
+### Community 108 - "swift/Packages/SplashKit (18)"
+Cohesion: 0.20
+Nodes (6): GRDBBookMetadataRepository, .bookMetadata, BookKomgaImportAction, RemoteData, OfflineBookMetadata, OfflineImportSource
+
+### Community 109 - "swift/Packages/SplashKit (18)"
+Cohesion: 0.16
+Nodes (6): SearchScreen, .body, SearchViewModel, Tab, books, series
+
+### Community 110 - "swift/Packages/SplashKit (18)"
+Cohesion: 0.11
+Nodes (16): BookDownloadFilter, all, downloaded, .id, .isAnsweredByOfflineStore, .label, notDownloaded, BooksSortOption (+8 more)
+
+### Community 111 - "swift/Packages/SplashKit (17)"
+Cohesion: 0.17
+Nodes (5): ImageReaderSettingsRow, PersistenceContainer, Row, UnknownEnumValue, .description
+
+### Community 112 - "swift/Packages/SplashKit (17)"
+Cohesion: 0.17
+Nodes (4): GRDBEpubReaderSettingsStore, GRDBHomeScreenFilterStore, GRDBImageReaderSettingsStore, GRDBPrivacyStore
+
+### Community 113 - "swift/Packages/SplashKit (17)"
+Cohesion: 0.15
+Nodes (4): KomgaAnnouncementId, KomgaIdentifier, .description, .value
+
+### Community 116 - "swift/Packages/SplashKit (17)"
+Cohesion: 0.18
+Nodes (4): listen(), listenHidden(), ReloadScheduler, .isEnabled
+
+### Community 118 - "swift/Packages/SplashKit (16)"
+Cohesion: 0.19
+Nodes (4): SettingsStore, GRDBOfflineSettingsStore, OfflineSettings, OfflineSettingsRow
+
+### Community 119 - "swift/Packages/SplashKit (16)"
+Cohesion: 0.16
+Nodes (9): KeyedEncodingContainer, PatchValue, .isUnset, none, some, unset, .canDownloadFiles, .canStreamPages (+1 more)
+
+### Community 120 - "swift/Packages/SplashKit (16)"
+Cohesion: 0.22
+Nodes (3): DownloadManagerConfiguration, FixtureServerOfflineTests, OfflineFixtureServer
+
+### Community 121 - "swift/Packages/SplashKit (16)"
+Cohesion: 0.23
+Nodes (7): OfflineLibraryRecord, GRDBLibraryRepository, KomgaLibrary, OfflineLibrary, .id, .name, .seriesCover
+
+### Community 122 - "swift/Packages/SplashKit (16)"
+Cohesion: 0.27
+Nodes (3): OfflineTaskRecord, OfflineTaskQueue, OfflineTaskQueueTests
+
+### Community 123 - "swift/Packages/SplashKit (16)"
+Cohesion: 0.18
+Nodes (7): .bookMetadataAggregations, .seriesMetadata, GRDBBookMetadataAggregationRepository, GRDBSeriesMetadataRepository, SeriesMetadataChildren, OfflineBookMetadataAggregationRepository, OfflineSeriesMetadataRepository
+
+### Community 124 - "swift/Packages/SplashKit (16)"
+Cohesion: 0.27
+Nodes (3): LocalImportServiceTests, RecordingRegistrar, StubCatalog
+
+### Community 127 - "swift/Packages/SplashKit (15)"
+Cohesion: 0.13
+Nodes (11): AlphabeticalNavigationBar, .body, LetterFilter, .accessibilityLabel, all, .bookCondition, .id, .label (+3 more)
+
+### Community 128 - "docs/port-map.md (15)"
+Cohesion: 0.15
+Nodes (10): SplashKit local SPM package, SplashKit target dependency chain, Automatic switch to offline when server unreachable at launch, Port map from Komelia Kotlin to Swift, komga-client 0.11.0 models origin, TaskData.downloadLibrary library-wide download task, Kotlin to Swift symbol map, Splash README project overview (+2 more)
+
+### Community 130 - "swift/Packages/SplashKit (15)"
+Cohesion: 0.13
+Nodes (15): CodingKeys, context, href, koboSpan, landmarks, links, locations, metadata (+7 more)
+
+### Community 131 - "swift/Packages/SplashKit (15)"
+Cohesion: 0.15
+Nodes (8): Error, .isKomgaNotFound, .isKomgaUnauthorized, .isServerUnreachable, OfflineBookState, ReaderImageError, .description, undecodable
+
+### Community 132 - "swift/Packages/SplashKit (15)"
+Cohesion: 0.13
+Nodes (11): HomeScreenFilter, booksCustom, booksOnDeck, .id, .isBookFilter, .label, .order, .pageRequest (+3 more)
+
+### Community 134 - "swift/Packages/SplashKit (15)"
+Cohesion: 0.30
+Nodes (3): PageId, .description, PageImageLoader
+
+### Community 135 - "swift/Packages/SplashKit (15)"
+Cohesion: 0.16
+Nodes (8): GlobalSearchField, MainShellView, .body, .isSearchable, .rootScreen, ShellIdentity, MainTabPicker, .body
+
+### Community 137 - "swift/Packages/SplashKit (15)"
+Cohesion: 0.18
+Nodes (6): EnvironmentValues, EpubReaderModel, EpubReaderPresenting, EpubSource, local, remote
+
+### Community 140 - "swift/Packages/SplashKit (14)"
+Cohesion: 0.24
+Nodes (5): AlwaysUnlockedPolicy, .isUnlocked, Benefit, PaywallContext, PremiumAccessPolicy
+
+### Community 141 - "docs/port-map.md (14)"
+Cohesion: 0.19
+Nodes (12): BookFileRegistrar, BookMatcher, Downloads feature and Downloads tab, Import folder creation and Files visibility, LocalFileKomgaApi decorator over OfflineKomgaApi, Local import feature, LocalImportService, LocalImportController and LocalImportView (+4 more)
+
+### Community 142 - "swift/Packages/SplashKit (14)"
+Cohesion: 0.18
+Nodes (6): PremiumProductInfo, StoreError, .diagnosticDescription, .errorDescription, productNotConfigured, storeUnreachable
+
+### Community 143 - "swift/Packages/SplashKit (14)"
+Cohesion: 0.20
+Nodes (9): CommitKeys, id, time, GitKeys, branch, commit, KomgaServerInfo, VendorKeys (+1 more)
+
+### Community 144 - "swift/Packages/SplashKit (14)"
+Cohesion: 0.24
+Nodes (3): ServerSentEvent, ServerSentEventParser, UnitTests
+
+### Community 145 - "swift/Packages/SplashKit (14)"
+Cohesion: 0.22
+Nodes (3): PagePreservingReload, PagePreservingReloadTests, FakeList
+
+### Community 147 - "swift/Packages/SplashKit (14)"
+Cohesion: 0.18
+Nodes (4): DownloadTransferSummary, .fraction, .isActive, DownloadTransferSummaryTests
+
+### Community 148 - "swift/Packages/SplashKit (14)"
+Cohesion: 0.16
+Nodes (5): PrivacyHelpTapTarget, PrivacyHelpView, .body, PrivacyRevealGesture, View
+
+### Community 149 - "swift/Packages/SplashKit (14)"
+Cohesion: 0.23
+Nodes (3): LoginOfflineFallbackTests, FixtureAvailability, TestSession
+
+### Community 150 - "swift/Packages/SplashKit (13)"
+Cohesion: 0.15
+Nodes (3): AppMigrations, .migrator, MigrationTests
+
+### Community 151 - "swift/Packages/SplashKit (13)"
+Cohesion: 0.23
+Nodes (3): KomgaAuthenticationState, TimeoutError, withTimeout()
+
+### Community 153 - "swift/Packages/SplashKit (13)"
+Cohesion: 0.21
+Nodes (4): SeriesAdminTests, Harness, .actions, .api
+
+### Community 156 - "swift/Packages/SplashKit (13)"
+Cohesion: 0.19
+Nodes (6): HideMenuButton, .body, Target, book, library, series
+
+### Community 157 - "swift/Packages/SplashKit (13)"
+Cohesion: 0.24
+Nodes (8): Kind, book, library, series, PrivacySettingsView, .body, .policyBinding, Row
+
+### Community 158 - "swift/Packages/SplashKit (13)"
+Cohesion: 0.21
+Nodes (5): .body, ImageReaderSettingsView, .body, SeriesCardPreview, .body
+
+### Community 161 - "swift/Packages/SplashEpubKit (12)"
+Cohesion: 0.26
+Nodes (3): Coordinator, EPUBNavigatorRepresentable, NavigatorController
+
+### Community 162 - "swift/Packages/SplashKit (12)"
+Cohesion: 0.23
+Nodes (3): LocalAuthentication, DeviceAuthenticating, LocalDeviceAuthenticator
+
+### Community 163 - "swift/Packages/SplashEpubKit (12)"
+Cohesion: 0.24
+Nodes (4): Locator, .epubLocation, EpubLocation, toReader()
+
+### Community 166 - "swift/Packages/SplashKit (12)"
 Cohesion: 0.17
 Nodes (12): CodingKeys, content, empty, first, last, number, numberOfElements, pageable (+4 more)
 
-### Community 138 - "Multipart Form"
+### Community 167 - "swift/Packages/SplashKit (12)"
 Cohesion: 0.30
-Nodes (7): KomgaHTTPClient, MultipartForm, .contentType, Bool, Data, String, T
+Nodes (3): KomgaHTTPClient, MultipartForm, .contentType
 
-### Community 139 - "Book Actions"
-Cohesion: 0.32
-Nodes (6): BookKomgaImportAction, RemoteData, Date, KomgaBook, KomgaSeries, OfflineImportSource
+### Community 171 - "swift/Packages/SplashKit (12)"
+Cohesion: 0.17
+Nodes (10): Error, .isCancellation, LoadState, error, .isLoading, .isUninitialized, loading, success (+2 more)
 
-### Community 140 - "Download Path Builder"
-Cohesion: 0.30
-Nodes (4): DownloadPathBuilder, String, URL, DownloadPathBuilderTests
+### Community 172 - "swift/Packages/SplashKit (12)"
+Cohesion: 0.27
+Nodes (7): DownloadsShelf, OfflineFallbackView, .body, .message, ScreenErrorView, .body, View
 
-### Community 141 - "Login View"
+### Community 173 - "swift/Packages/SplashKit (12)"
 Cohesion: 0.18
-Nodes (9): Field, apiKey, password, url, user, LoginView, .body, .form (+1 more)
+Nodes (8): LoginView, .body, Field, apiKey, password, url, user, .form
 
-### Community 142 - "Privacy Test Doubles"
-Cohesion: 0.24
-Nodes (6): FakeAccessPolicy, FakeDeviceAuthenticator, Bool, MainActor, String, Void
+### Community 174 - "swift/Packages/SplashKit (12)"
+Cohesion: 0.17
+Nodes (10): .tabBinding, MainTab, downloads, home, .id, library, .root, settings (+2 more)
 
-### Community 143 - "Readium Epub Reader"
+### Community 177 - "tools/release.sh (12)"
+Cohesion: 0.27
+Nodes (11): ACTION, ARCHIVE, assert_not_locally_unlocked(), BUILD_DIR, do_archive(), do_export(), do_upload(), EXPORT_DIR (+3 more)
+
+### Community 178 - "swift/Packages/SplashEpubKit (11)"
 Cohesion: 0.25
-Nodes (8): AnyView, ReadiumShared, .background, ReadiumEpubReaderView, .body, .overlay, Bool, Void
+Nodes (5): ReadiumShared, .background, ReadiumEpubReaderView, .body, .overlay
 
-### Community 144 - "Window Size Class"
-Cohesion: 0.18
-Nodes (8): Comparable, Int, CGFloat, WindowSizeClass, compact, expanded, full, medium
-
-### Community 145 - "README"
+### Community 179 - "docs/app-review-notes.md (11)"
 Cohesion: 0.20
-Nodes (11): F0 — foundations + wire contract, F11 — downloads, Book file download ignores Range, splash-komga compose service, Optional personal library mount, Komga fixture server (fixtures/komga), openapi.json snapshot, Fixture seed data (+3 more)
+Nodes (5): graphify-out knowledge graph and its maintenance, Swift port of Komelia Kotlin Multiplatform client, NOTICE attribution and bundled licenses file, Splash CLAUDE.md project guide, Splash native iOS Komga client
 
-### Community 146 - "Device Authentication"
-Cohesion: 0.24
-Nodes (6): LAContext, LAPolicy, LocalAuthentication, LocalDeviceAuthenticator, Bool, String
-
-### Community 147 - "PRIVACY FEATURE PROMPT"
+### Community 180 - "swift/Packages/SplashKit (11)"
 Cohesion: 0.18
-Nodes (10): Chokepoint: AppModule.downloadedSeries() (Downloads tab + offline fallback shelf), Chokepoint: BookScreen / OneshotViewModel refuses to render a hidden item, Chokepoint: collection and read-list view models (client-side visible), Chokepoint: LibraryScreen (loadSeriesPage, collections, read lists, item counts, libraries), Chokepoint: SeriesScreen.loadBooks (bookConditions exact, paging stays right), Do not filter: UsersView, AuthenticationActivityView, AnnouncementsView, Filter chokepoints (§4), View models take the filter as a provider, not a snapshot (+2 more)
+Nodes (7): .body, LocalImportRow, .body, .folder, .status, .statusColor, .runningRows
 
-### Community 148 - "Readium Epub Reader"
+### Community 181 - "docs/app-review-notes.md (11)"
+Cohesion: 0.20
+Nodes (5): Private hidden content implementation brief, Private hidden content feature for libraries series and books, HiddenContentFilter pure value type, LocalDeviceAuthenticator using deviceOwnerAuthentication, Settings Private list with per-row Unhide
+
+### Community 182 - "misc (11)"
+Cohesion: 0.22
+Nodes (5): PrivacyBlur over app switcher snapshot, GRDBPrivacyStore JSON blob persistence, PrivacyController, Long press reveal gesture beside All Libraries chip, Unit and on-device verification plan for privacy feature
+
+### Community 183 - "swift/Packages/SplashEpubKit (11)"
 Cohesion: 0.24
 Nodes (9): ReadiumNavigator, ReadiumStreamer, EpubReaderSettings.ColumnCount, .readium, EpubReaderSettings.FontFamily, .readium, EpubReaderSettings.Theme, .readium (+1 more)
 
-### Community 149 - "Offline Komga Api"
-Cohesion: 0.22
-Nodes (4): KomgaSSESession, AsyncStream, OfflineSSESession, AsyncStream
-
-### Community 150 - "Search Operator"
+### Community 184 - "swift/Packages/SplashKit (11)"
 Cohesion: 0.18
-Nodes (11): StringOp, beginsWith, contains, doesNotBeginWith, doesNotContain, doesNotEndWith, endsWith, isEqualTo (+3 more)
+Nodes (10): StringOp, beginsWith, contains, doesNotBeginWith, doesNotContain, doesNotEndWith, endsWith, isEqualTo (+2 more)
 
-### Community 151 - "Server Sent Event Parser"
-Cohesion: 0.35
-Nodes (5): ServerSentEvent, ServerSentEventParser, S, String, UInt8
-
-### Community 152 - "Offline Read Progress"
-Cohesion: 0.31
-Nodes (8): EntryType, debug, error, info, OfflineLogEntry, Date, String, UUID
-
-### Community 153 - "TRADEMARKS"
+### Community 189 - "swift/Packages/SplashKit (10)"
 Cohesion: 0.20
-Nodes (10): Deliberate deviations from Komelia, F16 — offline purchase, Repeated author=name,role filter, Lenient Spring Page<T> decoding, Repeatable sort parameter, Komelia, Apache License 2.0, Splash brand features (+2 more)
+Nodes (5): WindowSizeClass, compact, expanded, full, medium
 
-### Community 154 - "Readium Epub Reader"
-Cohesion: 0.24
-Nodes (8): Manifest, EpubOpenError, .errorDescription, invalidURL, open, retrieve, ManifestRelativizer, String
-
-### Community 155 - "Remote SSESession"
-Cohesion: 0.29
-Nodes (7): RemoteSSESession, AsyncStream, Duration, KomgaHTTPClient, Never, Task, Void
-
-### Community 156 - "Book Download"
-Cohesion: 0.20
-Nodes (8): DownloadEvent, bookDownloadCancelled, bookDownloadCompleted, bookDownloadError, bookDownloadProgress, .bookId, AsyncStream, AsyncStream
-
-### Community 157 - "Offline Fallback View"
+### Community 191 - "tools/wire_contract_check.py (9)"
 Cohesion: 0.31
-Nodes (9): DownloadsShelf, OfflineFallbackView, .body, .message, ScreenErrorView, .body, CGFloat, KomgaSeries (+1 more)
+Nodes (8): KomgaRemoteTests contract tests, fixtures/komga Dockerized Komga fixture server, docs/wire-format.md Komga wire contract (107 operations), Fixture Komga server on localhost port 25601, collect(), main(), normalize(), spec_index()
 
-### Community 158 - "Offline Record Tests"
+### Community 192 - "swift/Packages/SplashEpubKit (9)"
 Cohesion: 0.31
-Nodes (5): OfflineRecordTests, insertBook(), makeBook(), Database, String
+Nodes (4): EpubReaderSettings, .readiumPreferences, EpubSettingsSheet, .body
 
-### Community 159 - "Login View Model Tests"
-Cohesion: 0.31
-Nodes (6): FixtureAvailability, Bool, CommonSettingsRepository, String, URL, TestSession
-
-### Community 160 - "CLAUDE"
+### Community 193 - "swift/Packages/SplashKit (9)"
 Cohesion: 0.25
-Nodes (9): Komelia god nodes, Graph structural diagnostics, graphify query/path/explain workflow, Komelia Gradle module map, CMake native superbuild, Privacy policy (no data collection), CLAUDE.md project guide, graphify-out knowledge graph (+1 more)
+Nodes (6): StoreKit, PremiumProduct, PurchaseOutcome, cancelled, pending, purchased
 
-### Community 161 - "Server"
-Cohesion: 0.22
-Nodes (9): CodingKey, GitKeys, branch, commit, JavaKeys, vendor, version, Keys (+1 more)
+### Community 194 - "swift/Packages/SplashKit (8)"
+Cohesion: 0.25
+Nodes (7): BuildKeys, name, version, Keys, `operator`, CodingKeys, type
 
-### Community 162 - "Readium Epub Reader"
-Cohesion: 0.31
-Nodes (8): EPUBPreferences, EpubReaderSettings, .readiumPreferences, EpubSettingsSheet, .body, Binding, T, WritableKeyPath
-
-### Community 163 - "App Module"
-Cohesion: 0.33
-Nodes (5): Mutex, ApiHolder, .current, ServerURLHolder, URL
-
-### Community 164 - "PRIVACY FEATURE PROMPT"
-Cohesion: 0.22
-Nodes (9): Anti-pattern: a serverUrl stamp on a single flat set, Hidden ids are keyed by server, HiddenContent, Never lock on .inactive, PrivacyLockPolicy, PrivacySettingsView, PrivacyState, PrivateCatalogViewModel (+1 more)
-
-### Community 165 - "Download Views"
-Cohesion: 0.28
-Nodes (5): DownloadsSettingsView, .body, OfflineUserChoice, KomgaUserId, String
-
-### Community 166 - "Komga Authentication State"
-Cohesion: 0.33
-Nodes (3): KomgaAuthenticationState, KomgaLibrary, KomgaUser
-
-### Community 167 - "Async Broadcaster"
-Cohesion: 0.36
-Nodes (4): AsyncBroadcaster, AsyncStream, Element, Void
-
-### Community 168 - "README"
+### Community 195 - "docs/app-review-notes.md (8)"
 Cohesion: 0.32
-Nodes (8): F15 — EPUB, F9 — reader, Adaptive UI, komga-client, Readers (paged, continuous, EPUB, PDF), Readium swift-toolkit, Splash, SplashEpubKit
+Nodes (6): ATS exemption as second most likely rejection reason, Demo server credentials supplied in App Store Connect, Three Komga deployment shapes table, App Store Review notes document, Single non-consumable IAP unlocks offline and privacy, App Store Connect review notes text
 
-### Community 169 - "App Module"
-Cohesion: 0.46
-Nodes (3): KomgaCookiePersistence, SecretsCookiePersistence, String
-
-### Community 170 - "Search Operator"
+### Community 196 - "swift/Packages/SplashKit (8)"
 Cohesion: 0.25
-Nodes (8): DateOp, after, before, isInTheLast, isNotInTheLast, isNotNull, isNull, Date
+Nodes (7): DateOp, after, before, isInTheLast, isNotInTheLast, isNotNull, isNull
 
-### Community 171 - "Hidden Download Rows"
-Cohesion: 0.25
-Nodes (6): KomgaLibraryId, KomgaSeriesId, HiddenContentFilter, BookDownload, KomgaLibraryId, KomgaSeriesId
+### Community 199 - "swift/Packages/SplashKit (8)"
+Cohesion: 0.32
+Nodes (6): Phase, hashing, importing, listingServer, scanning, Progress
 
-### Community 173 - "GRDBSettings Stores"
-Cohesion: 0.33
-Nodes (6): CustomStringConvertible, E, Error, String, UnknownEnumValue, .description
+### Community 200 - "swift/Packages/SplashKit (8)"
+Cohesion: 0.36
+Nodes (4): AppLogoView, .body, SplashLoadingView, .body
 
-### Community 174 - "Task Processor"
-Cohesion: 0.52
-Nodes (4): PlatformDownloadManager, OfflineTasksRepository, async, TaskHandler
+### Community 202 - "docs/port-map.md (7)"
+Cohesion: 0.29
+Nodes (5): Phase status table F0 to F16, StoreKit 2 entitlement, paywall and restore (F16), SyncManager push progress and pull metadata with 6h throttle, SPLASH_UNLOCK_PREMIUM debug bypass of purchase not lock, Premium entitlement gating offline reading and privacy
 
-### Community 175 - "Licenses View"
+### Community 204 - "swift/Branding/AppIcon-source.jpeg (7)"
+Cohesion: 0.48
+Nodes (7): AppIcon source image, Radiating comic burst background (blue, magenta, cyan rays), Pop-art comic-book visual style (halftone dots, bold outlines), Red stylized S letter with blue drop shadow, Diamond shield emblem (red border, yellow field), Superhero-style shield-with-letter emblem, Blue water splash with droplets
+
+### Community 208 - "swift/Packages/SplashKit (7)"
 Cohesion: 0.38
-Nodes (5): Entry, .id, LicensesView, .body, String
+Nodes (4): Entry, .id, LicensesView, .body
 
-### Community 177 - "PRIVACY FEATURE PROMPT"
-Cohesion: 0.40
-Nodes (6): Anti-pattern: an app-level PIN when the device has no passcode, Use .deviceOwnerAuthentication with a fresh LAContext per call, DeviceAuthenticating, NSFaceIDUsageDescription in both Debug and Release, Known limit: no device passcode → no feature, LocalDeviceAuthenticator
+### Community 209 - "swift/Splash/Resources (7)"
+Cohesion: 0.33
+Nodes (6): Splash AppIcon (1024px app icon image), Blue, magenta and cyan starburst background, Red S monogram with white and blue outline, Shield emblem (kite-shaped red and yellow badge), Shield shape resembles the Superman-style shield motif, Blue water splash across the S
 
-### Community 178 - "Komga HTTPClient"
+### Community 212 - "swift/Packages/SplashKit (6)"
 Cohesion: 0.47
-Nodes (3): Array, Bool, S
+Nodes (6): Splash app icon (AppLogo.png), Radiating comic burst lines in blue, magenta and cyan, Red and yellow halftone dot texture, Pop-art comic style (bold outlines, halftone, burst), Shield-and-S emblem (red S on yellow chevron shield with red border, superhero-style), Blue water splash beside the S (echoes the app name Splash)
 
-### Community 179 - "Komga HTTPClient"
-Cohesion: 0.33
-Nodes (6): HTTPMethod, delete, get, patch, post, put
+### Community 214 - "swift/Splash/Resources (6)"
+Cohesion: 0.47
+Nodes (5): LaunchLogo@2x.png (launch logo image), Pop-art comic book style, Red S shield emblem on yellow diamond, Blue, magenta and cyan starburst background, Blue water splash accent on the S
 
-### Community 180 - "Home Screen Filter"
-Cohesion: 0.33
-Nodes (3): KomgaSort, Decoder, Encoder
+### Community 215 - "tools/install-local.sh (6)"
+Cohesion: 0.40
+Nodes (5): DD, log(), install-local.sh script, SWIFT_DIR, UNLOCK_FLAG
 
-### Community 181 - "port map"
+### Community 216 - "fixtures/komga/generate_library.py (5)"
 Cohesion: 0.60
-Nodes (5): KomgaEvent, KomgaEventBroadcaster, F7 — SSE + live updates, RemoteSSESession, Live updates via SSE
+Nodes (3): cbz(), main(), page()
 
-### Community 182 - "generate library"
-Cohesion: 0.60
-Nodes (4): cbz(), main(), page(), Path
+### Community 218 - "swift/Packages/SplashKit (5)"
+Cohesion: 0.40
+Nodes (3): KomgaUserSort, ActivityRow, .body
 
-### Community 183 - "Server"
+### Community 220 - "swift/Packages/SplashKit (5)"
 Cohesion: 0.40
 Nodes (5): RootKeys, build, git, java, os
 
-### Community 184 - "Komga Authentication State"
-Cohesion: 0.50
-Nodes (4): Double, T, TimeoutError, withTimeout()
-
-### Community 185 - "Login View Model"
+### Community 222 - "swift/Packages/SplashKit (5)"
 Cohesion: 0.40
 Nodes (5): LoadState, error, loading, success, uninitialized
 
-### Community 187 - "Task Queue Tests"
-Cohesion: 0.40
-Nodes (5): State, CheckedContinuation, Never, Set, Void
-
-### Community 188 - "wire contract check"
-Cohesion: 0.70
-Nodes (4): collect(), main(), normalize(), spec_index()
-
-### Community 189 - "port map"
+### Community 226 - "misc (4)"
 Cohesion: 0.50
-Nodes (4): F8 — image engine, ThumbnailLoader, Unknown thumbnail id maps to nil, SplashImage
+Nodes (3): Deep link guard in AppRootView.open, Filter chokepoints across Home Library Search Series and Settings, Seven-step implementation sequencing
 
-### Community 190 - "PRIVACY FEATURE PROMPT"
-Cohesion: 0.50
-Nodes (4): SPLASH_UNLOCK_PREMIUM debug bypass, Premium* naming for the shared one-time purchase, PremiumProduct, Do not change the product id
-
-### Community 191 - "Server"
+### Community 227 - "swift/Packages/SplashKit (4)"
 Cohesion: 0.50
 Nodes (4): OSKeys, arch, name, version
 
-### Community 195 - "Login View Model"
+### Community 230 - "swift/Splash/Resources (4)"
+Cohesion: 0.50
+Nodes (3): Shield emblem with stylised red S, Pop-art starburst with paint splash, Resemblance to a superhero emblem
+
+### Community 231 - "swift/Splash/Resources (4)"
+Cohesion: 0.50
+Nodes (4): LaunchLogo@3x.png (launch logo asset), Comic-book pop-art style, Red S on yellow shield emblem, Superman-style shield silhouette
+
+### Community 232 - "misc (4)"
+Cohesion: 0.50
+Nodes (4): Apache License 2.0, Splash brand features, Splash trademark and brand policy, HeyMaia
+
+### Community 234 - "swift/Packages/SplashKit (3)"
 Cohesion: 0.67
-Nodes (3): Mode, apiKey, credentials
+Nodes (3): JavaKeys, vendor, version
+
+### Community 235 - "swift/Packages/SplashKit (3)"
+Cohesion: 0.67
+Nodes (3): DataState, authenticationRequired, loaded
 
 ## Ambiguous Edges - Review These
-- `CLAUDE.md project guide` → `Splash`  [AMBIGUOUS]
-  CLAUDE.md · relation: references
-- `PrivacyBlur` → `Known limit: thumbnail cache retains hidden covers`  [AMBIGUOUS]
-  PRIVACY_FEATURE_PROMPT.md · relation: conceptually_related_to
-- `PrivateCatalogViewModel` → `Anti-pattern: a "Private" tab or parallel screen`  [AMBIGUOUS]
-  PRIVACY_FEATURE_PROMPT.md · relation: conceptually_related_to
+- `Shield emblem with stylised red S` → `Resemblance to a superhero emblem`  [AMBIGUOUS]
+  swift/Splash/Resources/Assets.xcassets/LaunchLogo.imageset/LaunchLogo.png · relation: conceptually_related_to
+- `Blue water splash accent on the S` → `Brand mark shown when the app launches`  [AMBIGUOUS]
+  swift/Splash/Resources/Assets.xcassets/LaunchLogo.imageset/LaunchLogo@2x.png · relation: conceptually_related_to
+- `Red S on yellow shield emblem` → `Superman-style shield silhouette`  [AMBIGUOUS]
+  swift/Splash/Resources/Assets.xcassets/LaunchLogo.imageset/LaunchLogo@3x.png · relation: conceptually_related_to
 
 ## Knowledge Gaps
-- **613 isolated node(s):** `ReadiumStreamer`, `invalidURL`, `open`, `.errorDescription`, `.readium` (+608 more)
-  These have ≤1 connection - possible missing edges or undocumented components.
-- **43 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **779 isolated node(s):** `ReadiumStreamer`, `invalidURL`, `open`, `.errorDescription`, `.readium` (+774 more)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 1496 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **86 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **What is the exact relationship between `CLAUDE.md project guide` and `Splash`?**
-  _Edge tagged AMBIGUOUS (relation: references) - confidence is low._
-- **What is the exact relationship between `PrivacyBlur` and `Known limit: thumbnail cache retains hidden covers`?**
-  _Edge tagged AMBIGUOUS (relation: conceptually_related_to) - confidence is low._
-- **What is the exact relationship between `PrivateCatalogViewModel` and `Anti-pattern: a "Private" tab or parallel screen`?**
-  _Edge tagged AMBIGUOUS (relation: conceptually_related_to) - confidence is low._
-- **Why does `KomgaAPI` connect `Module Imports` to `Komga API Surface`, `Epub Reader Model`, `Reader Image Tests`, `Thumbnail Loading`, `App Module`, `Offline Book Models`, `Readium Epub Reader`, `Library Screen & Filtering`, `Reader View Model`, `Home Shelves & Filtering`, `Sync Manager Tests`, `Series Screen`, `Settings Screens`, `Login View Model Tests`, `App Entry Point`, `App Module`, `Komga Authentication State`, `Offline Sync Actions`, `Book & Oneshot Screens`, `Offline Series Records`, `App Module`, `View Model Factory`, `Book Actions`, `Offline Repositories`, `Collection Screens`, `GRDBRead Progress Repository`, `Home Screen Filter`, `Komga Authentication State`, `Search Screen`, `Test Imports`, `Main Navigator`, `Book Content Extractors`, `Task Queue Tests`, `App Root View`, `GRDBServer Repositories`, `Book Download Service`, `Sync Manager`, `Private Content Settings`, `Page Image Loader`?**
-  _High betweenness centrality (0.116) - this node is a cross-community bridge._
-- **Why does `KomgaBookId` connect `Sync Manager Tests` to `Komga API Surface`, `Offline Data Store`, `Offline Komga APIs`, `Reader Tests`, `Thumbnail Loading`, `Offline Series & Books`, `User & Activity Models`, `Offline Book Models`, `Book Wire Models`, `Server Events`, `Reader View Model`, `Remote Book API`, `Book Download`, `Search & Query Enums`, `Paged Reader`, `Offline Book DTOs`, `Offline Sync Actions`, `Thumbnail Loader Tests`, `Book Actions`, `Offline Repositories`, `Task Processor`, `GRDBRead Progress Repository`, `Offline Records`, `Remote Misc Apis`, `Settings State`, `URLSession Download Manager`, `Task Queue Tests`, `Offline Downloads`, `Main Navigator`, `Task Data`, `Offline Book Api`, `Task Queue Tests`, `Test Support`, `Book Download`, `Identifiers`, `Offline Repository Protocols`, `GRDBBook Repositories`, `Book Download Service`, `Sync Manager`, `GRDBBook Repositories`, `Page Image Loader`, `Offline Repository Tests`, `Support`, `Offline Task Emitter`?**
-  _High betweenness centrality (0.091) - this node is a cross-community bridge._
-- **Why does `Foundation` connect `Module Imports` to `Komga API Surface`, `Reader Image Pipeline`, `Offline Komga APIs`, `Reader Image Tests`, `Premium Entitlement & Paywall`, `Keychain & Secrets`, `Readium JSON`, `Multipart Form`, `Paged Requests`, `User & Activity Models`, `Settings Models`, `Download Path Builder`, `Offline Book Models`, `Book Wire Models`, `PRIVACY FEATURE PROMPT`, `Device Authentication`, `Offline Komga Api`, `Series Wire Models`, `Server Sent Event Parser`, `XXH3 File Hashing`, `Date & Duration Coding`, `App Entry Point`, `Search Conditions`, `Offline Sync Actions`, `Offline Series Records`, `Sorting`, `Book Actions`, `Offline Repositories`, `Offline Records`, `Home Screen Filter`, `Komga Authentication State`, `Library`, `Test Imports`, `Komga Cookie Store`, `Search Operator`, `Book Content Extractors`, `GRDBServer Repositories`, `Book Download Service`, `Premium Access Policy`, `Load State & Reloading`, `Page Image Loader`, `Server`?**
-  _High betweenness centrality (0.061) - this node is a cross-community bridge._
+- **Why does `KomgaAPI` connect `swift/Packages/SplashKit (134)` to `swift/Packages/SplashKit (99)`, `swift/Packages/SplashKit (77)`, `swift/Packages/SplashKit (15)`, `swift/Packages/SplashKit (74)`, `swift/Packages/SplashKit (73)`, `swift/Packages/SplashKit (15)`, `swift/Packages/SplashKit (66)`, `swift/Packages/SplashKit (67)`, `swift/Packages/SplashKit (63)`, `swift/Packages/SplashKit (63)`, `swift/Packages/SplashKit (57)`, `swift/Packages/SplashKit (55)`, `swift/Packages/SplashKit (53)`, `swift/Packages/SplashKit (14)`, `swift/Packages/SplashKit (13)`, `swift/Packages/SplashKit (44)`, `swift/Packages/SplashKit (43)`, `swift/Packages/SplashKit (13)`, `swift/Packages/SplashKit (41)`, `swift/Packages/SplashKit (37)`, `swift/Packages/SplashKit (37)`, `swift/Packages/SplashKit (35)`, `swift/Packages/SplashKit (34)`, `swift/Packages/SplashKit (33)`, `swift/Packages/SplashKit (33)`, `swift/Packages/SplashEpubKit (11)`, `swift/Packages/SplashKit (31)`, `swift/Packages/SplashKit (11)`, `swift/Packages/SplashKit (27)`, `swift/Packages/SplashKit (25)`, `swift/Packages/SplashKit (24)`, `swift/Packages/SplashKit (24)`, `swift/Packages/SplashKit (22)`, `swift/Packages/SplashKit (22)`, `swift/Packages/SplashKit (20)`, `swift/Packages/SplashKit (19)`, `swift/Packages/SplashKit (18)`, `swift/Packages/SplashKit (16)`?**
+  _High betweenness centrality (0.136) - this node is a cross-community bridge._
 - **What connects `ReadiumStreamer`, `invalidURL`, `open` to the rest of the system?**
-  _613 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _779 weakly-connected nodes found - possible documentation gaps or missing edges._
+- **Should `swift/Packages/SplashKit (134)` be split into smaller, more focused modules?**
+  _Cohesion score 0.03938951857255078 - nodes in this community are weakly interconnected._
+- **Why does `Foundation` connect `swift/Packages/SplashKit (134)` to `swift/Packages/SplashKit (99)`, `swift/Packages/SplashKit (89)`, `swift/Packages/SplashKit (86)`, `swift/Packages/SplashKit (15)`, `swift/Packages/SplashKit (66)`, `swift/Packages/SplashKit (65)`, `swift/Packages/SplashKit (14)`, `swift/Packages/SplashKit (63)`, `swift/Packages/SplashKit (62)`, `swift/Packages/SplashKit (14)`, `swift/Packages/SplashKit (14)`, `swift/Packages/SplashKit (14)`, `swift/Packages/SplashKit (57)`, `swift/Packages/SplashKit (55)`, `swift/Packages/SplashKit (53)`, `swift/Packages/SplashKit (13)`, `swift/Packages/SplashKit (44)`, `swift/Packages/SplashKit (43)`, `swift/Packages/SplashKit (43)`, `swift/Packages/SplashKit (40)`, `swift/Packages/SplashKit (39)`, `swift/Packages/SplashKit (12)`, `swift/Packages/SplashKit (37)`, `swift/Packages/SplashKit (12)`, `swift/Packages/SplashKit (12)`, `swift/Packages/SplashKit (34)`, `swift/Packages/SplashKit (33)`, `swift/Packages/SplashKit (33)`, `swift/Packages/SplashKit (32)`, `swift/Packages/SplashKit (31)`, `swift/Packages/SplashKit (9)`, `swift/Packages/SplashKit (27)`, `swift/Packages/SplashKit (8)`, `swift/Packages/SplashKit (24)`, `swift/Packages/SplashKit (24)`, `swift/Packages/SplashKit (23)`, `swift/Packages/SplashKit (21)`, `swift/Packages/SplashKit (17)`, `swift/Packages/SplashKit (16)`?**
+  _High betweenness centrality (0.090) - this node is a cross-community bridge._
+- **Should `swift/Packages/SplashKit (99)` be split into smaller, more focused modules?**
+  _Cohesion score 0.03793032364460936 - nodes in this community are weakly interconnected._
+
+### Low-confidence Hints
+_AMBIGUOUS edges — the extractor was unsure. Verify before acting on these._
+
+- **What is the exact relationship between `Shield emblem with stylised red S` and `Resemblance to a superhero emblem`?**
+  _Edge tagged AMBIGUOUS (relation: conceptually_related_to) - confidence is low._
+- **What is the exact relationship between `Blue water splash accent on the S` and `Brand mark shown when the app launches`?**
+  _Edge tagged AMBIGUOUS (relation: conceptually_related_to) - confidence is low._

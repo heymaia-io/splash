@@ -1,893 +1,1071 @@
 {
   "fixtures/komga/generate_library.py": {
     "mtime": 1789632491.5557122,
+    "seen": 1796199674.557333,
     "ast_hash": "0c22a0de0f4932969189ca977fe7b0dd",
     "semantic_hash": "0c22a0de0f4932969189ca977fe7b0dd"
   },
   "fixtures/komga/openapi.json": {
     "mtime": 1789670381.7416708,
+    "seen": 1796199674.557336,
     "ast_hash": "df429770f16f43c47006cb5a46778553",
     "semantic_hash": "df429770f16f43c47006cb5a46778553"
   },
   "fixtures/komga/setup.sh": {
     "mtime": 1789648292.0505407,
+    "seen": 1796199674.557338,
     "ast_hash": "b7e7009c6a8d75f64cf4a00df519bcbc",
     "semantic_hash": "b7e7009c6a8d75f64cf4a00df519bcbc"
   },
   "swift/Packages/SplashEpubKit/Package.swift": {
     "mtime": 1789670171.3484783,
+    "seen": 1796199674.55734,
     "ast_hash": "f03c61a6e45179cae8ae47fae68d3f48",
     "semantic_hash": "f03c61a6e45179cae8ae47fae68d3f48"
   },
   "swift/Packages/SplashEpubKit/Sources/SplashEpubKit/ReadiumEpubReader.swift": {
     "mtime": 1789670171.3492463,
+    "seen": 1796199674.5573409,
     "ast_hash": "c2c177e8059d1fb425e6bae30c2566d6",
     "semantic_hash": "c2c177e8059d1fb425e6bae30c2566d6"
   },
   "swift/Packages/SplashKit/Package.swift": {
     "mtime": 1789670171.3497624,
+    "seen": 1796199674.557343,
     "ast_hash": "6c86099472bf1d6c1401b2386870fa24",
     "semantic_hash": "6c86099472bf1d6c1401b2386870fa24"
   },
   "swift/Packages/SplashKit/Sources/KomgaAPI/Models/Book.swift": {
-    "mtime": 1789670171.372406,
-    "ast_hash": "36bf8c6ffa35cde717232a5411b716b8",
-    "semantic_hash": "36bf8c6ffa35cde717232a5411b716b8"
+    "mtime": 1796192844.521813,
+    "seen": 1796199674.557344,
+    "ast_hash": "20ce69074035c19b2d31dba81d8248a7",
+    "semantic_hash": "20ce69074035c19b2d31dba81d8248a7"
   },
   "swift/Packages/SplashKit/Sources/KomgaAPI/Models/Coding.swift": {
     "mtime": 1789633591.5179894,
+    "seen": 1796199674.557346,
     "ast_hash": "fae4942418d6eb05a05db8f8975a84d7",
     "semantic_hash": "fae4942418d6eb05a05db8f8975a84d7"
   },
   "swift/Packages/SplashKit/Sources/KomgaAPI/Models/Collections.swift": {
     "mtime": 1789633048.6744144,
+    "seen": 1796199674.557348,
     "ast_hash": "9e67fe1bcdee77f009b125873936efa2",
     "semantic_hash": "9e67fe1bcdee77f009b125873936efa2"
   },
   "swift/Packages/SplashKit/Sources/KomgaAPI/Models/Identifiers.swift": {
     "mtime": 1789632911.6477454,
+    "seen": 1796199674.5573492,
     "ast_hash": "09e8708652068c57f8cd64ebd29c7fd6",
     "semantic_hash": "09e8708652068c57f8cd64ebd29c7fd6"
   },
   "swift/Packages/SplashKit/Sources/KomgaAPI/Models/KomgaEvent.swift": {
     "mtime": 1789633168.566098,
+    "seen": 1796199674.5573509,
     "ast_hash": "ccb46b0dec7152b473a134b2e59e0e7a",
     "semantic_hash": "ccb46b0dec7152b473a134b2e59e0e7a"
   },
   "swift/Packages/SplashKit/Sources/KomgaAPI/Models/Library.swift": {
     "mtime": 1789633032.8961453,
+    "seen": 1796199674.5573518,
     "ast_hash": "fc474ceadf99275f6d45497adbe68958",
     "semantic_hash": "fc474ceadf99275f6d45497adbe68958"
   },
   "swift/Packages/SplashKit/Sources/KomgaAPI/Models/Page.swift": {
     "mtime": 1789632954.413001,
+    "seen": 1796199674.557354,
     "ast_hash": "81a9a913064b5b00649c2a098eeae4a2",
     "semantic_hash": "81a9a913064b5b00649c2a098eeae4a2"
   },
   "swift/Packages/SplashKit/Sources/KomgaAPI/Models/PatchValue.swift": {
     "mtime": 1789632935.928128,
+    "seen": 1796199674.557355,
     "ast_hash": "ccf59af7f0bf74abac608c984f43039a",
     "semantic_hash": "ccf59af7f0bf74abac608c984f43039a"
   },
   "swift/Packages/SplashKit/Sources/KomgaAPI/Models/Readium.swift": {
     "mtime": 1789633591.5178254,
+    "seen": 1796199674.557357,
     "ast_hash": "08049f125a032be7ca6fd1a5ca6feda8",
     "semantic_hash": "08049f125a032be7ca6fd1a5ca6feda8"
   },
   "swift/Packages/SplashKit/Sources/KomgaAPI/Models/Series.swift": {
     "mtime": 1789633014.3574128,
+    "seen": 1796199674.5573592,
     "ast_hash": "48c18b47824fc8d677aaee3c154c7572",
     "semantic_hash": "48c18b47824fc8d677aaee3c154c7572"
   },
   "swift/Packages/SplashKit/Sources/KomgaAPI/Models/Server.swift": {
     "mtime": 1789703473.7733076,
+    "seen": 1796199674.5573602,
     "ast_hash": "6cd5d36efdb459b0ac881f4918d4716e",
     "semantic_hash": "6cd5d36efdb459b0ac881f4918d4716e"
   },
   "swift/Packages/SplashKit/Sources/KomgaAPI/Models/Sort.swift": {
-    "mtime": 1789632965.9388022,
-    "ast_hash": "0bebfcc9b9ae81d4bca9f337e5b18aae",
-    "semantic_hash": "0bebfcc9b9ae81d4bca9f337e5b18aae"
+    "mtime": 1792463421.5637724,
+    "seen": 1796199674.5573618,
+    "ast_hash": "f1d870164136b495829429c105e2a0d4",
+    "semantic_hash": "f1d870164136b495829429c105e2a0d4"
   },
   "swift/Packages/SplashKit/Sources/KomgaAPI/Models/User.swift": {
     "mtime": 1789703473.813177,
+    "seen": 1796199674.557363,
     "ast_hash": "b7079f02e5b869e92a78596b1b7275d2",
     "semantic_hash": "b7079f02e5b869e92a78596b1b7275d2"
   },
   "swift/Packages/SplashKit/Sources/KomgaAPI/Protocols/KomgaApi.swift": {
     "mtime": 1789703473.813437,
+    "seen": 1796199674.557364,
     "ast_hash": "631f08a2a11a8e5a72f6bc30f20cb745",
     "semantic_hash": "631f08a2a11a8e5a72f6bc30f20cb745"
   },
   "swift/Packages/SplashKit/Sources/KomgaAPI/Protocols/Support.swift": {
-    "mtime": 1789688318.3246565,
-    "ast_hash": "f47ce3a6b43c2b60e14f5107101aa937",
-    "semantic_hash": "f47ce3a6b43c2b60e14f5107101aa937"
+    "mtime": 1789880422.0633147,
+    "seen": 1796199674.557365,
+    "ast_hash": "6729b5c5dd6821475bf198993fc8a42e",
+    "semantic_hash": "6729b5c5dd6821475bf198993fc8a42e"
   },
   "swift/Packages/SplashKit/Sources/KomgaAPI/Search/SearchCondition.swift": {
     "mtime": 1789633143.835727,
+    "seen": 1796199674.557367,
     "ast_hash": "ebac6c0596df4564e5c7eb4ed841305f",
     "semantic_hash": "ebac6c0596df4564e5c7eb4ed841305f"
   },
   "swift/Packages/SplashKit/Sources/KomgaAPI/Search/SearchOperator.swift": {
     "mtime": 1789633230.041444,
+    "seen": 1796199674.557368,
     "ast_hash": "daeaae3df18c6872e42a89a4d8b3fbfb",
     "semantic_hash": "daeaae3df18c6872e42a89a4d8b3fbfb"
   },
   "swift/Packages/SplashKit/Sources/KomgaRemote/Api/RemoteBookApi.swift": {
     "mtime": 1789670171.3776495,
+    "seen": 1796199674.5573702,
     "ast_hash": "a2d6b9477f70989a1bcbafd8a4238ccf",
     "semantic_hash": "a2d6b9477f70989a1bcbafd8a4238ccf"
   },
   "swift/Packages/SplashKit/Sources/KomgaRemote/Api/RemoteCollectionApis.swift": {
     "mtime": 1789670171.3769705,
+    "seen": 1796199674.5573719,
     "ast_hash": "5d90e2b0630b6d5e946b9892de3ca120",
     "semantic_hash": "5d90e2b0630b6d5e946b9892de3ca120"
   },
   "swift/Packages/SplashKit/Sources/KomgaRemote/Api/RemoteMiscApis.swift": {
     "mtime": 1789703473.813597,
+    "seen": 1796199674.557373,
     "ast_hash": "c4a24539be43bc9e361eaa6a01960c4e",
     "semantic_hash": "c4a24539be43bc9e361eaa6a01960c4e"
   },
   "swift/Packages/SplashKit/Sources/KomgaRemote/Api/RemoteSeriesApi.swift": {
     "mtime": 1789633493.73348,
+    "seen": 1796199674.557375,
     "ast_hash": "a0a4646a16e085fe82c2912e93700fb9",
     "semantic_hash": "a0a4646a16e085fe82c2912e93700fb9"
   },
   "swift/Packages/SplashKit/Sources/KomgaRemote/HTTP/KomgaCookieStore.swift": {
     "mtime": 1789670171.3760157,
+    "seen": 1796199674.557376,
     "ast_hash": "c34dbd36a3d3756092a967b9912421d8",
     "semantic_hash": "c34dbd36a3d3756092a967b9912421d8"
   },
   "swift/Packages/SplashKit/Sources/KomgaRemote/HTTP/KomgaHTTPClient.swift": {
     "mtime": 1789670171.3754778,
+    "seen": 1796199674.557377,
     "ast_hash": "b62e228cae12b217f0d72a8124a18d59",
     "semantic_hash": "b62e228cae12b217f0d72a8124a18d59"
   },
   "swift/Packages/SplashKit/Sources/KomgaRemote/HTTP/MultipartForm.swift": {
     "mtime": 1789670203.1998672,
+    "seen": 1796199674.557379,
     "ast_hash": "f0a36b7b16f3b120ec7bfea1e230bb7d",
     "semantic_hash": "f0a36b7b16f3b120ec7bfea1e230bb7d"
   },
   "swift/Packages/SplashKit/Sources/KomgaRemote/RemoteKomgaApi.swift": {
     "mtime": 1789652042.5234497,
+    "seen": 1796199674.5573802,
     "ast_hash": "2be6eea49d92ab4a3b15ba095d6ef540",
     "semantic_hash": "2be6eea49d92ab4a3b15ba095d6ef540"
   },
   "swift/Packages/SplashKit/Sources/KomgaRemote/SSE/RemoteSSESession.swift": {
     "mtime": 1789633571.1930447,
+    "seen": 1796199674.5573812,
     "ast_hash": "6d5da674684b7614fa9befe024269b17",
     "semantic_hash": "6d5da674684b7614fa9befe024269b17"
   },
   "swift/Packages/SplashKit/Sources/KomgaRemote/SSE/ServerSentEventParser.swift": {
     "mtime": 1789633564.196274,
+    "seen": 1796199674.5573828,
     "ast_hash": "1657c351e003fcc7ae1eed17c0877de8",
     "semantic_hash": "1657c351e003fcc7ae1eed17c0877de8"
   },
   "swift/Packages/SplashKit/Sources/SplashAppShared/AppModule.swift": {
-    "mtime": 1789706749.120746,
-    "ast_hash": "78d5e21caa8cca7bbce376272c73f61d",
-    "semantic_hash": "78d5e21caa8cca7bbce376272c73f61d"
+    "mtime": 1796197739.9715838,
+    "seen": 1796199674.557384,
+    "ast_hash": "e77513db15ea3b24f849586045e650b2",
+    "semantic_hash": "e77513db15ea3b24f849586045e650b2"
   },
   "swift/Packages/SplashKit/Sources/SplashCore/Auth/ApiKeyStore.swift": {
     "mtime": 1789633959.7489457,
+    "seen": 1796199674.557385,
     "ast_hash": "39673e87d8649f72ecb572ff5a0632d7",
     "semantic_hash": "39673e87d8649f72ecb572ff5a0632d7"
   },
   "swift/Packages/SplashKit/Sources/SplashCore/Auth/KeychainSecretsRepository.swift": {
     "mtime": 1789670171.4007952,
+    "seen": 1796199674.557387,
     "ast_hash": "333bf97080d6c52a7204293367b4d4d5",
     "semantic_hash": "333bf97080d6c52a7204293367b4d4d5"
   },
   "swift/Packages/SplashKit/Sources/SplashCore/Auth/KomgaAuthenticationState.swift": {
     "mtime": 1789633959.7521186,
+    "seen": 1796199674.557388,
     "ast_hash": "040e42f2abfbc4c237aa95dc421760f7",
     "semantic_hash": "040e42f2abfbc4c237aa95dc421760f7"
   },
   "swift/Packages/SplashKit/Sources/SplashCore/HomeFilters/HomeScreenFilter.swift": {
     "mtime": 1789634269.8933003,
+    "seen": 1796199674.557389,
     "ast_hash": "bca347805a5a8492c59c7b3528166b83",
     "semantic_hash": "bca347805a5a8492c59c7b3528166b83"
   },
   "swift/Packages/SplashKit/Sources/SplashCore/Image/ThumbnailLoader.swift": {
     "mtime": 1789688337.514099,
+    "seen": 1796199674.5573912,
     "ast_hash": "f5ae33faede3fe606e321871dd548403",
     "semantic_hash": "f5ae33faede3fe606e321871dd548403"
   },
   "swift/Packages/SplashKit/Sources/SplashCore/Image/ThumbnailRequest.swift": {
     "mtime": 1789634183.5839489,
+    "seen": 1796199674.557392,
     "ast_hash": "a53852608343c528ce26b2d80f5142e5",
     "semantic_hash": "a53852608343c528ce26b2d80f5142e5"
   },
   "swift/Packages/SplashKit/Sources/SplashCore/Settings/SettingsModels.swift": {
-    "mtime": 1789681077.581209,
-    "ast_hash": "ab0b5a6240617e24943da807d84c54f0",
-    "semantic_hash": "ab0b5a6240617e24943da807d84c54f0"
+    "mtime": 1795662011.887413,
+    "seen": 1796199674.557397,
+    "ast_hash": "370a940b882eb86577ab5e328cdd9e26",
+    "semantic_hash": "370a940b882eb86577ab5e328cdd9e26"
   },
   "swift/Packages/SplashKit/Sources/SplashCore/Settings/SettingsRepositories.swift": {
     "mtime": 1789633820.5402794,
+    "seen": 1796199674.557398,
     "ast_hash": "e1cbe8e8e17f1c8bb17443095cdd2380",
     "semantic_hash": "e1cbe8e8e17f1c8bb17443095cdd2380"
   },
   "swift/Packages/SplashKit/Sources/SplashCore/Settings/SettingsState.swift": {
     "mtime": 1789670171.4000537,
+    "seen": 1796199674.557399,
     "ast_hash": "69952b220a33fe3eaefb083a88504f3e",
     "semantic_hash": "69952b220a33fe3eaefb083a88504f3e"
   },
   "swift/Packages/SplashKit/Sources/SplashDB/Database/AppMigrations.swift": {
-    "mtime": 1789705900.2455595,
-    "ast_hash": "174f1f2348904195bdda280fac7c529b",
-    "semantic_hash": "174f1f2348904195bdda280fac7c529b"
+    "mtime": 1795662011.8875372,
+    "seen": 1796199674.5574,
+    "ast_hash": "4b1f9f59d99ad83eeef3de464dc0f1f8",
+    "semantic_hash": "4b1f9f59d99ad83eeef3de464dc0f1f8"
   },
   "swift/Packages/SplashKit/Sources/SplashDB/Database/OfflineMigrations.swift": {
     "mtime": 1789651371.809529,
+    "seen": 1796199674.5574021,
     "ast_hash": "949669f07643446efa2d182fbf30ced0",
     "semantic_hash": "949669f07643446efa2d182fbf30ced0"
   },
   "swift/Packages/SplashKit/Sources/SplashDB/Database/SplashDatabase.swift": {
     "mtime": 1789670171.3648348,
+    "seen": 1796199674.5574028,
     "ast_hash": "167563fc6d092da61a3417bbcfbfc0b4",
     "semantic_hash": "167563fc6d092da61a3417bbcfbfc0b4"
   },
   "swift/Packages/SplashKit/Sources/SplashDB/Offline/Dto/GRDBBookDtoRepository.swift": {
     "mtime": 1789670171.366805,
+    "seen": 1796199674.5574038,
     "ast_hash": "5fb89086d7561a3df889b68a32489ea1",
     "semantic_hash": "5fb89086d7561a3df889b68a32489ea1"
   },
   "swift/Packages/SplashKit/Sources/SplashDB/Offline/Dto/GRDBSeriesDtoRepository.swift": {
     "mtime": 1789670171.3678465,
+    "seen": 1796199674.557405,
     "ast_hash": "44e7ea4a67b11691804707b19b72b55e",
     "semantic_hash": "44e7ea4a67b11691804707b19b72b55e"
   },
   "swift/Packages/SplashKit/Sources/SplashDB/Offline/Dto/SearchHelpers.swift": {
     "mtime": 1789651371.809705,
+    "seen": 1796199674.557407,
     "ast_hash": "fd333414330fe3f2f3d0df29fd018f16",
     "semantic_hash": "fd333414330fe3f2f3d0df29fd018f16"
   },
   "swift/Packages/SplashKit/Sources/SplashDB/Offline/Dto/SearchSQL.swift": {
     "mtime": 1789651371.809683,
+    "seen": 1796199674.557408,
     "ast_hash": "729504da14d81496d4ac6e0a54b2d822",
     "semantic_hash": "729504da14d81496d4ac6e0a54b2d822"
   },
   "swift/Packages/SplashKit/Sources/SplashDB/Offline/OfflineDomainAdapters.swift": {
     "mtime": 1789670171.366195,
+    "seen": 1796199674.557409,
     "ast_hash": "46d358504562f1dcea9d539b691a647d",
     "semantic_hash": "46d358504562f1dcea9d539b691a647d"
   },
   "swift/Packages/SplashKit/Sources/SplashDB/Offline/OfflineRecords.swift": {
     "mtime": 1789651371.809568,
+    "seen": 1796199674.557411,
     "ast_hash": "5e04004caa48c0e1398f878267e1f354",
     "semantic_hash": "5e04004caa48c0e1398f878267e1f354"
   },
   "swift/Packages/SplashKit/Sources/SplashDB/Offline/OfflineSettings.swift": {
     "mtime": 1789670171.365567,
+    "seen": 1796199674.5574121,
     "ast_hash": "10741acc0ccd7aed39e3b8ac811828bd",
     "semantic_hash": "10741acc0ccd7aed39e3b8ac811828bd"
   },
   "swift/Packages/SplashKit/Sources/SplashDB/Offline/OfflineTaskQueue.swift": {
     "mtime": 1789651371.80961,
+    "seen": 1796199674.557413,
     "ast_hash": "55fef620afdd6e9dfcb48cefa95854e7",
     "semantic_hash": "55fef620afdd6e9dfcb48cefa95854e7"
   },
   "swift/Packages/SplashKit/Sources/SplashDB/Offline/Repositories/GRDBBookRepositories.swift": {
     "mtime": 1789670171.3697422,
+    "seen": 1796199674.5574138,
     "ast_hash": "376e53efc6b82685590230e55882ebb2",
     "semantic_hash": "376e53efc6b82685590230e55882ebb2"
   },
   "swift/Packages/SplashKit/Sources/SplashDB/Offline/Repositories/GRDBOfflineDataStore.swift": {
     "mtime": 1789670171.3702304,
+    "seen": 1796199674.557416,
     "ast_hash": "2a2d294602e2b71eed8a4d15480c3a48",
     "semantic_hash": "2a2d294602e2b71eed8a4d15480c3a48"
   },
   "swift/Packages/SplashKit/Sources/SplashDB/Offline/Repositories/GRDBReadProgressRepository.swift": {
     "mtime": 1789670171.3699915,
+    "seen": 1796199674.557417,
     "ast_hash": "a14c372bb2c61e9f723b40e8d95e6f8e",
     "semantic_hash": "a14c372bb2c61e9f723b40e8d95e6f8e"
   },
   "swift/Packages/SplashKit/Sources/SplashDB/Offline/Repositories/GRDBSeriesRepositories.swift": {
     "mtime": 1789670171.369044,
+    "seen": 1796199674.557419,
     "ast_hash": "476f5ab7e33747ddd154313078e87041",
     "semantic_hash": "476f5ab7e33747ddd154313078e87041"
   },
   "swift/Packages/SplashKit/Sources/SplashDB/Offline/Repositories/GRDBServerRepositories.swift": {
     "mtime": 1789670171.3684409,
+    "seen": 1796199674.55742,
     "ast_hash": "21d281619503a0ad57ac63826dcca21f",
     "semantic_hash": "21d281619503a0ad57ac63826dcca21f"
   },
   "swift/Packages/SplashKit/Sources/SplashDB/Settings/GRDBSettingsStores.swift": {
-    "mtime": 1789705900.2453632,
-    "ast_hash": "3834c0e4bbcadc1a1cf2a28262966981",
-    "semantic_hash": "3834c0e4bbcadc1a1cf2a28262966981"
+    "mtime": 1795662011.888013,
+    "seen": 1796199674.5574222,
+    "ast_hash": "53155fc4534d0f60675b33ffc523fbc1",
+    "semantic_hash": "53155fc4534d0f60675b33ffc523fbc1"
   },
   "swift/Packages/SplashKit/Sources/SplashImage/PageImageLoader.swift": {
     "mtime": 1789649120.9199154,
+    "seen": 1796199674.557423,
     "ast_hash": "8b4a8e6f83ef99f12b9027be6f1f06d1",
     "semantic_hash": "8b4a8e6f83ef99f12b9027be6f1f06d1"
   },
   "swift/Packages/SplashKit/Sources/SplashImage/PageRenderer.swift": {
     "mtime": 1789652607.263337,
+    "seen": 1796199674.5574248,
     "ast_hash": "70e6059a8bbd5bb1be36e57210e6f6a6",
     "semantic_hash": "70e6059a8bbd5bb1be36e57210e6f6a6"
   },
   "swift/Packages/SplashKit/Sources/SplashImage/ReaderImage.swift": {
     "mtime": 1789649917.1452105,
+    "seen": 1796199674.557426,
     "ast_hash": "20241228bb75b15f30809d5e7fa239fa",
     "semantic_hash": "20241228bb75b15f30809d5e7fa239fa"
   },
   "swift/Packages/SplashKit/Sources/SplashImage/ReaderImageDecoder.swift": {
     "mtime": 1789670171.3625383,
+    "seen": 1796199674.557428,
     "ast_hash": "e17920ae9b07e02b2e6d33b980a037a9",
     "semantic_hash": "e17920ae9b07e02b2e6d33b980a037a9"
   },
   "swift/Packages/SplashKit/Sources/SplashOffline/Actions/BookActions.swift": {
     "mtime": 1789651371.809003,
+    "seen": 1796199674.557429,
     "ast_hash": "c500f49a17dde2cc3477d2addb841963",
     "semantic_hash": "c500f49a17dde2cc3477d2addb841963"
   },
   "swift/Packages/SplashKit/Sources/SplashOffline/Actions/DeletionOutcome.swift": {
     "mtime": 1789651371.809048,
+    "seen": 1796199674.557431,
     "ast_hash": "f75f79ca18e5443bdb1d55a893b8a380",
     "semantic_hash": "f75f79ca18e5443bdb1d55a893b8a380"
   },
   "swift/Packages/SplashKit/Sources/SplashOffline/Actions/LibraryServerUserActions.swift": {
     "mtime": 1789651371.809023,
+    "seen": 1796199674.5574322,
     "ast_hash": "6f15e4935fe75ef3614e5e5d425658a3",
     "semantic_hash": "6f15e4935fe75ef3614e5e5d425658a3"
   },
   "swift/Packages/SplashKit/Sources/SplashOffline/Actions/ReadProgressActions.swift": {
     "mtime": 1789651371.809303,
+    "seen": 1796199674.5574331,
     "ast_hash": "0d5c616f6de95155de6d9bc4626030f4",
     "semantic_hash": "0d5c616f6de95155de6d9bc4626030f4"
   },
   "swift/Packages/SplashKit/Sources/SplashOffline/Actions/SeriesActions.swift": {
     "mtime": 1789651371.80928,
+    "seen": 1796199674.5574348,
     "ast_hash": "b8317b9a575fb1086c76fadd6555c9d3",
     "semantic_hash": "b8317b9a575fb1086c76fadd6555c9d3"
   },
   "swift/Packages/SplashKit/Sources/SplashOffline/Actions/SyncReadProgressAction.swift": {
     "mtime": 1789651371.809252,
+    "seen": 1796199674.557436,
     "ast_hash": "4d07fc0db693dfa05e082d2759a13107",
     "semantic_hash": "4d07fc0db693dfa05e082d2759a13107"
   },
   "swift/Packages/SplashKit/Sources/SplashOffline/Api/OfflineBookApi.swift": {
     "mtime": 1789670171.3846123,
+    "seen": 1796199674.557444,
     "ast_hash": "f7e738f734dcb4f7d5be02ece012db22",
     "semantic_hash": "f7e738f734dcb4f7d5be02ece012db22"
   },
   "swift/Packages/SplashKit/Sources/SplashOffline/Api/OfflineBookStates.swift": {
     "mtime": 1789651371.809373,
+    "seen": 1796199674.557446,
     "ast_hash": "a74995bd93bbe8d00770953749513ee1",
     "semantic_hash": "a74995bd93bbe8d00770953749513ee1"
   },
   "swift/Packages/SplashKit/Sources/SplashOffline/Api/OfflineKomgaApi.swift": {
     "mtime": 1789703473.813748,
+    "seen": 1796199674.557448,
     "ast_hash": "c8721e91c71f0b9d0c06bcafa76fd4b2",
     "semantic_hash": "c8721e91c71f0b9d0c06bcafa76fd4b2"
   },
   "swift/Packages/SplashKit/Sources/SplashOffline/Api/OfflineLibraryUserApis.swift": {
     "mtime": 1789651371.80942,
+    "seen": 1796199674.5574489,
     "ast_hash": "afeed7e277a3bde9ba63221654331c16",
     "semantic_hash": "afeed7e277a3bde9ba63221654331c16"
   },
   "swift/Packages/SplashKit/Sources/SplashOffline/Api/OfflineSeriesApi.swift": {
     "mtime": 1789651371.809352,
+    "seen": 1796199674.55745,
     "ast_hash": "64b30acbd94678f56e56e352677f6d4d",
     "semantic_hash": "64b30acbd94678f56e56e352677f6d4d"
   },
   "swift/Packages/SplashKit/Sources/SplashOffline/Download/BookDownload.swift": {
     "mtime": 1789651371.808795,
+    "seen": 1796199674.557452,
     "ast_hash": "d6b7c6220ddf90e6d73738192ed8e538",
     "semantic_hash": "d6b7c6220ddf90e6d73738192ed8e538"
   },
   "swift/Packages/SplashKit/Sources/SplashOffline/Download/BookDownloadService.swift": {
-    "mtime": 1789651371.808856,
-    "ast_hash": "e1b59be97b99f46ff958a159c0c981c8",
-    "semantic_hash": "e1b59be97b99f46ff958a159c0c981c8"
+    "mtime": 1796197139.2163966,
+    "seen": 1796199674.5574532,
+    "ast_hash": "22d6fdef0961d3df065ae5ddb0c9017c",
+    "semantic_hash": "22d6fdef0961d3df065ae5ddb0c9017c"
   },
   "swift/Packages/SplashKit/Sources/SplashOffline/Download/DownloadPathBuilder.swift": {
     "mtime": 1789651371.808836,
+    "seen": 1796199674.557455,
     "ast_hash": "e1ed44a16eaa61fc6cafa1a9067378ef",
     "semantic_hash": "e1ed44a16eaa61fc6cafa1a9067378ef"
   },
   "swift/Packages/SplashKit/Sources/SplashOffline/Download/FileHasher.swift": {
     "mtime": 1789651371.808816,
+    "seen": 1796199674.5574558,
     "ast_hash": "fed159d2d176357106c5ca270fe124dc",
     "semantic_hash": "fed159d2d176357106c5ca270fe124dc"
   },
   "swift/Packages/SplashKit/Sources/SplashOffline/Download/OfflineDownloads.swift": {
-    "mtime": 1789651371.808879,
-    "ast_hash": "ab200de02525f7aac92f4490b12bb852",
-    "semantic_hash": "ab200de02525f7aac92f4490b12bb852"
+    "mtime": 1796192872.2096937,
+    "seen": 1796199674.557458,
+    "ast_hash": "22185c206e9a136eff6993952426dd33",
+    "semantic_hash": "22185c206e9a136eff6993952426dd33"
   },
   "swift/Packages/SplashKit/Sources/SplashOffline/Download/URLSessionDownloadManager.swift": {
-    "mtime": 1789670171.3822322,
-    "ast_hash": "7eb487b3d707f439c9bdcda208f1114d",
-    "semantic_hash": "7eb487b3d707f439c9bdcda208f1114d"
+    "mtime": 1796199073.7985291,
+    "seen": 1796199674.5574589,
+    "ast_hash": "96cf1d24fbf7edf7dd9b02f36a409433",
+    "semantic_hash": "96cf1d24fbf7edf7dd9b02f36a409433"
   },
   "swift/Packages/SplashKit/Sources/SplashOffline/MediaContainer/BookContentExtractors.swift": {
-    "mtime": 1789651938.5843196,
-    "ast_hash": "6c131b6111073ca0b3f77faa7f8f3de9",
-    "semantic_hash": "6c131b6111073ca0b3f77faa7f8f3de9"
+    "mtime": 1796197600.4361029,
+    "seen": 1796199674.557466,
+    "ast_hash": "7289a111cdb91e2fc9132d539e44d1e3",
+    "semantic_hash": "7289a111cdb91e2fc9132d539e44d1e3"
   },
   "swift/Packages/SplashKit/Sources/SplashOffline/MediaContainer/PdfPageExtractor.swift": {
     "mtime": 1789651371.808731,
+    "seen": 1796199674.557467,
     "ast_hash": "5a7193a79f1c076c48e960790872099b",
     "semantic_hash": "5a7193a79f1c076c48e960790872099b"
   },
   "swift/Packages/SplashKit/Sources/SplashOffline/Model/OfflineBookModels.swift": {
     "mtime": 1789651371.808963,
+    "seen": 1796199674.557469,
     "ast_hash": "27460801298ec8262dc048ce69e8f199",
     "semantic_hash": "27460801298ec8262dc048ce69e8f199"
   },
   "swift/Packages/SplashKit/Sources/SplashOffline/Model/OfflineReadProgress.swift": {
     "mtime": 1789651371.808943,
+    "seen": 1796199674.5574698,
     "ast_hash": "45c81377634d828e73f73212ec148363",
     "semantic_hash": "45c81377634d828e73f73212ec148363"
   },
   "swift/Packages/SplashKit/Sources/SplashOffline/Model/OfflineSeriesModels.swift": {
     "mtime": 1789651371.808983,
+    "seen": 1796199674.557471,
     "ast_hash": "3e337d7af4740aa0a59a635125989e83",
     "semantic_hash": "3e337d7af4740aa0a59a635125989e83"
   },
   "swift/Packages/SplashKit/Sources/SplashOffline/Model/OfflineServerModels.swift": {
     "mtime": 1789651371.808922,
+    "seen": 1796199674.557473,
     "ast_hash": "b9fb572cd98183d5c1e9c2927bd7c3e1",
     "semantic_hash": "b9fb572cd98183d5c1e9c2927bd7c3e1"
   },
   "swift/Packages/SplashKit/Sources/SplashOffline/OfflineModule.swift": {
-    "mtime": 1789670171.3781052,
-    "ast_hash": "f03fe30e8a7f8ee7af86a3461801ec85",
-    "semantic_hash": "f03fe30e8a7f8ee7af86a3461801ec85"
+    "mtime": 1796199073.7989848,
+    "seen": 1796199674.5574741,
+    "ast_hash": "507a3ea23d349fdb7b3585a244dae5e2",
+    "semantic_hash": "507a3ea23d349fdb7b3585a244dae5e2"
   },
   "swift/Packages/SplashKit/Sources/SplashOffline/Repository/OfflineDataStore.swift": {
     "mtime": 1789651371.808588,
+    "seen": 1796199674.557476,
     "ast_hash": "59a0d8395b231b758c2784581cb22874",
     "semantic_hash": "59a0d8395b231b758c2784581cb22874"
   },
   "swift/Packages/SplashKit/Sources/SplashOffline/Repository/OfflineDtoRepositories.swift": {
     "mtime": 1789670171.37863,
+    "seen": 1796199674.5574772,
     "ast_hash": "de4de3b9173cff21d88fd139318c0170",
     "semantic_hash": "de4de3b9173cff21d88fd139318c0170"
   },
   "swift/Packages/SplashKit/Sources/SplashOffline/Repository/OfflineRepositoryProtocols.swift": {
     "mtime": 1789651371.808567,
+    "seen": 1796199674.557478,
     "ast_hash": "33c8e69c66d22502e4e7663f125d3355",
     "semantic_hash": "33c8e69c66d22502e4e7663f125d3355"
   },
   "swift/Packages/SplashKit/Sources/SplashOffline/Repository/OfflineSettingsRepository.swift": {
     "mtime": 1789670171.3792093,
+    "seen": 1796199674.5574799,
     "ast_hash": "fc674090a3ea5de3e6d034dea3420c74",
     "semantic_hash": "fc674090a3ea5de3e6d034dea3420c74"
   },
   "swift/Packages/SplashKit/Sources/SplashOffline/Support/AsyncBroadcaster.swift": {
     "mtime": 1789651371.808773,
+    "seen": 1796199674.557481,
     "ast_hash": "66aadae8256798c06085a49be92daaa0",
     "semantic_hash": "66aadae8256798c06085a49be92daaa0"
   },
   "swift/Packages/SplashKit/Sources/SplashOffline/Support/OfflineEvents.swift": {
     "mtime": 1789651371.808753,
+    "seen": 1796199674.557483,
     "ast_hash": "a5c4c5292bbd4690a924fd280c64a489",
     "semantic_hash": "a5c4c5292bbd4690a924fd280c64a489"
   },
   "swift/Packages/SplashKit/Sources/SplashOffline/Sync/OfflineImportSource.swift": {
     "mtime": 1789651371.809463,
+    "seen": 1796199674.5574841,
     "ast_hash": "8ed9527e08ac721b4ae21c779ca7965f",
     "semantic_hash": "8ed9527e08ac721b4ae21c779ca7965f"
   },
   "swift/Packages/SplashKit/Sources/SplashOffline/Sync/SyncManager.swift": {
     "mtime": 1789651371.809443,
+    "seen": 1796199674.557486,
     "ast_hash": "e10f09477b50307d46e83259c5dc9168",
     "semantic_hash": "e10f09477b50307d46e83259c5dc9168"
   },
   "swift/Packages/SplashKit/Sources/SplashOffline/Tasks/OfflineTaskEmitter.swift": {
-    "mtime": 1789651371.80864,
-    "ast_hash": "7d3ff97934c4e9c987453cf594521164",
-    "semantic_hash": "7d3ff97934c4e9c987453cf594521164"
+    "mtime": 1796192852.7116408,
+    "seen": 1796199674.557487,
+    "ast_hash": "26af6dcd7de5e6190ed25c8338209349",
+    "semantic_hash": "26af6dcd7de5e6190ed25c8338209349"
   },
   "swift/Packages/SplashKit/Sources/SplashOffline/Tasks/TaskData.swift": {
-    "mtime": 1789651371.808686,
-    "ast_hash": "9b4cbb68935dd5b0d97e3e233214f495",
-    "semantic_hash": "9b4cbb68935dd5b0d97e3e233214f495"
+    "mtime": 1796192848.5509114,
+    "seen": 1796199674.557489,
+    "ast_hash": "8b39f1804b57bbc9f2d8f0899b184420",
+    "semantic_hash": "8b39f1804b57bbc9f2d8f0899b184420"
   },
   "swift/Packages/SplashKit/Sources/SplashOffline/Tasks/TaskProcessor.swift": {
-    "mtime": 1789651371.808661,
-    "ast_hash": "b7f556a114175c7690525ab2632d24ad",
-    "semantic_hash": "b7f556a114175c7690525ab2632d24ad"
+    "mtime": 1796192859.8209274,
+    "seen": 1796199674.5574899,
+    "ast_hash": "2cbc61d4c45b92a22e0294eec3e2734f",
+    "semantic_hash": "2cbc61d4c45b92a22e0294eec3e2734f"
   },
   "swift/Packages/SplashKit/Sources/SplashUI/Common/AppRootView.swift": {
-    "mtime": 1789707057.8187125,
-    "ast_hash": "c77d50c50cbc07a84ccb21eb90550195",
-    "semantic_hash": "c77d50c50cbc07a84ccb21eb90550195"
+    "mtime": 1796197739.9712932,
+    "seen": 1796199674.557494,
+    "ast_hash": "4b749e889f89f3ad89316a4bab82c34c",
+    "semantic_hash": "4b749e889f89f3ad89316a4bab82c34c"
   },
   "swift/Packages/SplashKit/Sources/SplashUI/Common/Cards.swift": {
-    "mtime": 1789706966.580243,
-    "ast_hash": "b635d9532faa0a6bf241a2958dd8e415",
-    "semantic_hash": "b635d9532faa0a6bf241a2958dd8e415"
+    "mtime": 1796194385.3541493,
+    "seen": 1796199674.557495,
+    "ast_hash": "192e1a25ae73364d0a7363553695d6cb",
+    "semantic_hash": "192e1a25ae73364d0a7363553695d6cb"
   },
   "swift/Packages/SplashKit/Sources/SplashUI/Common/Dependencies.swift": {
-    "mtime": 1789706640.5692847,
-    "ast_hash": "e0e931d841865b5524af923bbdf87915",
-    "semantic_hash": "e0e931d841865b5524af923bbdf87915"
+    "mtime": 1796197617.979138,
+    "seen": 1796199674.557496,
+    "ast_hash": "88c3fdb980bf0b706b8957ef6889898a",
+    "semantic_hash": "88c3fdb980bf0b706b8957ef6889898a"
   },
   "swift/Packages/SplashKit/Sources/SplashUI/Common/LoadState.swift": {
-    "mtime": 1789706515.829886,
-    "ast_hash": "4e4be03ec2cd859a53d5124f411c5f7c",
-    "semantic_hash": "4e4be03ec2cd859a53d5124f411c5f7c"
+    "mtime": 1789880422.0665114,
+    "seen": 1796199674.557499,
+    "ast_hash": "1e561215af9baed8d51f4600395c3c2e",
+    "semantic_hash": "1e561215af9baed8d51f4600395c3c2e"
   },
   "swift/Packages/SplashKit/Sources/SplashUI/Common/OfflineFallbackView.swift": {
     "mtime": 1789688388.482733,
+    "seen": 1796199674.5575,
     "ast_hash": "0ce0d0e9b616653fa461a3394b891411",
     "semantic_hash": "0ce0d0e9b616653fa461a3394b891411"
   },
   "swift/Packages/SplashKit/Sources/SplashUI/Common/ThumbnailView.swift": {
     "mtime": 1789670171.396384,
+    "seen": 1796199674.557508,
     "ast_hash": "00d3ed456bc10ed3d4789cdff71f6c55",
     "semantic_hash": "00d3ed456bc10ed3d4789cdff71f6c55"
   },
   "swift/Packages/SplashKit/Sources/SplashUI/Login/LoginView.swift": {
-    "mtime": 1789679974.8788314,
-    "ast_hash": "ea0df5f6714ce7c39aaadd9a7de3dd3b",
-    "semantic_hash": "ea0df5f6714ce7c39aaadd9a7de3dd3b"
+    "mtime": 1789880422.0668237,
+    "seen": 1796199674.55751,
+    "ast_hash": "edd034f33b586aefac77daa7d0dfd132",
+    "semantic_hash": "edd034f33b586aefac77daa7d0dfd132"
   },
   "swift/Packages/SplashKit/Sources/SplashUI/Login/LoginViewModel.swift": {
-    "mtime": 1789679974.8790557,
-    "ast_hash": "ba12da110facea741e0c854e4ca79e33",
-    "semantic_hash": "ba12da110facea741e0c854e4ca79e33"
+    "mtime": 1796192911.3819125,
+    "seen": 1796199674.5575109,
+    "ast_hash": "c170c37085156b6c98d1984872523b12",
+    "semantic_hash": "c170c37085156b6c98d1984872523b12"
   },
   "swift/Packages/SplashKit/Sources/SplashUI/Navigation/MainNavigator.swift": {
-    "mtime": 1789701007.2885382,
-    "ast_hash": "ca80dc8fd7cd81fd5f8b2bd9523e2cfa",
-    "semantic_hash": "ca80dc8fd7cd81fd5f8b2bd9523e2cfa"
+    "mtime": 1796194133.2559206,
+    "seen": 1796199674.557512,
+    "ast_hash": "dce508d982e91994cd33f197ff8ec0f4",
+    "semantic_hash": "dce508d982e91994cd33f197ff8ec0f4"
   },
   "swift/Packages/SplashKit/Sources/SplashUI/Navigation/MainScreenViewModel.swift": {
-    "mtime": 1789680109.740885,
-    "ast_hash": "cf18fa4b2c444100951076bb25645bbf",
-    "semantic_hash": "cf18fa4b2c444100951076bb25645bbf"
+    "mtime": 1796194133.2574158,
+    "seen": 1796199674.557513,
+    "ast_hash": "9a087829817503519244b5ea9cd12cc8",
+    "semantic_hash": "9a087829817503519244b5ea9cd12cc8"
   },
   "swift/Packages/SplashKit/Sources/SplashUI/Navigation/MainShellView.swift": {
-    "mtime": 1789706825.7907982,
-    "ast_hash": "1fc3304fc639d3e4b27dbd5f548c0581",
-    "semantic_hash": "1fc3304fc639d3e4b27dbd5f548c0581"
+    "mtime": 1796194162.848679,
+    "seen": 1796199674.557515,
+    "ast_hash": "e868a746afa6bcfbcff83d71568608ea",
+    "semantic_hash": "e868a746afa6bcfbcff83d71568608ea"
   },
   "swift/Packages/SplashKit/Sources/SplashUI/Navigation/WindowSizeClass.swift": {
     "mtime": 1789634106.8063629,
+    "seen": 1796199674.557516,
     "ast_hash": "40ae9182ed0c6449406102bf590bffb5",
     "semantic_hash": "40ae9182ed0c6449406102bf590bffb5"
   },
   "swift/Packages/SplashKit/Sources/SplashUI/Offline/DownloadViews.swift": {
-    "mtime": 1789706773.0286467,
-    "ast_hash": "2e10708da3823dba39523a143248a3a2",
-    "semantic_hash": "2e10708da3823dba39523a143248a3a2"
+    "mtime": 1796194139.7951927,
+    "seen": 1796199674.5575192,
+    "ast_hash": "642fbbf10fb09249f19a404a88b84fa5",
+    "semantic_hash": "642fbbf10fb09249f19a404a88b84fa5"
   },
   "swift/Packages/SplashKit/Sources/SplashUI/Offline/OfflineController.swift": {
-    "mtime": 1789707210.7889984,
-    "ast_hash": "a7081203cdee9df220e4c295403cd296",
-    "semantic_hash": "a7081203cdee9df220e4c295403cd296"
+    "mtime": 1796194385.3538327,
+    "seen": 1796199674.5575218,
+    "ast_hash": "dad80374599191af5fb571879291c2b7",
+    "semantic_hash": "dad80374599191af5fb571879291c2b7"
   },
   "swift/Packages/SplashKit/Sources/SplashUI/Purchase/PaywallView.swift": {
-    "mtime": 1789706061.9521399,
-    "ast_hash": "9f1c10bccbae4f6ab76244322a72bbbd",
-    "semantic_hash": "9f1c10bccbae4f6ab76244322a72bbbd"
+    "mtime": 1789883319.1085002,
+    "seen": 1796199674.557536,
+    "ast_hash": "ba38423e9e4a8e124628ccc995939862",
+    "semantic_hash": "ba38423e9e4a8e124628ccc995939862"
   },
   "swift/Packages/SplashKit/Sources/SplashUI/Reader/ContinuousReaderModel.swift": {
     "mtime": 1789670171.3890195,
+    "seen": 1796199674.5575411,
     "ast_hash": "288678be27b9d4c2a57644e26f21bf54",
     "semantic_hash": "288678be27b9d4c2a57644e26f21bf54"
   },
   "swift/Packages/SplashKit/Sources/SplashUI/Reader/Epub/EpubReaderModel.swift": {
     "mtime": 1789670214.2749798,
+    "seen": 1796199674.5575428,
     "ast_hash": "10a23b20fa3a983ec2c07e285abc7c07",
     "semantic_hash": "10a23b20fa3a983ec2c07e285abc7c07"
   },
   "swift/Packages/SplashKit/Sources/SplashUI/Reader/PagedReaderModel.swift": {
-    "mtime": 1789670171.3882875,
-    "ast_hash": "2e4134cbe46d66ffccaf728a92f83b0c",
-    "semantic_hash": "2e4134cbe46d66ffccaf728a92f83b0c"
+    "mtime": 1789880422.0720012,
+    "seen": 1796199674.557544,
+    "ast_hash": "4d6e861d76f365a57809d1bb9fe501e7",
+    "semantic_hash": "4d6e861d76f365a57809d1bb9fe501e7"
   },
   "swift/Packages/SplashKit/Sources/SplashUI/Reader/ReaderSettingsSheet.swift": {
     "mtime": 1789670171.3886964,
+    "seen": 1796199674.557546,
     "ast_hash": "14fde17f6901b084533644ded5c2472a",
     "semantic_hash": "14fde17f6901b084533644ded5c2472a"
   },
   "swift/Packages/SplashKit/Sources/SplashUI/Reader/ReaderUIKitViews.swift": {
-    "mtime": 1789670171.3878622,
-    "ast_hash": "20bb5acecff5015de19ca7d5db71e96c",
-    "semantic_hash": "20bb5acecff5015de19ca7d5db71e96c"
+    "mtime": 1789880422.0723176,
+    "seen": 1796199674.557547,
+    "ast_hash": "f3c31a3e8b85bffc6b0f3525d592b009",
+    "semantic_hash": "f3c31a3e8b85bffc6b0f3525d592b009"
   },
   "swift/Packages/SplashKit/Sources/SplashUI/Reader/ReaderView.swift": {
-    "mtime": 1789670171.3866951,
-    "ast_hash": "f46afb641db7fccf20c5fd864c4c1710",
-    "semantic_hash": "f46afb641db7fccf20c5fd864c4c1710"
+    "mtime": 1789880422.0726354,
+    "seen": 1796199674.557548,
+    "ast_hash": "95465b230f7235d19ba9348055abfa12",
+    "semantic_hash": "95465b230f7235d19ba9348055abfa12"
   },
   "swift/Packages/SplashKit/Sources/SplashUI/Reader/ReaderViewModel.swift": {
-    "mtime": 1789670171.3870554,
-    "ast_hash": "c3d8979c9a6092b591e819d548432922",
-    "semantic_hash": "c3d8979c9a6092b591e819d548432922"
+    "mtime": 1791322371.4334404,
+    "seen": 1796199674.557549,
+    "ast_hash": "263343ff066a0f43246e03b0f74bce8b",
+    "semantic_hash": "263343ff066a0f43246e03b0f74bce8b"
   },
   "swift/Packages/SplashKit/Sources/SplashUI/Reader/SpreadLayout.swift": {
     "mtime": 1789670171.3861043,
+    "seen": 1796199674.5575511,
     "ast_hash": "a194f4a3df238913555e868ef9689fda",
     "semantic_hash": "a194f4a3df238913555e868ef9689fda"
   },
   "swift/Packages/SplashKit/Sources/SplashUI/Screens/BookScreen.swift": {
-    "mtime": 1789706948.0542097,
-    "ast_hash": "9d2db648cc95fedbed64ce40abebdcfa",
-    "semantic_hash": "9d2db648cc95fedbed64ce40abebdcfa"
+    "mtime": 1792819486.114522,
+    "seen": 1796199674.557557,
+    "ast_hash": "6ca84b8a60b6a8b6e9f1d24b6476abc3",
+    "semantic_hash": "6ca84b8a60b6a8b6e9f1d24b6476abc3"
   },
   "swift/Packages/SplashKit/Sources/SplashUI/Screens/CollectionScreens.swift": {
-    "mtime": 1789706640.5690844,
-    "ast_hash": "89103ad8518c1413cc9008fd49c8a775",
-    "semantic_hash": "89103ad8518c1413cc9008fd49c8a775"
+    "mtime": 1791251539.8744256,
+    "seen": 1796199674.557558,
+    "ast_hash": "498b01c4dce8601d693fa6f89c0763ff",
+    "semantic_hash": "498b01c4dce8601d693fa6f89c0763ff"
   },
   "swift/Packages/SplashKit/Sources/SplashUI/Screens/DestinationView.swift": {
-    "mtime": 1789703411.7442305,
-    "ast_hash": "4faef95ac8cbffce9d38189a50f55f87",
-    "semantic_hash": "4faef95ac8cbffce9d38189a50f55f87"
+    "mtime": 1796194133.2563856,
+    "seen": 1796199674.557559,
+    "ast_hash": "a4c156e175cff98f28d27f864d2ef87c",
+    "semantic_hash": "a4c156e175cff98f28d27f864d2ef87c"
   },
   "swift/Packages/SplashKit/Sources/SplashUI/Screens/HomeScreen.swift": {
-    "mtime": 1789706506.6316485,
-    "ast_hash": "d2072135969f2a76982a07693df68a7c",
-    "semantic_hash": "d2072135969f2a76982a07693df68a7c"
+    "mtime": 1789880422.075294,
+    "seen": 1796199674.5575612,
+    "ast_hash": "86096fdab8aaa9a8afbcbdb9b9614b74",
+    "semantic_hash": "86096fdab8aaa9a8afbcbdb9b9614b74"
   },
   "swift/Packages/SplashKit/Sources/SplashUI/Screens/LibraryScreen.swift": {
-    "mtime": 1789706923.6473544,
-    "ast_hash": "5bf6e807cbc00f05dcfd2253ea9ff79b",
-    "semantic_hash": "5bf6e807cbc00f05dcfd2253ea9ff79b"
+    "mtime": 1796194385.3543203,
+    "seen": 1796199674.5575628,
+    "ast_hash": "13706f441f52ab511fe5be7fee9817be",
+    "semantic_hash": "13706f441f52ab511fe5be7fee9817be"
   },
   "swift/Packages/SplashKit/Sources/SplashUI/Screens/SearchScreen.swift": {
-    "mtime": 1789706578.7510657,
+    "mtime": 1789880422.0761397,
+    "seen": 1796199674.557564,
     "ast_hash": "144d3595cd41fe27e412b559fb0a1f27",
     "semantic_hash": "144d3595cd41fe27e412b559fb0a1f27"
   },
   "swift/Packages/SplashKit/Sources/SplashUI/Screens/SeriesScreen.swift": {
-    "mtime": 1789706923.6469965,
-    "ast_hash": "821c27424fb21600ac8ab4940762b82d",
-    "semantic_hash": "821c27424fb21600ac8ab4940762b82d"
+    "mtime": 1796192957.722026,
+    "seen": 1796199674.557565,
+    "ast_hash": "53082530333d88d5863ff92c28119606",
+    "semantic_hash": "53082530333d88d5863ff92c28119606"
   },
   "swift/Packages/SplashKit/Sources/SplashUI/Settings/LicensesView.swift": {
     "mtime": 1789652934.1068308,
+    "seen": 1796199674.557567,
     "ast_hash": "2e9c5a410932e79a4f7c48507cb43614",
     "semantic_hash": "2e9c5a410932e79a4f7c48507cb43614"
   },
   "swift/Packages/SplashKit/Sources/SplashUI/Settings/SettingsView.swift": {
-    "mtime": 1789707288.3301945,
-    "ast_hash": "21f2241c00f9a34a3508c7f267d0da37",
-    "semantic_hash": "21f2241c00f9a34a3508c7f267d0da37"
+    "mtime": 1796197732.1782765,
+    "seen": 1796199674.557568,
+    "ast_hash": "d1a4267ed48ef61597f20ee1418b51af",
+    "semantic_hash": "d1a4267ed48ef61597f20ee1418b51af"
   },
   "swift/Packages/SplashKit/Tests/KomgaAPITests/EncodingTests.swift": {
     "mtime": 1789633282.4551826,
+    "seen": 1796199674.557569,
     "ast_hash": "2e89a9065886311c10d52741dfde7f7f",
     "semantic_hash": "2e89a9065886311c10d52741dfde7f7f"
   },
   "swift/Packages/SplashKit/Tests/KomgaAPITests/FixtureLoader.swift": {
     "mtime": 1789633282.448845,
+    "seen": 1796199674.5575721,
     "ast_hash": "af50613db783c9a4a2488fd2f8b95a56",
     "semantic_hash": "af50613db783c9a4a2488fd2f8b95a56"
   },
   "swift/Packages/SplashKit/Tests/KomgaAPITests/Fixtures/auth_activity_page.json": {
     "mtime": 1789633243.1670003,
+    "seen": 1796199674.557573,
     "ast_hash": "fe9927815e8d5ebed4911ca01025d7e9",
     "semantic_hash": "fe9927815e8d5ebed4911ca01025d7e9"
   },
   "swift/Packages/SplashKit/Tests/KomgaAPITests/Fixtures/book.json": {
     "mtime": 1789633241.992706,
+    "seen": 1796199674.5575738,
     "ast_hash": "6531c168fa3604b61cab2b9ff6389482",
     "semantic_hash": "6531c168fa3604b61cab2b9ff6389482"
   },
   "swift/Packages/SplashKit/Tests/KomgaAPITests/Fixtures/book_pages.json": {
     "mtime": 1789633242.1242268,
+    "seen": 1796199674.557575,
     "ast_hash": "182bf7551fe3e68d7eabf513c2244a70",
     "semantic_hash": "182bf7551fe3e68d7eabf513c2244a70"
   },
   "swift/Packages/SplashKit/Tests/KomgaAPITests/Fixtures/book_thumbnails.json": {
     "mtime": 1789633243.2667441,
+    "seen": 1796199674.557577,
     "ast_hash": "1460c980a948a9c74da809a9cd586ed7",
     "semantic_hash": "1460c980a948a9c74da809a9cd586ed7"
   },
   "swift/Packages/SplashKit/Tests/KomgaAPITests/Fixtures/books_page.json": {
     "mtime": 1789633242.435926,
+    "seen": 1796199674.557578,
     "ast_hash": "8912c001347559f99e067567b0164a86",
     "semantic_hash": "8912c001347559f99e067567b0164a86"
   },
   "swift/Packages/SplashKit/Tests/KomgaAPITests/Fixtures/collections_page.json": {
     "mtime": 1789633242.8635046,
+    "seen": 1796199674.557579,
     "ast_hash": "32e7844c1876759e0a90882910125c92",
     "semantic_hash": "32e7844c1876759e0a90882910125c92"
   },
   "swift/Packages/SplashKit/Tests/KomgaAPITests/Fixtures/libraries.json": {
     "mtime": 1789633242.637186,
+    "seen": 1796199674.55758,
     "ast_hash": "ab1c4277532c8d2dd10c1e5f7d95997b",
     "semantic_hash": "ab1c4277532c8d2dd10c1e5f7d95997b"
   },
   "swift/Packages/SplashKit/Tests/KomgaAPITests/Fixtures/readlists_page.json": {
     "mtime": 1789633242.9588232,
+    "seen": 1796199674.5575821,
     "ast_hash": "fa8fc9e32ac622db819dc3a7f62996b0",
     "semantic_hash": "fa8fc9e32ac622db819dc3a7f62996b0"
   },
   "swift/Packages/SplashKit/Tests/KomgaAPITests/Fixtures/series.json": {
     "mtime": 1789633242.2327695,
+    "seen": 1796199674.557583,
     "ast_hash": "16ec8993a15f675a3401c8f6399ab327",
     "semantic_hash": "16ec8993a15f675a3401c8f6399ab327"
   },
   "swift/Packages/SplashKit/Tests/KomgaAPITests/Fixtures/series_page.json": {
     "mtime": 1789633242.3340418,
+    "seen": 1796199674.5575838,
     "ast_hash": "54c4e4f6e9c320ee092c02ae0a13aa6b",
     "semantic_hash": "54c4e4f6e9c320ee092c02ae0a13aa6b"
   },
   "swift/Packages/SplashKit/Tests/KomgaAPITests/Fixtures/series_unpaged.json": {
     "mtime": 1789633249.3081605,
+    "seen": 1796199674.557586,
     "ast_hash": "54c4e4f6e9c320ee092c02ae0a13aa6b",
     "semantic_hash": "54c4e4f6e9c320ee092c02ae0a13aa6b"
   },
   "swift/Packages/SplashKit/Tests/KomgaAPITests/Fixtures/settings.json": {
     "mtime": 1789633243.0582983,
+    "seen": 1796199674.557587,
     "ast_hash": "302174fc51b39c6a44bd7983582213c6",
     "semantic_hash": "302174fc51b39c6a44bd7983582213c6"
   },
   "swift/Packages/SplashKit/Tests/KomgaAPITests/Fixtures/user_me.json": {
     "mtime": 1789633242.7650058,
+    "seen": 1796199674.5575879,
     "ast_hash": "f4202223d9ca96073b2a8e8dc9a08e81",
     "semantic_hash": "f4202223d9ca96073b2a8e8dc9a08e81"
   },
   "swift/Packages/SplashKit/Tests/KomgaAPITests/ModelDecodingTests.swift": {
-    "mtime": 1789703473.8222218,
-    "ast_hash": "d7e43b7a3f45e0587b95a4d9161e79d3",
-    "semantic_hash": "d7e43b7a3f45e0587b95a4d9161e79d3"
+    "mtime": 1796193088.2134976,
+    "seen": 1796199674.55759,
+    "ast_hash": "1ff29c07c3be001b4e69674a1c666e79",
+    "semantic_hash": "1ff29c07c3be001b4e69674a1c666e79"
   },
   "swift/Packages/SplashKit/Tests/KomgaRemoteTests/FixtureServerIntegrationTests.swift": {
     "mtime": 1789648433.902215,
+    "seen": 1796199674.557591,
     "ast_hash": "36232c75e1a1127470d5c7641e48320c",
     "semantic_hash": "36232c75e1a1127470d5c7641e48320c"
   },
   "swift/Packages/SplashKit/Tests/KomgaRemoteTests/UnitTests.swift": {
     "mtime": 1789633640.7735682,
+    "seen": 1796199674.5575922,
     "ast_hash": "5e5c265e2f9efabad779bc65d3ad1fae",
     "semantic_hash": "5e5c265e2f9efabad779bc65d3ad1fae"
   },
   "swift/Packages/SplashKit/Tests/SplashCoreTests/AuthTests.swift": {
     "mtime": 1789670171.3510158,
+    "seen": 1796199674.557594,
     "ast_hash": "9b107eaee7866e0208b0b1c12aba11bb",
     "semantic_hash": "9b107eaee7866e0208b0b1c12aba11bb"
   },
   "swift/Packages/SplashKit/Tests/SplashCoreTests/SettingsStateTests.swift": {
     "mtime": 1789703457.387668,
+    "seen": 1796199674.557597,
     "ast_hash": "308bb0d4d199bb3f4394356a83196383",
     "semantic_hash": "308bb0d4d199bb3f4394356a83196383"
   },
   "swift/Packages/SplashKit/Tests/SplashCoreTests/ThumbnailLoaderTests.swift": {
     "mtime": 1789670171.3503025,
+    "seen": 1796199674.5575979,
     "ast_hash": "e23423c227aa9613a4cddc23462aaa6c",
     "semantic_hash": "e23423c227aa9613a4cddc23462aaa6c"
   },
   "swift/Packages/SplashKit/Tests/SplashDBTests/MigrationTests.swift": {
-    "mtime": 1789705923.6863916,
-    "ast_hash": "24203d1b55a3f77fbaea7d8a5a29bd65",
-    "semantic_hash": "24203d1b55a3f77fbaea7d8a5a29bd65"
+    "mtime": 1795662011.8897736,
+    "seen": 1796199674.557599,
+    "ast_hash": "4f9e5456e3e3fb080b719fc3edff2848",
+    "semantic_hash": "4f9e5456e3e3fb080b719fc3edff2848"
   },
   "swift/Packages/SplashKit/Tests/SplashDBTests/OfflineRecordTests.swift": {
     "mtime": 1789670171.3519933,
+    "seen": 1796199674.557601,
     "ast_hash": "fd72cfb59085246a880e4f1f21af28c4",
     "semantic_hash": "fd72cfb59085246a880e4f1f21af28c4"
   },
   "swift/Packages/SplashKit/Tests/SplashDBTests/OfflineRepositoryTests.swift": {
     "mtime": 1789670171.3533292,
+    "seen": 1796199674.5576022,
     "ast_hash": "6630030ff9677555acfd69f71c870d89",
     "semantic_hash": "6630030ff9677555acfd69f71c870d89"
   },
   "swift/Packages/SplashKit/Tests/SplashDBTests/OfflineTaskQueueTests.swift": {
     "mtime": 1789670171.351432,
+    "seen": 1796199674.5576031,
     "ast_hash": "5bfc7871628bd452582c03a69366dffe",
     "semantic_hash": "5bfc7871628bd452582c03a69366dffe"
   },
   "swift/Packages/SplashKit/Tests/SplashDBTests/SettingsStoreTests.swift": {
-    "mtime": 1789670171.3522959,
-    "ast_hash": "81fdef21c06b2d89d65fce35ffceadea",
-    "semantic_hash": "81fdef21c06b2d89d65fce35ffceadea"
+    "mtime": 1795662011.88988,
+    "seen": 1796199674.557608,
+    "ast_hash": "567d8d310995642f17608ab1d3161a82",
+    "semantic_hash": "567d8d310995642f17608ab1d3161a82"
   },
   "swift/Packages/SplashKit/Tests/SplashDBTests/TestSupport.swift": {
     "mtime": 1789670171.3516157,
+    "seen": 1796199674.5576088,
     "ast_hash": "d94c9b60f68543a91ccaf8a90ec41e0b",
     "semantic_hash": "d94c9b60f68543a91ccaf8a90ec41e0b"
   },
   "swift/Packages/SplashKit/Tests/SplashImageTests/ReaderImageTests.swift": {
     "mtime": 1789670171.3600168,
+    "seen": 1796199674.55761,
     "ast_hash": "9ea9405166d741f2b26cb86caaec5005",
     "semantic_hash": "9ea9405166d741f2b26cb86caaec5005"
   },
   "swift/Packages/SplashKit/Tests/SplashOfflineTests/DownloadSupportTests.swift": {
-    "mtime": 1789670171.3543072,
-    "ast_hash": "0fa5d08c5b79bcd45198ffb3a51085d1",
-    "semantic_hash": "0fa5d08c5b79bcd45198ffb3a51085d1"
+    "mtime": 1796192967.337369,
+    "seen": 1796199674.557612,
+    "ast_hash": "29b7715735b2396c4cf12b2c3a1afdbe",
+    "semantic_hash": "29b7715735b2396c4cf12b2c3a1afdbe"
   },
   "swift/Packages/SplashKit/Tests/SplashOfflineTests/FixtureServerOfflineTests.swift": {
     "mtime": 1789670171.353921,
+    "seen": 1796199674.5576131,
     "ast_hash": "8ca5263fb7a80e44df72957fdb0236e3",
     "semantic_hash": "8ca5263fb7a80e44df72957fdb0236e3"
   },
   "swift/Packages/SplashKit/Tests/SplashOfflineTests/OfflineKomgaApiTests.swift": {
     "mtime": 1789670171.3562894,
+    "seen": 1796199674.557617,
     "ast_hash": "62a29bb81310a74677b77ed5bbc0e4e5",
     "semantic_hash": "62a29bb81310a74677b77ed5bbc0e4e5"
   },
   "swift/Packages/SplashKit/Tests/SplashOfflineTests/SyncManagerTests.swift": {
     "mtime": 1789670171.356986,
+    "seen": 1796199674.557618,
     "ast_hash": "67f381dcd07dea6ac78a3e2f766018df",
     "semantic_hash": "67f381dcd07dea6ac78a3e2f766018df"
   },
   "swift/Packages/SplashKit/Tests/SplashOfflineTests/TaskQueueTests.swift": {
-    "mtime": 1789670171.355417,
-    "ast_hash": "be53cf4f5282301580c349a60f86c394",
-    "semantic_hash": "be53cf4f5282301580c349a60f86c394"
+    "mtime": 1796192964.4339771,
+    "seen": 1796199674.55762,
+    "ast_hash": "a4b9bc47fc294a4da6ea3cc4853914a1",
+    "semantic_hash": "a4b9bc47fc294a4da6ea3cc4853914a1"
   },
   "swift/Packages/SplashKit/Tests/SplashOfflineTests/TestSupport.swift": {
     "mtime": 1789670171.354938,
+    "seen": 1796199674.557621,
     "ast_hash": "34e050c64565ac795ab9d7b034dafe42",
     "semantic_hash": "34e050c64565ac795ab9d7b034dafe42"
   },
   "swift/Packages/SplashKit/Tests/SplashUITests/EntitlementTests.swift": {
-    "mtime": 1789706095.2176077,
+    "mtime": 1789880422.0788696,
+    "seen": 1796199674.5576289,
     "ast_hash": "6f684b3a3683714f9369aefc8af88c9d",
     "semantic_hash": "6f684b3a3683714f9369aefc8af88c9d"
   },
   "swift/Packages/SplashKit/Tests/SplashUITests/LoginViewModelTests.swift": {
-    "mtime": 1789680068.3247702,
-    "ast_hash": "138b99ab3e234d35e3341d88bd0a2b9c",
-    "semantic_hash": "138b99ab3e234d35e3341d88bd0a2b9c"
+    "mtime": 1796192997.2701187,
+    "seen": 1796199674.557634,
+    "ast_hash": "637025694512af71ebb13dd4b3c46d35",
+    "semantic_hash": "637025694512af71ebb13dd4b3c46d35"
   },
   "swift/Packages/SplashKit/Tests/SplashUITests/MainNavigationTests.swift": {
-    "mtime": 1789703411.7468965,
-    "ast_hash": "5ee42046c13edf7ed3cfdffa2c0c6c8d",
-    "semantic_hash": "5ee42046c13edf7ed3cfdffa2c0c6c8d"
+    "mtime": 1789880422.0794623,
+    "seen": 1796199674.557635,
+    "ast_hash": "a2003267cc6a61547d9c871622cebd99",
+    "semantic_hash": "a2003267cc6a61547d9c871622cebd99"
   },
   "swift/Packages/SplashKit/Tests/SplashUITests/PaginationBarTests.swift": {
-    "mtime": 1789703523.7850246,
-    "ast_hash": "167f091805c4a102dd5c31d08345d6ab",
-    "semantic_hash": "167f091805c4a102dd5c31d08345d6ab"
+    "mtime": 1791259832.827504,
+    "seen": 1796199674.5576372,
+    "ast_hash": "99b2ae7b5d83133d64d8e0d932743778",
+    "semantic_hash": "99b2ae7b5d83133d64d8e0d932743778"
   },
   "swift/Packages/SplashKit/Tests/SplashUITests/ReaderTests.swift": {
-    "mtime": 1789670171.3607745,
-    "ast_hash": "8e2153ef4ed7cd5f8e45f5b886d6020f",
-    "semantic_hash": "8e2153ef4ed7cd5f8e45f5b886d6020f"
+    "mtime": 1789880422.0798008,
+    "seen": 1796199674.557641,
+    "ast_hash": "caeeec3d436caab0c16295f649354fa4",
+    "semantic_hash": "caeeec3d436caab0c16295f649354fa4"
   },
   "swift/Splash/App/SplashApp.swift": {
-    "mtime": 1789706061.9014747,
-    "ast_hash": "fa84a0385f47edfaf34cd03965761e91",
-    "semantic_hash": "fa84a0385f47edfaf34cd03965761e91"
+    "mtime": 1789880422.0811388,
+    "seen": 1796199674.557648,
+    "ast_hash": "7ddda3e8cdace9b2d481e9f7aeb12955",
+    "semantic_hash": "7ddda3e8cdace9b2d481e9f7aeb12955"
   },
   "swift/Splash/Resources/Assets.xcassets/AccentColor.colorset/Contents.json": {
     "mtime": 1789633332.0097673,
+    "seen": 1796199674.557649,
     "ast_hash": "a751c16c7ee756dcdc4c9f297fc852d3",
     "semantic_hash": "a751c16c7ee756dcdc4c9f297fc852d3"
   },
   "swift/Splash/Resources/Assets.xcassets/AppIcon.appiconset/Contents.json": {
-    "mtime": 1789633332.0065868,
-    "ast_hash": "7aab24daf03c74b2c445a70f049a7aac",
-    "semantic_hash": "7aab24daf03c74b2c445a70f049a7aac"
+    "mtime": 1789880422.0839913,
+    "seen": 1796199674.557651,
+    "ast_hash": "e28df568a51951a743e60c4e551b9797",
+    "semantic_hash": "e28df568a51951a743e60c4e551b9797"
   },
   "swift/Splash/Resources/Assets.xcassets/Contents.json": {
     "mtime": 1789633332.0032601,
+    "seen": 1796199674.557652,
     "ast_hash": "6f266f38436c1b8465f1c0b241ffd07e",
     "semantic_hash": "6f266f38436c1b8465f1c0b241ffd07e"
   },
   "tools/wire_contract_check.py": {
     "mtime": 1789670432.7254503,
+    "seen": 1796199674.5576599,
     "ast_hash": "0477648841f581d6f9bb32269cb315c2",
     "semantic_hash": "0477648841f581d6f9bb32269cb315c2"
   },
   "CLAUDE.md": {
-    "mtime": 1789670189.525576,
-    "ast_hash": "cf1ecca7fe0b173bbe823a8fb17c1480",
-    "semantic_hash": "cf1ecca7fe0b173bbe823a8fb17c1480"
+    "mtime": 1796199416.1971073,
+    "seen": 1796199674.5576608,
+    "ast_hash": "67518f3aedcf14415254d0008c6d1266",
+    "semantic_hash": "67518f3aedcf14415254d0008c6d1266"
   },
   "PRIVACY_FEATURE_PROMPT.md": {
-    "mtime": 1789704100.8158183,
-    "ast_hash": "b42d14717909df5e05d3a809e5a2cc64",
-    "semantic_hash": "b42d14717909df5e05d3a809e5a2cc64"
+    "mtime": 1789883046.789329,
+    "seen": 1796199674.557662,
+    "ast_hash": "7c36a9ad30e296f3782adc1b9a2f157d",
+    "semantic_hash": "7c36a9ad30e296f3782adc1b9a2f157d"
   },
   "README.md": {
-    "mtime": 1789677551.3192945,
-    "ast_hash": "02eb2145f9b067b2092850fde1b62aac",
-    "semantic_hash": "02eb2145f9b067b2092850fde1b62aac"
+    "mtime": 1796199416.197416,
+    "seen": 1796199674.557663,
+    "ast_hash": "c9322bf5cfccd64d04ec1b7c71e7a92c",
+    "semantic_hash": "c9322bf5cfccd64d04ec1b7c71e7a92c"
   },
   "TRADEMARKS.md": {
     "mtime": 1789677542.9655352,
@@ -895,9 +1073,10 @@
     "semantic_hash": "3f759e7819e1c8c4476449ca4e477dd3"
   },
   "docs/port-map.md": {
-    "mtime": 1789670432.7246,
-    "ast_hash": "4970faa88c1176a0b4373cd470e8b5a2",
-    "semantic_hash": "4970faa88c1176a0b4373cd470e8b5a2"
+    "mtime": 1796197821.911807,
+    "seen": 1796199674.557666,
+    "ast_hash": "ee25a58948b2b8844da1e899a2c1721a",
+    "semantic_hash": "ee25a58948b2b8844da1e899a2c1721a"
   },
   "docs/wire-format.md": {
     "mtime": 1789670432.7250955,
@@ -911,92 +1090,434 @@
   },
   "fixtures/komga/docker-compose.yml": {
     "mtime": 1789670405.8271973,
+    "seen": 1796199674.557327,
     "ast_hash": "89d83ff52a626903ffb6105ccba6fb74",
     "semantic_hash": "89d83ff52a626903ffb6105ccba6fb74"
   },
   "swift/Packages/SplashKit/Sources/SplashCore/Privacy/HiddenContent.swift": {
-    "mtime": 1789705860.5420136,
+    "mtime": 1789880422.0637572,
+    "seen": 1796199674.5573928,
     "ast_hash": "ce2b876f73171493ddd2fc8317044bab",
     "semantic_hash": "ce2b876f73171493ddd2fc8317044bab"
   },
   "swift/Packages/SplashKit/Sources/SplashCore/Privacy/HiddenContentFilter.swift": {
-    "mtime": 1789706428.453444,
+    "mtime": 1789880422.0638924,
+    "seen": 1796199674.557395,
     "ast_hash": "a8b8b41a3ddf9d7f145ae5a8cb0e990a",
     "semantic_hash": "a8b8b41a3ddf9d7f145ae5a8cb0e990a"
   },
   "swift/Packages/SplashKit/Sources/SplashUI/Privacy/DeviceAuthenticating.swift": {
-    "mtime": 1789706121.128522,
+    "mtime": 1789880422.069562,
+    "seen": 1796199674.557524,
     "ast_hash": "df4dd5f47b116efd8380be64f5021757",
     "semantic_hash": "df4dd5f47b116efd8380be64f5021757"
   },
   "swift/Packages/SplashKit/Sources/SplashUI/Privacy/HiddenDownloads.swift": {
-    "mtime": 1789707210.7981768,
+    "mtime": 1789880422.0697665,
+    "seen": 1796199674.557525,
     "ast_hash": "190578dc1c5a089270ee90e0423372a6",
     "semantic_hash": "190578dc1c5a089270ee90e0423372a6"
   },
   "swift/Packages/SplashKit/Sources/SplashUI/Privacy/HideMenuButton.swift": {
-    "mtime": 1789706910.6683896,
-    "ast_hash": "28b175f7e3353a951f49495af68aa149",
-    "semantic_hash": "28b175f7e3353a951f49495af68aa149"
+    "mtime": 1789880422.0699456,
+    "seen": 1796199674.557526,
+    "ast_hash": "d856556bff7027a54ee26e15a1fbde6b",
+    "semantic_hash": "d856556bff7027a54ee26e15a1fbde6b"
   },
   "swift/Packages/SplashKit/Sources/SplashUI/Privacy/PrivacyBanner.swift": {
-    "mtime": 1789706856.3664699,
+    "mtime": 1789880422.070131,
+    "seen": 1796199674.557528,
     "ast_hash": "f9a48c2119e8f9c1feb6d1b13c87d8db",
     "semantic_hash": "f9a48c2119e8f9c1feb6d1b13c87d8db"
   },
   "swift/Packages/SplashKit/Sources/SplashUI/Privacy/PrivacyBlur.swift": {
-    "mtime": 1789706856.3691857,
+    "mtime": 1789880422.070359,
+    "seen": 1796199674.557529,
     "ast_hash": "52df87e714fb095d1a63ef6f8aa6107f",
     "semantic_hash": "52df87e714fb095d1a63ef6f8aa6107f"
   },
   "swift/Packages/SplashKit/Sources/SplashUI/Privacy/PrivacyController.swift": {
-    "mtime": 1789706368.9362442,
-    "ast_hash": "8546b5c13ba6b53e08905b444ec4fdeb",
-    "semantic_hash": "8546b5c13ba6b53e08905b444ec4fdeb"
+    "mtime": 1789883253.940329,
+    "seen": 1796199674.5575302,
+    "ast_hash": "772f35dfd27115155ed5ac6b213a9136",
+    "semantic_hash": "772f35dfd27115155ed5ac6b213a9136"
   },
   "swift/Packages/SplashKit/Sources/SplashUI/Privacy/PrivacyHelpView.swift": {
-    "mtime": 1789707035.0580082,
+    "mtime": 1789880422.0706394,
+    "seen": 1796199674.5575318,
     "ast_hash": "4345e336607640fe3f490c1e2b1403c3",
     "semantic_hash": "4345e336607640fe3f490c1e2b1403c3"
   },
   "swift/Packages/SplashKit/Sources/SplashUI/Privacy/PrivacyRevealGesture.swift": {
-    "mtime": 1789706888.1714354,
+    "mtime": 1789880422.0707536,
+    "seen": 1796199674.557533,
     "ast_hash": "098c4c9ba96a33e6cfe6fbad52834f08",
     "semantic_hash": "098c4c9ba96a33e6cfe6fbad52834f08"
   },
   "swift/Packages/SplashKit/Sources/SplashUI/Privacy/PrivacySettingsView.swift": {
-    "mtime": 1789707011.4087515,
+    "mtime": 1789880422.0708668,
+    "seen": 1796199674.557534,
     "ast_hash": "861ef961dcb7a8eeb3ec6f59279e7c19",
     "semantic_hash": "861ef961dcb7a8eeb3ec6f59279e7c19"
   },
   "swift/Packages/SplashKit/Sources/SplashUI/Purchase/PremiumAccessPolicy.swift": {
-    "mtime": 1789706036.3119714,
+    "mtime": 1789880422.0714855,
+    "seen": 1796199674.557537,
     "ast_hash": "c62a6314a01efaa6170431cc548ed915",
     "semantic_hash": "c62a6314a01efaa6170431cc548ed915"
   },
   "swift/Packages/SplashKit/Sources/SplashUI/Purchase/PremiumEntitlementStore.swift": {
-    "mtime": 1789706048.1383207,
-    "ast_hash": "2aa4cd9b4c5bec6dc9edc7ad19c5d680",
-    "semantic_hash": "2aa4cd9b4c5bec6dc9edc7ad19c5d680"
+    "mtime": 1789883309.7784326,
+    "seen": 1796199674.557539,
+    "ast_hash": "9eb815f5f26f0a4d452a0f402aa81b93",
+    "semantic_hash": "9eb815f5f26f0a4d452a0f402aa81b93"
   },
   "swift/Packages/SplashKit/Tests/SplashCoreTests/HiddenContentFilterTests.swift": {
-    "mtime": 1789706428.4818704,
+    "mtime": 1789880422.0775695,
+    "seen": 1796199674.5575948,
     "ast_hash": "56c850697e79a1a70a47bc3ad6ce7e8e",
     "semantic_hash": "56c850697e79a1a70a47bc3ad6ce7e8e"
   },
   "swift/Packages/SplashKit/Tests/SplashDBTests/PrivacyStoreTests.swift": {
-    "mtime": 1789705923.6921666,
+    "mtime": 1789880422.078047,
+    "seen": 1796199674.557605,
     "ast_hash": "56993c01c7319e2c5380a1febf324001",
     "semantic_hash": "56993c01c7319e2c5380a1febf324001"
   },
   "swift/Packages/SplashKit/Tests/SplashUITests/HiddenDownloadsTests.swift": {
-    "mtime": 1789707233.0437925,
+    "mtime": 1789880422.0790164,
+    "seen": 1796199674.55763,
     "ast_hash": "9fd2417b04155dde48074cd0fbaec8c7",
     "semantic_hash": "9fd2417b04155dde48074cd0fbaec8c7"
   },
   "swift/Packages/SplashKit/Tests/SplashUITests/PrivacyControllerTests.swift": {
-    "mtime": 1789706322.040406,
-    "ast_hash": "154f378aa97bc7fa461fa99c62cca630",
-    "semantic_hash": "154f378aa97bc7fa461fa99c62cca630"
+    "mtime": 1789880422.0796,
+    "seen": 1796199674.557639,
+    "ast_hash": "66cd1e43d9bd7c3321657296c094faf5",
+    "semantic_hash": "66cd1e43d9bd7c3321657296c094faf5"
+  },
+  "swift/Packages/SplashKit/Sources/SplashOffline/Api/LocalComicPages.swift": {
+    "mtime": 1796197816.2115827,
+    "seen": 1796199674.557437,
+    "ast_hash": "ece8f26b12b8d813c75d5eb81d993b87",
+    "semantic_hash": "ece8f26b12b8d813c75d5eb81d993b87"
+  },
+  "swift/Packages/SplashKit/Sources/SplashOffline/Api/LocalFileBook.swift": {
+    "mtime": 1796197587.996361,
+    "seen": 1796199674.557439,
+    "ast_hash": "dec8f8857654202f16b3e4cb08eeb7a5",
+    "semantic_hash": "dec8f8857654202f16b3e4cb08eeb7a5"
+  },
+  "swift/Packages/SplashKit/Sources/SplashOffline/Api/LocalFileBookApi.swift": {
+    "mtime": 1796197587.9988792,
+    "seen": 1796199674.55744,
+    "ast_hash": "a40d74c4d8593a11422622277057578f",
+    "semantic_hash": "a40d74c4d8593a11422622277057578f"
+  },
+  "swift/Packages/SplashKit/Sources/SplashOffline/Api/LocalFileKomgaApi.swift": {
+    "mtime": 1796197588.003562,
+    "seen": 1796199674.557441,
+    "ast_hash": "34beb38a98e15b843bae8253895d3aee",
+    "semantic_hash": "34beb38a98e15b843bae8253895d3aee"
+  },
+  "swift/Packages/SplashKit/Sources/SplashOffline/Api/LocalFileSeriesApi.swift": {
+    "mtime": 1796197588.001278,
+    "seen": 1796199674.5574431,
+    "ast_hash": "cb42905a2f9d5613ef031c53c36a6a41",
+    "semantic_hash": "cb42905a2f9d5613ef031c53c36a6a41"
+  },
+  "swift/Packages/SplashKit/Sources/SplashOffline/Import/BookMatcher.swift": {
+    "mtime": 1796197356.9910235,
+    "seen": 1796199674.55746,
+    "ast_hash": "fd43469e2c5d8eedab1b368e52cf2522",
+    "semantic_hash": "fd43469e2c5d8eedab1b368e52cf2522"
+  },
+  "swift/Packages/SplashKit/Sources/SplashOffline/Import/LocalComicFile.swift": {
+    "mtime": 1796197356.9906058,
+    "seen": 1796199674.557461,
+    "ast_hash": "f1b2f7b3a130c19d3415c39b3e986c82",
+    "semantic_hash": "f1b2f7b3a130c19d3415c39b3e986c82"
+  },
+  "swift/Packages/SplashKit/Sources/SplashOffline/Import/LocalImportReport.swift": {
+    "mtime": 1796197381.719131,
+    "seen": 1796199674.557463,
+    "ast_hash": "4a7250229f4ab5d849952423d5c467a7",
+    "semantic_hash": "4a7250229f4ab5d849952423d5c467a7"
+  },
+  "swift/Packages/SplashKit/Sources/SplashOffline/Import/LocalImportService.swift": {
+    "mtime": 1796199077.4829004,
+    "seen": 1796199674.5574641,
+    "ast_hash": "52258120852fc6b1585064c18031985d",
+    "semantic_hash": "52258120852fc6b1585064c18031985d"
+  },
+  "swift/Packages/SplashKit/Sources/SplashUI/Common/AlphabeticalNavigationBar.swift": {
+    "mtime": 1791259778.9722667,
+    "seen": 1796199674.5574908,
+    "ast_hash": "8e35910e1f6dfa554feac84fc70c2ddc",
+    "semantic_hash": "8e35910e1f6dfa554feac84fc70c2ddc"
+  },
+  "swift/Packages/SplashKit/Sources/SplashUI/Common/AppLogo.swift": {
+    "mtime": 1789880422.0653644,
+    "seen": 1796199674.557493,
+    "ast_hash": "c8df41ad01fbcf35d0626be82b2b83f8",
+    "semantic_hash": "c8df41ad01fbcf35d0626be82b2b83f8"
+  },
+  "swift/Packages/SplashKit/Sources/SplashUI/Common/ImportEnvironment.swift": {
+    "mtime": 1796197721.9310734,
+    "seen": 1796199674.5574982,
+    "ast_hash": "ac380adb31c07869f363e50d94c32c46",
+    "semantic_hash": "ac380adb31c07869f363e50d94c32c46"
+  },
+  "swift/Packages/SplashKit/Sources/SplashUI/Common/PagePreservingReload.swift": {
+    "mtime": 1793846589.6701322,
+    "seen": 1796199674.5575008,
+    "ast_hash": "4f83390b8dcbae100846f2014cbac4ef",
+    "semantic_hash": "4f83390b8dcbae100846f2014cbac4ef"
+  },
+  "swift/Packages/SplashKit/Sources/SplashUI/Common/ReadRequest.swift": {
+    "mtime": 1796197617.9789279,
+    "seen": 1796199674.557503,
+    "ast_hash": "5754c00be494d8e3c3110afa45b523fe",
+    "semantic_hash": "5754c00be494d8e3c3110afa45b523fe"
+  },
+  "swift/Packages/SplashKit/Sources/SplashUI/Common/SeriesAdminActions.swift": {
+    "mtime": 1792819526.405193,
+    "seen": 1796199674.557504,
+    "ast_hash": "e4fc01c201766e05e145d5b5c7fda482",
+    "semantic_hash": "e4fc01c201766e05e145d5b5c7fda482"
+  },
+  "swift/Packages/SplashKit/Sources/SplashUI/Common/ServerFileDeleter.swift": {
+    "mtime": 1792819526.4050088,
+    "seen": 1796199674.5575051,
+    "ast_hash": "33e64f6154b565f764de1727bd39a4c7",
+    "semantic_hash": "33e64f6154b565f764de1727bd39a4c7"
+  },
+  "swift/Packages/SplashKit/Sources/SplashUI/Common/SortChain.swift": {
+    "mtime": 1795662011.88969,
+    "seen": 1796199674.557507,
+    "ast_hash": "ae4cd0d7042acc06c4c67b74d4ba9898",
+    "semantic_hash": "ae4cd0d7042acc06c4c67b74d4ba9898"
+  },
+  "swift/Packages/SplashKit/Sources/SplashUI/Offline/DownloadTransferSummary.swift": {
+    "mtime": 1796193805.7643898,
+    "seen": 1796199674.557517,
+    "ast_hash": "3dc0a9d490ddf58654c925e5d7b9daec",
+    "semantic_hash": "3dc0a9d490ddf58654c925e5d7b9daec"
+  },
+  "swift/Packages/SplashKit/Sources/SplashUI/Offline/LocalImportController.swift": {
+    "mtime": 1796197746.3310676,
+    "seen": 1796199674.55752,
+    "ast_hash": "980bab9941da95126f03efc20c54e45e",
+    "semantic_hash": "980bab9941da95126f03efc20c54e45e"
+  },
+  "swift/Packages/SplashKit/Sources/SplashUI/Offline/LocalImportViews.swift": {
+    "mtime": 1796197732.1611547,
+    "seen": 1796199674.5575209,
+    "ast_hash": "54d44d43c6839381ed1b1ad19aea2951",
+    "semantic_hash": "54d44d43c6839381ed1b1ad19aea2951"
+  },
+  "swift/Packages/SplashKit/Sources/SplashUI/Purchase/PurchaseSettingsSection.swift": {
+    "mtime": 1789883176.4439542,
+    "seen": 1796199674.5575402,
+    "ast_hash": "f4741b33cd79afe70aadaf7eb2ef6c3e",
+    "semantic_hash": "f4741b33cd79afe70aadaf7eb2ef6c3e"
+  },
+  "swift/Packages/SplashKit/Sources/SplashUI/Resources/Media.xcassets/AppLogo.imageset/Contents.json": {
+    "mtime": 1789880422.0738273,
+    "seen": 1796199674.557552,
+    "ast_hash": "1e5401ca28584bb483143a9fb5b88ac0",
+    "semantic_hash": "1e5401ca28584bb483143a9fb5b88ac0"
+  },
+  "swift/Packages/SplashKit/Sources/SplashUI/Resources/Media.xcassets/Contents.json": {
+    "mtime": 1789880422.074015,
+    "seen": 1796199674.5575528,
+    "ast_hash": "ee613c71a35a7100f8a141a67180f5a7",
+    "semantic_hash": "ee613c71a35a7100f8a141a67180f5a7"
+  },
+  "swift/Packages/SplashKit/Sources/SplashUI/Screens/BookPagesGrid.swift": {
+    "mtime": 1791322424.648163,
+    "seen": 1796199674.557555,
+    "ast_hash": "b49d9d9b641162852c26999e6ceca6eb",
+    "semantic_hash": "b49d9d9b641162852c26999e6ceca6eb"
+  },
+  "swift/Packages/SplashKit/Sources/SplashUI/Screens/FacetBrowseScreen.swift": {
+    "mtime": 1791251540.123854,
+    "seen": 1796199674.55756,
+    "ast_hash": "09323bd5909ec39cece3b9287014906e",
+    "semantic_hash": "09323bd5909ec39cece3b9287014906e"
+  },
+  "swift/Packages/SplashKit/Tests/KomgaAPITests/ErrorMessageTests.swift": {
+    "mtime": 1789880422.0773106,
+    "seen": 1796199674.55757,
+    "ast_hash": "0b400429888ab60bb9ff971643385c38",
+    "semantic_hash": "0b400429888ab60bb9ff971643385c38"
+  },
+  "swift/Packages/SplashKit/Tests/SplashDBTests/SearchSQLOrderByTests.swift": {
+    "mtime": 1793849538.6186473,
+    "seen": 1796199674.557606,
+    "ast_hash": "cfb6d60aa2ebc35d6eb8e772cfc28421",
+    "semantic_hash": "cfb6d60aa2ebc35d6eb8e772cfc28421"
+  },
+  "swift/Packages/SplashKit/Tests/SplashOfflineTests/LocalFileReadingTests.swift": {
+    "mtime": 1796197642.0385213,
+    "seen": 1796199674.557614,
+    "ast_hash": "f76566e233e6da6d6e4c7b2a8972df36",
+    "semantic_hash": "f76566e233e6da6d6e4c7b2a8972df36"
+  },
+  "swift/Packages/SplashKit/Tests/SplashOfflineTests/LocalImportTests.swift": {
+    "mtime": 1796197381.719358,
+    "seen": 1796199674.5576162,
+    "ast_hash": "39ad8497f0c435c04f25be74942fcac2",
+    "semantic_hash": "39ad8497f0c435c04f25be74942fcac2"
+  },
+  "swift/Packages/SplashKit/Tests/SplashUITests/BookDeleteTests.swift": {
+    "mtime": 1792819571.9319596,
+    "seen": 1796199674.557622,
+    "ast_hash": "6eb1823bcb1598c11f037b1cd4fd6ad3",
+    "semantic_hash": "6eb1823bcb1598c11f037b1cd4fd6ad3"
+  },
+  "swift/Packages/SplashKit/Tests/SplashUITests/BookDownloadFilterTests.swift": {
+    "mtime": 1789880422.0784593,
+    "seen": 1796199674.557624,
+    "ast_hash": "ed12d7e05b3b94bf5adc4db2f7de9231",
+    "semantic_hash": "ed12d7e05b3b94bf5adc4db2f7de9231"
+  },
+  "swift/Packages/SplashKit/Tests/SplashUITests/BooksSortOptionTests.swift": {
+    "mtime": 1793849462.0035336,
+    "seen": 1796199674.557625,
+    "ast_hash": "deed77ee00bb5abad8e433f274593fa7",
+    "semantic_hash": "deed77ee00bb5abad8e433f274593fa7"
+  },
+  "swift/Packages/SplashKit/Tests/SplashUITests/CancellationTests.swift": {
+    "mtime": 1789880422.0786312,
+    "seen": 1796199674.557626,
+    "ast_hash": "cf1db8fa47d9648691d6991004a9ee3a",
+    "semantic_hash": "cf1db8fa47d9648691d6991004a9ee3a"
+  },
+  "swift/Packages/SplashKit/Tests/SplashUITests/DownloadTransferSummaryTests.swift": {
+    "mtime": 1796193829.437529,
+    "seen": 1796199674.557627,
+    "ast_hash": "21fae0405c99f9a606a3351a33ce6b6d",
+    "semantic_hash": "21fae0405c99f9a606a3351a33ce6b6d"
+  },
+  "swift/Packages/SplashKit/Tests/SplashUITests/LibraryBrowsingTests.swift": {
+    "mtime": 1791259832.564058,
+    "seen": 1796199674.557631,
+    "ast_hash": "9cb1511d921f102c0ad2688e19eb44cf",
+    "semantic_hash": "9cb1511d921f102c0ad2688e19eb44cf"
+  },
+  "swift/Packages/SplashKit/Tests/SplashUITests/LoginOfflineFallbackTests.swift": {
+    "mtime": 1796193002.0001826,
+    "seen": 1796199674.557632,
+    "ast_hash": "c5f79534c927abbcb8b369d2320f1f35",
+    "semantic_hash": "c5f79534c927abbcb8b369d2320f1f35"
+  },
+  "swift/Packages/SplashKit/Tests/SplashUITests/PagePreservingReloadTests.swift": {
+    "mtime": 1793846613.2020817,
+    "seen": 1796199674.557636,
+    "ast_hash": "3a462f5345a04fd78c4122fc30360ea8",
+    "semantic_hash": "3a462f5345a04fd78c4122fc30360ea8"
+  },
+  "swift/Packages/SplashKit/Tests/SplashUITests/ReaderStartPageTests.swift": {
+    "mtime": 1791322754.0064034,
+    "seen": 1796199674.5576398,
+    "ast_hash": "ee7eef46a0bfebd337023cbcb25a7323",
+    "semantic_hash": "ee7eef46a0bfebd337023cbcb25a7323"
+  },
+  "swift/Packages/SplashKit/Tests/SplashUITests/RememberedSortTests.swift": {
+    "mtime": 1795662041.2281723,
+    "seen": 1796199674.557643,
+    "ast_hash": "4eb5862bbda5f79549d1b789074bd253",
+    "semantic_hash": "4eb5862bbda5f79549d1b789074bd253"
+  },
+  "swift/Packages/SplashKit/Tests/SplashUITests/RevocationTests.swift": {
+    "mtime": 1789883411.0552864,
+    "seen": 1796199674.5576441,
+    "ast_hash": "8510e195fe67260ee3f1d8cafa719a30",
+    "semantic_hash": "8510e195fe67260ee3f1d8cafa719a30"
+  },
+  "swift/Packages/SplashKit/Tests/SplashUITests/SeriesAdminTests.swift": {
+    "mtime": 1792819571.9381516,
+    "seen": 1796199674.557645,
+    "ast_hash": "1b75b2d651438405b9b5bb5538509b2d",
+    "semantic_hash": "1b75b2d651438405b9b5bb5538509b2d"
+  },
+  "swift/Packages/SplashKit/Tests/SplashUITests/TestSupport/StubKomgaApi.swift": {
+    "mtime": 1792819571.9315403,
+    "seen": 1796199674.557646,
+    "ast_hash": "9dd4e21488f5b3b5a42f3dfc6f0c2c44",
+    "semantic_hash": "9dd4e21488f5b3b5a42f3dfc6f0c2c44"
+  },
+  "swift/Splash/Resources/Assets.xcassets/LaunchBackground.colorset/Contents.json": {
+    "mtime": 1789880422.0843058,
+    "seen": 1796199674.557653,
+    "ast_hash": "0eb4ca5e8496b642351820cb008b255b",
+    "semantic_hash": "0eb4ca5e8496b642351820cb008b255b"
+  },
+  "swift/Splash/Resources/Assets.xcassets/LaunchLogo.imageset/Contents.json": {
+    "mtime": 1789880422.0846238,
+    "seen": 1796199674.557655,
+    "ast_hash": "8679cd25449c426a986600580a202186",
+    "semantic_hash": "8679cd25449c426a986600580a202186"
+  },
+  "tools/generate_app_icons.py": {
+    "mtime": 1789880422.0861921,
+    "seen": 1796199674.557656,
+    "ast_hash": "d9ca25a25ee1faf401c49ca679e0c788",
+    "semantic_hash": "d9ca25a25ee1faf401c49ca679e0c788"
+  },
+  "tools/install-local.sh": {
+    "mtime": 1795662263.3128736,
+    "seen": 1796199674.557657,
+    "ast_hash": "c31eb04cce3a71e672c1c974b3847ea8",
+    "semantic_hash": "c31eb04cce3a71e672c1c974b3847ea8"
+  },
+  "tools/release.sh": {
+    "mtime": 1789886486.8010266,
+    "seen": 1796199674.5576582,
+    "ast_hash": "61d976e4ba300c32ba1d1da19cddc5dd",
+    "semantic_hash": "61d976e4ba300c32ba1d1da19cddc5dd"
+  },
+  "docs/app-review-notes.md": {
+    "mtime": 1789884004.4237108,
+    "seen": 1796199674.557665,
+    "ast_hash": "6c42160ff0b871e951e9543ecd75f3cc",
+    "semantic_hash": "6c42160ff0b871e951e9543ecd75f3cc"
+  },
+  "swift/Branding/AppIcon-source.jpeg": {
+    "mtime": 1789880422.062463,
+    "seen": 1796199674.557667,
+    "ast_hash": "efd2d3e8a994aabdac66ead9473bf169",
+    "semantic_hash": "efd2d3e8a994aabdac66ead9473bf169"
+  },
+  "swift/Packages/SplashKit/Sources/SplashUI/Resources/Media.xcassets/AppLogo.imageset/AppLogo.png": {
+    "mtime": 1789880422.073642,
+    "seen": 1796199674.5576682,
+    "ast_hash": "398f3337d2733b4baa26fac2a34a6a37",
+    "semantic_hash": "398f3337d2733b4baa26fac2a34a6a37"
+  },
+  "swift/Splash/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png": {
+    "mtime": 1789880422.083572,
+    "seen": 1796199674.5576699,
+    "ast_hash": "3542dd1a5554317b30ed36815433645f",
+    "semantic_hash": "3542dd1a5554317b30ed36815433645f"
+  },
+  "swift/Splash/Resources/Assets.xcassets/LaunchLogo.imageset/LaunchLogo.png": {
+    "mtime": 1789880422.0848176,
+    "seen": 1796199674.5576708,
+    "ast_hash": "b4d242b2476ebba6481f035eef064bc3",
+    "semantic_hash": "b4d242b2476ebba6481f035eef064bc3"
+  },
+  "swift/Splash/Resources/Assets.xcassets/LaunchLogo.imageset/LaunchLogo@2x.png": {
+    "mtime": 1789880422.0851994,
+    "seen": 1796199674.557672,
+    "ast_hash": "c5c7ff7e0b2c287dad1352a5d23db1a6",
+    "semantic_hash": "c5c7ff7e0b2c287dad1352a5d23db1a6"
+  },
+  "swift/Splash/Resources/Assets.xcassets/LaunchLogo.imageset/LaunchLogo@3x.png": {
+    "mtime": 1789880422.0859792,
+    "seen": 1796199674.557673,
+    "ast_hash": "019c71a985b6c6605b310fbc5a15b676",
+    "semantic_hash": "019c71a985b6c6605b310fbc5a15b676"
   }
 }

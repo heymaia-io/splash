@@ -20,6 +20,13 @@ Android- or desktop-specific behaviour from it unless it is explicitly requested
 - **Offline mode**: books are downloaded through a background `URLSession`, verified with XXH3, stored locally and
   served by an offline implementation of the same Komga API protocols, so every screen works unchanged without a
   server. Read progress and metadata edits are queued and synced back when online.
+- **Downloads**: library, series and book downloads, multi-select of series, a global transfer bar while transfers
+  run, a Transfers screen, a Downloads tab that is the library pinned to the offline store (search, sort and filters
+  all work), and a download icon on series cards that have downloaded books.
+- **Local import**: comics copied into the app's Import folder over USB (Files app or Finder) are matched to server
+  books by XXH3 hash. Matches are moved into the download area and become ordinary downloads. Unmatched files stay in
+  Import and are listed under Settings › Import › Files left in Import, where they open in the reader without being
+  treated as downloads and without saving progress. Runs online only, behind the premium gate.
 - **Live updates**: the server's SSE stream drives incremental refreshes of open screens and thumbnail invalidation.
 - **Adaptive UI**: single column on iPhone, split view on iPad, with keyboard shortcuts.
 - **No telemetry**: the app collects no user data. The privacy policy inherited from upstream Komelia is in its
@@ -53,8 +60,40 @@ SplashUI        SwiftUI screens and view models (depends only on protocols)
 SplashAppShared composition root (AppModule)
 ```
 
+`SplashOffline` also holds the local import (`Sources/SplashOffline/Import`) and the offline-backed API for files
+outside the library (`Sources/SplashOffline/Api/LocalFileKomgaApi.swift`).
+
 `Package.swift` enforces the dependency direction: UI and domain code never see a concrete API or database type,
 only the protocols in `KomgaAPI`, `SplashCore` and `SplashOffline`. Keep it that way when adding code.
+
+## Local import
+
+How the Import feature fits together, for whoever changes it:
+
+1. `AppModule.makeDefault` creates `Documents/Import` at launch. `swift/Config/Splash-Info.plist` sets
+   `UIFileSharingEnabled` and `LSSupportsOpeningDocumentsInPlace`, which make the folder visible in Files and Finder.
+2. `LocalImportService` (`SplashOffline/Import`) scans the folder (`LocalComicScanner`), lists every non-deleted server
+   book once (`RemoteBookCatalog`), and decides each file with `BookMatcher`. Files are pre-filtered by size and then
+   hashed with XXH3. Name and size are used only for books whose server hash is empty. Hashes and the last report are
+   cached in `import-state.json` in Application Support, keyed by relative path, size and modified time.
+3. A match goes through `BookFileRegistrar` to `BookDownloadService.importLocal`. That moves the file into the download
+   root and runs the same registration as a download (`registerImport`). If registration fails the file is moved back
+   to Import, never deleted.
+4. The book is recorded with `URLSessionDownloadManager.recordImported`, which writes the `complete` `BookDownload`
+   row and emits `.bookDownloadCompleted`. Anything that records a finished download must use this path. Writing the
+   row to the store directly leaves the download icons and the Library and Downloads tabs stale until restart.
+5. Unmatched files stay in Import. `LocalFileKomgaApi` (a decorator over `OfflineKomgaApi`) serves one such file to the
+   reader as a synthetic book with id `local:<relative path>` and a stand-in series. `ReadRequest.localFile` routes it
+   to that API and turns off progress saving. CBZ, ZIP and PDF can be read. CBR, RAR, 7z and EPUB files are listed but
+   cannot be opened in the image reader.
+6. UI: `LocalImportController` (`SplashUI/Offline`) drives `LocalImportView` and `LocalImportReportView`, opened from
+   Settings › Import. The row appears only when the app supplies a controller. The screen is gated by the premium
+   access policy, disabled in offline mode, and keeps the screen awake during a run. Report entries reach the reader
+   through the `openReader` environment value.
+
+Design notes: moving rather than copying avoids double storage, because Import and the download root share one
+container volume. The import runs in the foreground only and needs the server, since it uses the server's book list and
+the matched books' metadata.
 
 ## Requirements
 
