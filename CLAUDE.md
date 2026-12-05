@@ -34,18 +34,18 @@ Android- or desktop-specific behaviour from it unless it is explicitly requested
 
 ## Repository layout
 
-| Path | Contents |
-|---|---|
-| `swift/Splash.xcodeproj`, `swift/Splash/` | iOS app target (iOS 18+) and its resources; entry point `swift/Splash/App/SplashApp.swift` |
-| `swift/Packages/SplashKit` | Main local SPM package, one target per upstream Gradle module |
-| `swift/Packages/SplashEpubKit` | Readium-based EPUB reader; separate package because Readium is iOS-only |
-| `swift/Config` | `Info.plist`, StoreKit configuration |
-| `docs/port-map.md` | 1:1 mapping from Komelia's Kotlin symbols to their Swift counterparts, plus deliberate deviations |
-| `docs/wire-format.md` | The Komga wire contract (107 operations) the client is built against |
-| `fixtures/komga` | Dockerized Komga instance with deterministic seed data, used by the contract tests |
-| `tools/wire_contract_check.py` | Checks the client's requests against `fixtures/komga/openapi.json` |
-| `graphify-out/` | Knowledge graph of the repository (see below) |
-| `TRADEMARKS.md` | What the code license does and does not grant over the name and icon |
+| Path                                      | Contents                                                                                          |
+| ----------------------------------------- | ------------------------------------------------------------------------------------------------- |
+| `swift/Splash.xcodeproj`, `swift/Splash/` | iOS app target (iOS 18+) and its resources; entry point `swift/Splash/App/SplashApp.swift`        |
+| `swift/Packages/SplashKit`                | Main local SPM package, one target per upstream Gradle module                                     |
+| `swift/Packages/SplashEpubKit`            | Readium-based EPUB reader; separate package because Readium is iOS-only                           |
+| `swift/Config`                            | `Info.plist`, StoreKit configuration                                                              |
+| `docs/port-map.md`                        | 1:1 mapping from Komelia's Kotlin symbols to their Swift counterparts, plus deliberate deviations |
+| `docs/wire-format.md`                     | The Komga wire contract (107 operations) the client is built against                              |
+| `fixtures/komga`                          | Dockerized Komga instance with deterministic seed data, used by the contract tests                |
+| `tools/wire_contract_check.py`            | Checks the client's requests against `fixtures/komga/openapi.json`                                |
+| `graphify-out/`                           | Knowledge graph of the repository (see below)                                                     |
+| `TRADEMARKS.md`                           | What the code license does and does not grant over the name and icon                              |
 
 ### `SplashKit` targets, in dependency order
 
